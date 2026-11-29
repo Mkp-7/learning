@@ -26,7 +26,14 @@ This file tells the story of the process. Each major machine has its own **full 
 | Preparative HPLC system (Section 7) | [equipment/preparative-hplc-system.md](equipment/preparative-hplc-system.md) |
 | Freeze dryer (Section 8) | [equipment/freeze-dryer.md](equipment/freeze-dryer.md) |
 | Isolator and aseptic filling line (Section 9) | [equipment/aseptic-filling-isolator-line.md](equipment/aseptic-filling-isolator-line.md) |
-| Cleavage vessel and filter-dryer, TFF skid, compounding vessel and sterilising filter, pen assembly | Planned, same standard |
+| Cleavage reactor and agitated filter-dryer | [equipment/cleavage-reactor-and-agitated-filter-dryer.md](equipment/cleavage-reactor-and-agitated-filter-dryer.md) |
+| TFF skid | [equipment/tff-skid.md](equipment/tff-skid.md) |
+| Compounding vessel and sterilising filter | [equipment/compounding-vessel-and-sterilising-filter.md](equipment/compounding-vessel-and-sterilising-filter.md) |
+| Container prep, capping, visual inspection | [equipment/container-prep-capping-and-inspection.md](equipment/container-prep-capping-and-inspection.md) |
+| Pen assembly, labelling, packaging, serialisation | [equipment/pen-assembly-and-packaging-line.md](equipment/pen-assembly-and-packaging-line.md) |
+| QC laboratory instruments | [equipment/qc-laboratory-instruments.md](equipment/qc-laboratory-instruments.md) |
+| Water, steam, nitrogen, air, HVAC, power | [equipment/water-and-utilities.md](equipment/water-and-utilities.md) |
+| Dispensing, side-chain synthesis, solvent recovery, autoclave, cold storage | [equipment/supporting-equipment.md](equipment/supporting-equipment.md) |
 
 The sections below remain as the summary level. For any detail on a machine, go to its deep-dive file.
 

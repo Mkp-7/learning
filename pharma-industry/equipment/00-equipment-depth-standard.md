@@ -77,10 +77,14 @@ For each sensor file section, state at each station: *what is happening, what th
 | [freeze-dryer.md](freeze-dryer.md) | Freeze dryer (lyophiliser), with vacuum gauges and shelf-temperature loop | Done |
 | [aseptic-filling-isolator-line.md](aseptic-filling-isolator-line.md) | Isolator and aseptic filling line, with differential pressure and particle monitoring | Done |
 | Bioreactor (stirred tank) | In [file 03, Section 5](../03-mab-end-to-end-process-and-bioreactor.md) | Done (reference example) |
-| Cleavage reactor and filter-dryer or centrifuge | Cleavage and precipitation line | Planned |
-| Tangential flow filtration (TFF) skid | UF/DF concentrating | Planned |
-| Compounding vessel and sterilising filter system | Drug product preparation | Planned |
-| Pen assembly and packaging line | Device assembly | Planned |
+| [cleavage-reactor-and-agitated-filter-dryer.md](cleavage-reactor-and-agitated-filter-dryer.md) | Cleavage reactor and agitated filter-dryer | Done |
+| [tff-skid.md](tff-skid.md) | Tangential flow filtration skid | Done |
+| [compounding-vessel-and-sterilising-filter.md](compounding-vessel-and-sterilising-filter.md) | Compounding vessel and sterilising filter | Done |
+| [container-prep-capping-and-inspection.md](container-prep-capping-and-inspection.md) | Washer, depyrogenation tunnel, capper, visual inspection | Done |
+| [pen-assembly-and-packaging-line.md](pen-assembly-and-packaging-line.md) | Pen assembly, labelling, packaging, serialisation | Done |
+| [qc-laboratory-instruments.md](qc-laboratory-instruments.md) | HPLC, LC-MS, pH, Karl Fischer, GC, endotoxin and others | Done |
+| [water-and-utilities.md](water-and-utilities.md) | WFI, clean steam, nitrogen, air, TCU, vacuum, HVAC, power | Done |
+| [supporting-equipment.md](supporting-equipment.md) | Dispensing booth, side-chain reactor, solvent recovery, autoclave, cold storage | Done |
 | Protein A chromatography skid and column | Antibody capture (file 03) | Planned |
 | Depth filtration and centrifuge | Harvest (file 03) | Planned |
 | Virus filtration skid | Antibody purification (file 03) | Planned |
