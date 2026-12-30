@@ -83,6 +83,7 @@ For each sensor file section, state at each station: *what is happening, what th
 | [container-prep-capping-and-inspection.md](container-prep-capping-and-inspection.md) | Washer, depyrogenation tunnel, capper, visual inspection | Done |
 | [pen-assembly-and-packaging-line.md](pen-assembly-and-packaging-line.md) | Pen assembly, labelling, packaging, serialisation | Done |
 | [qc-laboratory-instruments.md](qc-laboratory-instruments.md) | HPLC, LC-MS, pH, Karl Fischer, GC, endotoxin and others | Done |
+| [qc-equipment-visual-guide.md](qc-equipment-visual-guide.md) | Labelled pictures of 26 QC instruments and what each is used for | Done |
 | [water-and-utilities.md](water-and-utilities.md) | WFI, clean steam, nitrogen, air, TCU, vacuum, HVAC, power | Done |
 | [supporting-equipment.md](supporting-equipment.md) | Dispensing booth, side-chain reactor, solvent recovery, autoclave, cold storage | Done |
 | Protein A chromatography skid and column | Antibody capture (file 03) | Planned |

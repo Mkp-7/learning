@@ -4,6 +4,8 @@
 
 Lilly's actual test methods are not public. This file explains the instruments a peptide injectable QC lab typically uses; everything not tied to a cited rule is general knowledge (see Resources).
 
+**Pictures:** labelled pictures of QC instruments are in the [QC equipment visual guide](qc-equipment-visual-guide.md).
+
 ---
 
 ## 1. Job
