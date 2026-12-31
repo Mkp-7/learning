@@ -1,10 +1,16 @@
 # Quality Control Equipment: A Visual Guide
 
-*Equipment file · 26 instruments with labelled pictures · Written 30 Dec 2026*
+*Equipment file · 26 instruments with labelled pictures and narrated videos · Written 30 Dec 2026, videos and full forms added 31 Dec 2026*
 
 Quality control (QC) is the department that tests. Before a batch can be sold, QC must show with data that it is the right medicine, at the right strength, pure, and, for injections, sterile. This guide shows what each instrument in the QC lab looks like, what its parts are called and what it is used for.
 
 **About the pictures.** They are computer-generated 3D models, not photographs. Each one shows a typical instrument rather than one brand, so a real one will differ in shape and colour. Some covers are drawn open or clear so you can see inside. Numbers on the screens are examples.
+
+**About the videos.** Each instrument has a short video with a spoken explanation and captions. It shows one full run, from preparation to result. The voice is computer-made, and the numbers are examples. If GitHub shows no player, press "View raw" or the download button and the video opens on your device.
+
+**Qualification.** How each instrument is proved fit for use (IQ, OQ and PQ, with all test scripts) is in the [master guide for qualification](qc-qualification/00-iq-oq-pq-master-guide.md).
+
+**Short forms.** Every short form is written out under its instrument and in [section 13](#13-full-forms).
 
 ![All QC instruments at a glance](images/qc/00-overview.jpg)
 
@@ -120,7 +126,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** The pump pushes solvent through a steel column packed with very fine particles. The autosampler injects a few microlitres of sample into that flow. Each compound sticks to the packing for a different time, so they leave the column one after another. The detector shines UV light through the flow cell and draws a peak for each compound. **Peak position tells you what it is, peak area tells you how much.** UPLC is the same idea with smaller particles and higher pressure, so it is faster. [1]
 
+**Watch one full run, step by step, with sound (1 min 48 s).** Click the picture:
+
+[![Play the video: HPLC / UPLC system](images/qc/video/01-hplc.jpg)](videos/qc/01-hplc-how-it-works.mp4)
+
+**Full forms.** HPLC = High-Performance Liquid Chromatography; UPLC = Ultra-Performance Liquid Chromatography; UV = Ultraviolet.
+
 **What the analyst checks.** System suitability injections before the run, stable pressure, a flat baseline and no peaks in the blank.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#1-hplc--uplc-system) (16 scripts).
 
 ### 4.2 LC-MS (mass spectrometer)
 
@@ -134,7 +148,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** An LC separates the sample first. The electrospray source turns the liquid into tiny charged droplets, which dry and leave charged molecules (ions). The quadrupole can select one mass-to-charge ratio (m/z), and the collision cell can break ions into fragments. The pulser then kicks ions up a flight tube: light ones return first and heavy ones last, so flight time gives the mass. This picture shows a Q-TOF. QC labs also use simpler single and triple quadrupole models, which have no tall flight tube. [2]
 
+**Watch one full run, step by step, with sound (1 min 43 s).** Click the picture:
+
+[![Play the video: LC-MS (mass spectrometer)](images/qc/video/02-lcms.jpg)](videos/qc/02-lcms-how-it-works.mp4)
+
+**Full forms.** LC-MS = Liquid Chromatography-Mass Spectrometry; LC = Liquid Chromatography; m/z = Mass-to-Charge Ratio; Q-TOF = Quadrupole Time-Of-Flight; TOF = Time-Of-Flight; QC = Quality Control; UV = Ultraviolet.
+
 **What the analyst checks.** Mass calibration, clean source, good vacuum.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#2-lc-ms-mass-spectrometer) (13 scripts).
 
 ### 4.3 Headspace gas chromatograph (GC-FID)
 
@@ -147,7 +169,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** The sample sits in a sealed vial and is warmed, so solvents move into the gas above it (the headspace). Only that gas is injected, which keeps the instrument clean. Carrier gas pushes it through a long coiled capillary column while the oven warms up in steps. Each solvent leaves at its own time and burns in a small hydrogen flame, which makes ions and an electric signal. One published method warms the vials at 80 °C and uses a 30 m column with the oven climbing from 40 °C to 240 °C. [3]
 
+**Watch one full run, step by step, with sound (1 min 38 s).** Click the picture:
+
+[![Play the video: Headspace gas chromatograph (GC-FID)](images/qc/video/03-gc.jpg)](videos/qc/03-gc-how-it-works.mp4)
+
+**Full forms.** GC-FID = Gas Chromatography with a Flame Ionisation Detector; GC = Gas Chromatography; FID = Flame Ionisation Detector; DMF = Dimethylformamide.
+
 **What the analyst checks.** Leak-free septum, flame lit, correct gas flows, clean blank.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#3-headspace-gas-chromatograph-gc-fid) (16 scripts).
 
 ### 4.4 UV-Vis spectrophotometer
 
@@ -161,7 +191,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** A lamp gives the light and a grating picks one wavelength. The light passes through a quartz cell with the sample and, in a double-beam model, through a second cell with solvent only. The detector compares the two. **More drug absorbs more light** (Beer-Lambert law: absorbance = ε × concentration × path length).
 
+**Watch one full run, step by step, with sound (1 min 22 s).** Click the picture:
+
+[![Play the video: UV-Vis spectrophotometer](images/qc/video/04-uvvis.jpg)](videos/qc/04-uvvis-how-it-works.mp4)
+
+**Full forms.** UV-Vis = Ultraviolet-Visible; UV = Ultraviolet.
+
 **What the analyst checks.** Clean, scratch-free cuvettes, correct blank, and wavelength and absorbance checks with certified standards.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#4-uv-vis-spectrophotometer) (12 scripts).
 
 ### 4.5 FT-IR spectrometer with ATR
 
@@ -175,7 +213,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** Infrared light makes chemical bonds vibrate, and each bond absorbs its own energies. In the ATR accessory the powder is pressed onto a small diamond crystal. Light reflects inside the crystal and reaches a very thin layer of the sample. The spectrum works like a fingerprint and is compared with a reference spectrum. [4]
 
+**Watch one full run, step by step, with sound (1 min 36 s).** Click the picture:
+
+[![Play the video: FT-IR spectrometer with ATR](images/qc/video/05-ftir.jpg)](videos/qc/05-ftir-how-it-works.mp4)
+
+**Full forms.** FT-IR = Fourier Transform Infrared; ATR = Attenuated Total Reflectance.
+
 **What the analyst checks.** Fresh background scan, clean crystal, firm contact between sample and crystal.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#5-ft-ir-spectrometer-with-atr) (11 scripts).
 
 ### 4.6 ICP-MS
 
@@ -188,7 +234,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** The sample is sprayed as a mist into an argon plasma at roughly 6,000 to 10,000 K. The heat breaks everything down to single atoms and charges them. Two metal cones with tiny holes draw the ions into vacuum. A collision cell removes interfering ions, the quadrupole passes one mass at a time, and the detector counts them. [5]
 
+**Watch one full run, step by step, with sound (1 min 42 s).** Click the picture:
+
+[![Play the video: ICP-MS](images/qc/video/06-icpms.jpg)](videos/qc/06-icpms-how-it-works.mp4)
+
+**Full forms.** ICP-MS = Inductively Coupled Plasma-Mass Spectrometry.
+
 **What the analyst checks.** Clean cones and tubing, tuning solution, internal standard, very clean acids and tubes.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#6-icp-ms) (14 scripts).
 
 ### 4.7 TOC analyser
 
@@ -201,7 +255,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** The analyser turns organic carbon in the water into carbon dioxide, here with UV light and an oxidiser. The carbon dioxide crosses a membrane and is measured, here by how well the water conducts electricity. Carbon already present as carbonate is measured separately and subtracted. The USP limit for these waters is **0.50 mg/L (500 ppb)** of carbon. [6]
 
+**Watch one full run, step by step, with sound (1 min 38 s).** Click the picture:
+
+[![Play the video: TOC analyser](images/qc/video/07-toc.jpg)](videos/qc/07-toc-how-it-works.mp4)
+
+**Full forms.** TOC = Total Organic Carbon; UV = Ultraviolet; USP = United States Pharmacopeia; ppb = Parts Per Billion, Parts Per Million.
+
 **What the analyst checks.** System suitability with sucrose (easy to oxidise) and 1,4-benzoquinone (hard to oxidise).
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#7-toc-analyser) (11 scripts).
 
 ---
 
@@ -220,7 +282,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** The glass bulb develops a small voltage that depends on hydrogen ions in the liquid. A reference electrode in the same body gives a steady voltage to compare with. The meter turns the difference into pH, about 59 mV per pH unit at 25 °C, and corrects for temperature.
 
+**Watch one full run, step by step, with sound (1 min 22 s).** Click the picture:
+
+[![Play the video: pH meter](images/qc/video/08-ph.jpg)](videos/qc/08-ph-how-it-works.mp4)
+
+**Full forms.** pH = Usually read as Potential of Hydrogen; mV = Millivolt.
+
 **What the analyst checks.** Calibrate with at least two buffers that bracket the sample, rinse between samples, never let the bulb dry out.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/02-physical-instruments.md#8-ph-meter) (9 scripts).
 
 ### 5.2 Karl Fischer titrator
 
@@ -233,7 +303,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** Iodine reacts with water in a fixed ratio. The coulometric type makes iodine at the generator electrode and counts the electric charge used. When all the water is gone, free iodine appears and the double platinum electrode senses it. This type suits small amounts, about 10 µg to 200 mg of water. For wetter samples the **volumetric** type adds iodine reagent from a burette. [7]
 
+**Watch one full run, step by step, with sound (1 min 23 s).** Click the picture:
+
+[![Play the video: Karl Fischer titrator](images/qc/video/09-kf.jpg)](videos/qc/09-kf-how-it-works.mp4)
+
+**Full forms.** KF = Karl Fischer (a person's name, not an acronym).
+
 **What the analyst checks.** Low, steady background drift, fresh drying tube, check with a certified water standard.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/02-physical-instruments.md#9-karl-fischer-titrator) (10 scripts).
 
 ### 5.3 Freezing point osmometer
 
@@ -246,7 +324,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** Dissolved particles lower the freezing point of water by 1.858 °C for each osmole per kilogram. The instrument cools the sample below 0 °C without letting it freeze, then triggers freezing. The temperature jumps up and holds at the freezing point, which a very sensitive thermistor reads. Blood is about 290 mOsm/kg. [8]
 
+**Watch one full run, step by step, with sound (1 min 32 s).** Click the picture:
+
+[![Play the video: Freezing point osmometer](images/qc/video/10-osmometer.jpg)](videos/qc/10-osmometer-how-it-works.mp4)
+
+**Full forms.** mOsm/kg = Milliosmole per Kilogram.
+
 **What the analyst checks.** Calibration standards on both sides of the expected value, no air bubbles in the tube.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/02-physical-instruments.md#10-freezing-point-osmometer) (8 scripts).
 
 ### 5.4 Analytical balance
 
@@ -259,7 +345,13 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** The pan rests on an electromagnetic cell. The balance passes current through a coil until the magnetic force exactly holds up the load. The current needed gives the weight. The glass draft shield keeps moving air off the pan.
 
+**Watch one full run, step by step, with sound (1 min 11 s).** Click the picture:
+
+[![Play the video: Analytical balance](images/qc/video/11-balance.jpg)](videos/qc/11-balance-how-it-works.mp4)
+
 **What the analyst checks.** Level bubble centred, daily check with certified weights, doors shut, sample at room temperature.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/02-physical-instruments.md#11-analytical-balance) (11 scripts).
 
 ### 5.5 Moisture analyser (loss on drying)
 
@@ -272,7 +364,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** A built-in balance weighs the sample while a halogen lamp heats it. The instrument follows the weight until it stops falling and reports the loss as a percentage. It counts **everything** that evaporates, including solvents, so it is not the same as Karl Fischer.
 
+**Watch one full run, step by step, with sound (1 min 13 s).** Click the picture:
+
+[![Play the video: Moisture analyser (loss on drying)](images/qc/video/12-moisture.jpg)](videos/qc/12-moisture-how-it-works.mp4)
+
+**Full forms.** LOD = Loss on Drying.
+
 **What the analyst checks.** Thin even layer, a temperature that does not burn the sample, balance and temperature calibration.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/02-physical-instruments.md#12-moisture-analyser-loss-on-drying) (7 scripts).
 
 ### 5.6 Rotational viscometer
 
@@ -285,7 +385,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** A motor turns a spindle in the liquid through a calibrated spring. Thicker liquid drags more on the spindle and twists the spring further. That twist is converted into viscosity in centipoise (1 cP = 1 mPa·s). [9]
 
+**Watch one full run, step by step, with sound (1 min 22 s).** Click the picture:
+
+[![Play the video: Rotational viscometer](images/qc/video/13-viscometer.jpg)](videos/qc/13-viscometer-how-it-works.mp4)
+
+**Full forms.** cP = Centipoise, a unit of viscosity (1 cP = 1 mPa·s); mPa·s = Millipascal-second.
+
 **What the analyst checks.** Right spindle and speed so the torque reading is between 10 and 100 %, steady temperature, no bubbles.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/02-physical-instruments.md#13-rotational-viscometer) (9 scripts).
 
 ---
 
@@ -304,7 +412,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** Six 1 litre round-bottom vessels sit at **37.0 ± 0.5 °C**, body temperature. One tablet goes in each. A paddle (Apparatus 2) or a mesh basket (Apparatus 1) turns at a fixed speed, 25 mm above the vessel bottom. Liquid is drawn out at set times and measured by UV or HPLC to see what percentage has dissolved. The picture shows both types side by side; a real test uses one. [10]
 
+**Watch one full run, step by step, with sound (1 min 41 s).** Click the picture:
+
+[![Play the video: Dissolution tester](images/qc/video/14-dissolution.jpg)](videos/qc/14-dissolution-how-it-works.mp4)
+
+**Full forms.** UV = Ultraviolet; HPLC = High-Performance Liquid Chromatography.
+
 **What the analyst checks.** Speed within ±4 %, straight centred shafts, degassed medium, and exact sampling times.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/03-tablet-testers.md#14-dissolution-tester) (13 scripts).
 
 ### 6.2 Disintegration tester
 
@@ -317,7 +433,13 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** Six tubes with a wire mesh floor hold one tablet each. The rack moves up and down **29 to 32 times a minute** through 53 to 57 mm in liquid at 37 ± 2 °C. The test passes when every tablet has broken up and gone through the mesh in the time allowed. If one or two fail, 12 more are tested and at least 16 of the 18 must pass. It shows break-up only, not whether the drug has dissolved. [11]
 
+**Watch one full run, step by step, with sound (1 min 18 s).** Click the picture:
+
+[![Play the video: Disintegration tester](images/qc/video/15-disintegration.jpg)](videos/qc/15-disintegration-how-it-works.mp4)
+
 **What the analyst checks.** Stroke rate, temperature, and no damaged mesh.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/03-tablet-testers.md#15-disintegration-tester) (8 scripts).
 
 ### 6.3 Tablet hardness tester
 
@@ -329,7 +451,13 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** A motor pushes a moving jaw towards a fixed one with the tablet between them. A load cell records the force at the moment the tablet breaks. The European method tests 10 tablets and reports mean, lowest and highest force in newtons. [12]
 
+**Watch one full run, step by step, with sound (1 min 09 s).** Click the picture:
+
+[![Play the video: Tablet hardness tester](images/qc/video/16-hardness.jpg)](videos/qc/16-hardness-how-it-works.mp4)
+
 **What the analyst checks.** Remove fragments before each tablet, place each tablet the same way round, force calibration.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/03-tablet-testers.md#16-tablet-hardness-tester) (8 scripts).
 
 ### 6.4 Friability tester
 
@@ -341,7 +469,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** Tablets are dusted, weighed and placed in a clear drum about 287 mm across. A curved arm lifts and drops them on every turn, at about **25 rpm for 100 turns**. They are dusted and weighed again. For most products a loss of up to **1.0 %** is acceptable, and any cracked or broken tablet fails. [13]
 
+**Watch one full run, step by step, with sound (1 min 15 s).** Click the picture:
+
+[![Play the video: Friability tester](images/qc/video/17-friability.jpg)](videos/qc/17-friability-how-it-works.mp4)
+
+**Full forms.** rpm = Revolutions Per Minute.
+
 **What the analyst checks.** Drum speed, turn counter, and careful dedusting before both weighings.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/03-tablet-testers.md#17-friability-tester) (7 scripts).
 
 ---
 
@@ -360,7 +496,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** A syringe draws the liquid through a thin channel crossed by a laser. Each particle casts a small shadow on the detector. The depth of the shadow gives the size, and the number of shadows gives the count. Four portions of about 5 mL are measured and the first is thrown away. [14]
 
+**Watch one full run, step by step, with sound (1 min 32 s).** Click the picture:
+
+[![Play the video: Liquid particle counter (light obscuration)](images/qc/video/18-particles.jpg)](videos/qc/18-particles-how-it-works.mp4)
+
+**Full forms.** µm = Micrometre (a thousandth of a millimetre).
+
 **What the analyst checks.** Particle-free water blank, clean glassware, no air bubbles, because bubbles are counted as particles.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#18-liquid-particle-counter-light-obscuration) (10 scripts).
 
 ### 7.2 Endotoxin reader (LAL test)
 
@@ -373,7 +517,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** Endotoxin comes from the outer wall of Gram-negative bacteria and can cause fever even when the bacteria are dead. A reagent made from horseshoe crab blood reacts with it. In the kinetic colour method, the plate is kept at 37 ± 1 °C and the reader times how quickly each well turns yellow. **Faster colour means more endotoxin.** Other versions look for cloudiness or a solid gel. [15]
 
+**Watch one full run, step by step, with sound (1 min 35 s).** Click the picture:
+
+[![Play the video: Endotoxin reader (LAL test)](images/qc/video/19-reader.jpg)](videos/qc/19-reader-how-it-works.mp4)
+
+**Full forms.** LAL = Limulus Amebocyte Lysate; CSE = Control Standard Endotoxin; LRW = LAL Reagent Water (endotoxin-free water).
+
 **What the analyst checks.** Standard curve, spiked samples to prove the product does not block the reaction, endotoxin-free tips and tubes.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#19-endotoxin-reader-lal-test) (12 scripts).
 
 ### 7.3 Sterility test pump and canisters
 
@@ -385,7 +537,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** The pump sends equal amounts of product into two closed canisters. A 0.45 µm membrane in each one traps any microbes. After rinsing, one canister is filled with FTM medium (30 to 35 °C) and the other with SCDM medium (20 to 25 °C). Both are incubated for **14 days**. Clear liquid passes, and cloudy liquid means growth that must be investigated. The pump is used inside an isolator or clean air cabinet, so the analyst does not add microbes. [16]
 
+**Watch one full run, step by step, with sound (1 min 51 s).** Click the picture:
+
+[![Play the video: Sterility test pump and canisters](images/qc/video/20-sterility.jpg)](videos/qc/20-sterility-how-it-works.mp4)
+
+**Full forms.** FTM = Fluid Thioglycollate Medium; SCDM = Soybean Casein Digest Medium; µm = Micrometre (a thousandth of a millimetre).
+
 **What the analyst checks.** Negative controls, proof that the media support growth, and proof that rinsing removes any antibiotic effect.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#20-sterility-test-pump-and-canisters) (11 scripts).
 
 ### 7.4 Microbial air sampler and plates
 
@@ -398,7 +558,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** A fan pulls a measured volume of air, usually 1,000 litres, through a lid with many small holes. Microbes in the air hit the agar plate below and stick. After incubation each one grows into a visible colony, and the result is colony forming units per cubic metre (CFU/m³). A settle plate has no pump: it is simply left open. [17]
 
+**Watch one full run, step by step, with sound (1 min 25 s).** Click the picture:
+
+[![Play the video: Microbial air sampler and plates](images/qc/video/21-airsampler.jpg)](videos/qc/21-airsampler-how-it-works.mp4)
+
+**Full forms.** CFU = Colony Forming Unit.
+
 **What the analyst checks.** Airflow calibration, lid sterilised between uses, plates checked for growth before use.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#21-microbial-air-sampler-and-plates) (10 scripts).
 
 ### 7.5 Airborne particle counter
 
@@ -410,7 +578,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** A pump draws air through a laser beam. Each particle scatters a flash of light, and a brighter flash means a bigger particle. The result comes in seconds, but it cannot tell dust from living microbes. That is why it is used together with the air sampler above. [18]
 
+**Watch one full run, step by step, with sound (1 min 26 s).** Click the picture:
+
+[![Play the video: Airborne particle counter](images/qc/video/22-airparticle.jpg)](videos/qc/22-airparticle-how-it-works.mp4)
+
+**Full forms.** EU = European Union; µm = Micrometre (a thousandth of a millimetre).
+
 **What the analyst checks.** Zero-count check with a filter, flow calibration, short tubing, probe facing the airflow.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#22-airborne-particle-counter) (10 scripts).
 
 ### 7.6 Microbiological incubator
 
@@ -422,7 +598,13 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** A heater, a cooler and a fan keep the whole cabinet at one temperature for days. Labs keep several, because bacteria and moulds prefer different temperatures. The two sterility test ranges are 30 to 35 °C and 20 to 25 °C. [16]
 
+**Watch one full run, step by step, with sound (1 min 21 s).** Click the picture:
+
+[![Play the video: Microbiological incubator](images/qc/video/23-incubator.jpg)](videos/qc/23-incubator-how-it-works.mp4)
+
 **What the analyst checks.** Temperature mapping of all shelves, an independent alarm, and not overfilling the shelves.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#23-microbiological-incubator) (10 scripts).
 
 ### 7.7 Biosafety cabinet (Class II)
 
@@ -434,7 +616,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** Room air is pulled into the front grille, which protects the analyst. HEPA-filtered air flows down over the work, which protects the sample. Air leaving the cabinet also passes through a HEPA filter, which protects the room. Fast arm movements break this air curtain. [19]
 
+**Watch one full run, step by step, with sound (1 min 25 s).** Click the picture:
+
+[![Play the video: Biosafety cabinet (Class II)](images/qc/video/24-bsc.jpg)](videos/qc/24-bsc-how-it-works.mp4)
+
+**Full forms.** BSC = Biosafety Cabinet; HEPA = High Efficiency Particulate Air (filter).
+
 **What the analyst checks.** Airflow alarm, yearly certification, clear grilles, and wiping down before and after use.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#24-biosafety-cabinet-class-ii) (11 scripts).
 
 ### 7.8 Light microscope
 
@@ -447,7 +637,13 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** Light from below passes through the stained slide. The objective lens enlarges the image and the eyepiece enlarges it again, so 100x and 10x give 1000x. Gram-positive bacteria stain purple and Gram-negative ones stain pink.
 
+**Watch one full run, step by step, with sound (1 min 23 s).** Click the picture:
+
+[![Play the video: Light microscope](images/qc/video/25-microscope.jpg)](videos/qc/25-microscope-how-it-works.mp4)
+
 **What the analyst checks.** Clean lenses, immersion oil only on the 100x lens, a scale calibrated with a stage micrometer.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#25-light-microscope) (9 scripts).
 
 ---
 
@@ -465,7 +661,15 @@ The selection was checked against the equipment list that the World Health Organ
 
 **How it works.** The chamber holds temperature and humidity steady while packs wait on the shelves. Samples are pulled at set months and sent through the tests above. ICH conditions for ordinary products are 25 °C and 60 % RH (long term) and 40 °C and 75 % RH (accelerated, 6 months). Refrigerated products such as many injections are stored at 5 ± 3 °C. [20]
 
+**Watch one full run, step by step, with sound (1 min 28 s).** Click the picture:
+
+[![Play the video: Stability chamber](images/qc/video/26-stability.jpg)](videos/qc/26-stability-how-it-works.mp4)
+
+**Full forms.** ICH = International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use; RH = Relative Humidity.
+
 **What the analyst checks.** Mapping of all shelves, continuous recording, alarms, and backup power.
+
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/05-stability-chamber.md#26-stability-chamber) (13 scripts).
 
 ---
 
@@ -514,7 +718,7 @@ These have no picture here because they are less common or simpler.
 ## 11. Rules that apply to every instrument
 
 - **Calibrate** on a written schedule. An instrument that fails calibration must not be used. [21]
-- **Qualify** before first use: installation (IQ), operation (OQ), performance (PQ).
+- **Qualify** before first use: Installation Qualification (IQ), Operational Qualification (OQ), Performance Qualification (PQ). See the [master guide with all test scripts](qc-qualification/00-iq-oq-pq-master-guide.md).
 - **Check before use:** weights for the balance, buffers for the pH meter, system suitability for HPLC.
 - **Keep all the data,** including failed runs. A failing result starts an investigation. It is not simply tested again until it passes. [21]
 
@@ -527,7 +731,64 @@ These have no picture here because they are less common or simpler.
 5. Why does the airborne particle counter give a result in seconds, while the microbial air sampler needs days?
 6. On the HPLC picture, trace the path of the solvent from bottle to detector.
 
-## 13. Resources
+## 13. Full forms
+
+| Short | Full form |
+|---|---|
+| ATR | Attenuated Total Reflectance |
+| BMBL | Biosafety in Microbiological and Biomedical Laboratories (a handbook) |
+| BSC | Biosafety Cabinet |
+| CDC | Centers for Disease Control and Prevention (United States) |
+| CFR | Code of Federal Regulations (United States) |
+| CFU | Colony Forming Unit |
+| cP | Centipoise, a unit of viscosity (1 cP = 1 mPa·s) |
+| CSE | Control Standard Endotoxin |
+| DMF | Dimethylformamide |
+| DNA | Deoxyribonucleic Acid |
+| ELISA | Enzyme-Linked Immunosorbent Assay |
+| EMA | European Medicines Agency |
+| EU | European Union. In an endotoxin result, EU means Endotoxin Unit |
+| FID | Flame Ionisation Detector |
+| FTIR, FT-IR | Fourier Transform Infrared |
+| FTM | Fluid Thioglycollate Medium |
+| GC | Gas Chromatography |
+| GC-FID | Gas Chromatography with a Flame Ionisation Detector |
+| HEPA | High Efficiency Particulate Air (filter) |
+| HPLC | High-Performance Liquid Chromatography |
+| ICH | International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use |
+| ICP-MS | Inductively Coupled Plasma-Mass Spectrometry |
+| IQ | Installation Qualification |
+| KF | Karl Fischer (a person's name, not an acronym) |
+| LAL | Limulus Amebocyte Lysate |
+| LC | Liquid Chromatography |
+| LC-MS | Liquid Chromatography-Mass Spectrometry |
+| LOD | Loss on Drying. In method validation, LOD means Limit of Detection |
+| LRW | LAL Reagent Water (endotoxin-free water) |
+| MIT | Massachusetts Institute of Technology |
+| mOsm/kg | Milliosmole per Kilogram |
+| m/z | Mass-to-Charge Ratio |
+| NIH | National Institutes of Health (United States) |
+| OQ | Operational Qualification |
+| PCR | Polymerase Chain Reaction |
+| pH | Usually read as Potential of Hydrogen |
+| PMDA | Pharmaceuticals and Medical Devices Agency (Japan) |
+| ppb, ppm | Parts Per Billion, Parts Per Million |
+| PQ | Performance Qualification |
+| QA | Quality Assurance |
+| QC | Quality Control |
+| Q-TOF | Quadrupole Time-Of-Flight |
+| RH | Relative Humidity |
+| rpm | Revolutions Per Minute |
+| SCDM | Soybean Casein Digest Medium |
+| TOC | Total Organic Carbon |
+| TOF | Time-Of-Flight |
+| UPLC | Ultra-Performance Liquid Chromatography |
+| USP | United States Pharmacopeia |
+| UV | Ultraviolet |
+| UV-Vis | Ultraviolet-Visible |
+| WHO | World Health Organization |
+
+## 14. Resources
 
 Read on 30 Dec 2026.
 
@@ -560,4 +821,5 @@ Read on 30 Dec 2026.
 - All "What the analyst checks" lines, unless the number is in the source for that section.
 - How the airborne counter detects particles, the 4-hour settle plate limit shown on the picture, and the blood osmolality figure.
 - The product test table, sections 9 and 10, and the IQ, OQ and PQ line.
+- The videos. They follow the same sources as the text, with general knowledge for routine steps and example numbers.
 - The shape and layout of the drawn instruments. They were modelled from these sources and general knowledge of typical instruments, not copied from any one maker.
