@@ -4,7 +4,7 @@
 
 **IQ** (Installation Qualification) asks: is it installed correctly? **OQ** (Operational Qualification) asks: does each function work? **PQ** (Performance Qualification) asks: does it work for our own samples, with our own people?
 
-**How to use this page.** Scripts that are the same for every instrument (IQ-1 to IQ-6 and OQ-1 to OQ-4) are written once, in the [master guide](00-iq-oq-pq-master-guide.md#6-shared-iq-scripts). This page has only what is special: a few extra checks for the shared scripts, and the instrument's own scripts. Every script ends with the same [closing steps](00-iq-oq-pq-master-guide.md#closing-steps-for-every-script).
+**How to use this page.** Scripts that are the same for every instrument (IQ-1 to IQ-8 and OQ-1 to OQ-3) are written once, in the [master guide](00-iq-oq-pq-master-guide.md#6-shared-iq-scripts). This page has only what is special: a few extra checks for the shared scripts, and the instrument's own scripts. Every script ends with the same [closing steps](00-iq-oq-pq-master-guide.md#closing-steps-for-every-script).
 
 **About the limits.** A number in square brackets points to the source at the end of the page. The word "(typical)" means general knowledge, not a checked source. The approved protocol, the maker's specification and the pharmacopoeia in force always decide.
 
@@ -27,19 +27,19 @@ A pH meter is simple, so most labs use one short protocol for IQ and OQ. The ele
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-5 | none |
-| OQ | OQ-1 and OQ-2 | OQ-PH-1 and OQ-PH-2 |
+| IQ | IQ-1 to IQ-7 | none |
+| OQ | OQ-1 | OQ-PH-1 and OQ-PH-2 |
 | PQ | none | PQ-PH-1 |
 
-IQ-6, OQ-3 and OQ-4 are added only if the instrument has a computer or stores electronic records.
+IQ-8, OQ-2 and OQ-3 are added only if the instrument has a computer or stores electronic records.
 
 ### PH: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Parts:** Record meter, electrode and temperature probe with serial or lot numbers. Check the electrode for cracks and air bubbles. | Undamaged, recorded |
-| IQ-2 | **Settings:** Check resolution, buffer list, date, time and automatic temperature compensation. | Resolution 0.01 pH or better [1] |
-| IQ-5 | **Buffers:** Check at least four certified buffers, for example pH 2, 4, 7 and 10, and their expiry dates. | In date, traceable |
+| IQ-4 | **Parts:** Record meter, electrode and temperature probe with serial or lot numbers. Check the electrode for cracks and air bubbles. | Undamaged, recorded |
+| IQ-4 | **Settings:** Check resolution, buffer list, date, time and automatic temperature compensation. | Resolution 0.01 pH or better [1] |
+| IQ-7 | **Buffers:** Check at least four certified buffers, for example pH 2, 4, 7 and 10, and their expiry dates. | In date, traceable |
 
 ### PH: own scripts
 
@@ -103,19 +103,19 @@ The titrator is right when it finds the known amount of water in a certified sta
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-5 | none |
-| OQ | OQ-1 and OQ-2 | OQ-KF-1 and OQ-KF-2 |
+| IQ | IQ-1 to IQ-7 | none |
+| OQ | OQ-1 | OQ-KF-1 and OQ-KF-2 |
 | PQ | none | PQ-KF-1 |
 
-IQ-6, OQ-3 and OQ-4 are added only if the instrument has a computer or stores electronic records.
+IQ-8, OQ-2 and OQ-3 are added only if the instrument has a computer or stores electronic records.
 
 ### KF: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Cell and electrodes:** Check glass cell, stirrer, generator electrode, double platinum electrode and drying tube. | Complete, tight, drying agent fresh |
-| IQ-2 | **Reagent and safety:** Check reagent type, expiry date, waste bottle and extraction. | As in the manual |
-| IQ-6 | **Balance and printer link:** Send a weight from the balance to the titrator. | Same value on both |
+| IQ-4 | **Cell and electrodes:** Check glass cell, stirrer, generator electrode, double platinum electrode and drying tube. | Complete, tight, drying agent fresh |
+| IQ-4 | **Reagent and safety:** Check reagent type, expiry date, waste bottle and extraction. | As in the manual |
+| IQ-8 | **Balance and printer link:** Send a weight from the balance to the titrator. | Same value on both |
 
 ### KF: own scripts
 
@@ -183,18 +183,18 @@ The temperature sensor must see differences of a thousandth of a degree. So the 
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-5 | none |
-| OQ | OQ-1 and OQ-2 | OQ-OSM-1 |
+| IQ | IQ-1 to IQ-7 | none |
+| OQ | OQ-1 | OQ-OSM-1 |
 | PQ | none | PQ-OSM-1 |
 
-IQ-6, OQ-3 and OQ-4 are added only if the instrument has a computer or stores electronic records.
+IQ-8, OQ-2 and OQ-3 are added only if the instrument has a computer or stores electronic records.
 
 ### OSM: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-3 | **Place and parts:** Check level bench, no draught, probe straight and clean, sample tubes or tips of the right type. | As in the manual |
-| IQ-5 | **Standards:** Check certificates of 50, 290 and 850 mOsm/kg standards. | In date, traceable |
+| IQ-5 | **Place and parts:** Check level bench, no draught, probe straight and clean, sample tubes or tips of the right type. | As in the manual |
+| IQ-7 | **Standards:** Check certificates of 50, 290 and 850 mOsm/kg standards. | In date, traceable |
 
 ### OSM: own scripts
 
@@ -244,20 +244,20 @@ Almost every other result starts on the balance. The pharmacopoeia asks for two 
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-5 | none |
-| OQ | OQ-1 and OQ-2 | OQ-BAL-1 |
+| IQ | IQ-1 to IQ-7 | none |
+| OQ | OQ-1 | OQ-BAL-1 |
 | PQ | none | PQ-BAL-1 |
 
-IQ-6, OQ-3 and OQ-4 are added only if the instrument has a computer or stores electronic records.
+IQ-8, OQ-2 and OQ-3 are added only if the instrument has a computer or stores electronic records.
 
 ### BAL: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Level and warm-up:** Set the bubble in the centre. Leave the balance switched on for the stated time, often overnight. | Level, warm |
-| IQ-3 | **Table and room:** Check stone table, no vibration, no draught, no direct sun, steady temperature. | As in the manual |
-| IQ-5 | **Weights:** Check the class and certificates of the test weights. | In date, class fits the balance |
-| OQ-2 | **Internal adjustment:** start the built-in adjustment | Finishes without error |
+| IQ-4 | **Level and warm-up:** Set the bubble in the centre. Leave the balance switched on for the stated time, often overnight. | Level, warm |
+| IQ-5 | **Table and room:** Check stone table, no vibration, no draught, no direct sun, steady temperature. | As in the manual |
+| IQ-7 | **Weights:** Check the class and certificates of the test weights. | In date, class fits the balance |
+| OQ-1 | **Internal adjustment:** start the built-in adjustment | Finishes without error |
 
 ### BAL: own scripts
 
@@ -310,19 +310,19 @@ It is a balance and a heater in one box, so both parts are tested, and then both
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-5 | none |
-| OQ | OQ-1 and OQ-2 | OQ-LOD-1 |
+| IQ | IQ-1 to IQ-7 | none |
+| OQ | OQ-1 | OQ-LOD-1 |
 | PQ | none | PQ-LOD-1 |
 
-IQ-6, OQ-3 and OQ-4 are added only if the instrument has a computer or stores electronic records.
+IQ-8, OQ-2 and OQ-3 are added only if the instrument has a computer or stores electronic records.
 
 ### LOD: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Parts:** Check pan holder, aluminium pans, lamp and draft ring. | Complete |
-| IQ-3 | **Place:** Free space around the hot lid, level bench, no draught, nothing that can burn nearby. | As in the manual |
-| OQ-2 | **Lid and switch-off:** open the lid while heating; run a program with a time limit | Heater goes off; program ends as set (typical) |
+| IQ-4 | **Parts:** Check pan holder, aluminium pans, lamp and draft ring. | Complete |
+| IQ-5 | **Place:** Free space around the hot lid, level bench, no draught, nothing that can burn nearby. | As in the manual |
+| OQ-1 | **Lid and switch-off:** open the lid while heating; run a program with a time limit | Heater goes off; program ends as set (typical) |
 
 ### LOD: own scripts
 
@@ -371,18 +371,18 @@ The spring measures the drag. A standard fluid with a certified viscosity shows 
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-5 | none |
-| OQ | OQ-1 and OQ-2 | OQ-VISC-1 and OQ-VISC-2 |
+| IQ | IQ-1 to IQ-7 | none |
+| OQ | OQ-1 | OQ-VISC-1 and OQ-VISC-2 |
 | PQ | none | PQ-VISC-1 |
 
-IQ-6, OQ-3 and OQ-4 are added only if the instrument has a computer or stores electronic records.
+IQ-8, OQ-2 and OQ-3 are added only if the instrument has a computer or stores electronic records.
 
 ### VISC: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Set-up:** Level the instrument. Check guard leg, spindle set, coupling thread and temperature probe. | Level, no bent spindle |
-| IQ-3 | **Temperature bath:** Check bath, tubing and thermometer. | Steady at 25.0 °C |
+| IQ-4 | **Set-up:** Level the instrument. Check guard leg, spindle set, coupling thread and temperature probe. | Level, no bent spindle |
+| IQ-5 | **Temperature bath:** Check bath, tubing and thermometer. | Steady at 25.0 °C |
 
 ### VISC: own scripts
 

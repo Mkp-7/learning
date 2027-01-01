@@ -4,7 +4,7 @@
 
 **IQ** (Installation Qualification) asks: is it installed correctly? **OQ** (Operational Qualification) asks: does each function work? **PQ** (Performance Qualification) asks: does it work for our own samples, with our own people?
 
-**How to use this page.** Scripts that are the same for every instrument (IQ-1 to IQ-6 and OQ-1 to OQ-4) are written once, in the [master guide](00-iq-oq-pq-master-guide.md#6-shared-iq-scripts). This page has only what is special: a few extra checks for the shared scripts, and the instrument's own scripts. Every script ends with the same [closing steps](00-iq-oq-pq-master-guide.md#closing-steps-for-every-script).
+**How to use this page.** Scripts that are the same for every instrument (IQ-1 to IQ-8 and OQ-1 to OQ-3) are written once, in the [master guide](00-iq-oq-pq-master-guide.md#6-shared-iq-scripts). This page has only what is special: a few extra checks for the shared scripts, and the instrument's own scripts. Every script ends with the same [closing steps](00-iq-oq-pq-master-guide.md#closing-steps-for-every-script).
 
 **About the limits.** A number in square brackets points to the source at the end of the page. The word "(typical)" means general knowledge, not a checked source. The approved protocol, the maker's specification and the pharmacopoeia in force always decide.
 
@@ -25,19 +25,19 @@ There are two ways to prove it works. Mechanical qualification measures every di
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-5 | none |
-| OQ | OQ-1 and OQ-2 | OQ-DIS-1 and OQ-DIS-2 |
+| IQ | IQ-1 to IQ-7 | none |
+| OQ | OQ-1 | OQ-DIS-1 and OQ-DIS-2 |
 | PQ | none | PQ-DIS-1 |
 
-IQ-6, OQ-3 and OQ-4 are added only if the instrument has a computer or stores electronic records.
+IQ-8, OQ-2 and OQ-3 are added only if the instrument has a computer or stores electronic records.
 
 ### DIS: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Vessels, paddles, baskets:** Record a number for each vessel, shaft, paddle and basket. Check for scratches, rust and bent mesh. Check size certificates. | All parts numbered, certificates filed |
-| IQ-2 | **Bath and heater:** Fill the bath, check for leaks, circulation and water cleaner. | No leak |
-| IQ-3 | **Bench and vibration:** Check level bench and no vibration from pumps, shakers or a centrifuge nearby. | Level, quiet |
+| IQ-4 | **Vessels, paddles, baskets:** Record a number for each vessel, shaft, paddle and basket. Check for scratches, rust and bent mesh. Check size certificates. | All parts numbered, certificates filed |
+| IQ-4 | **Bath and heater:** Fill the bath, check for leaks, circulation and water cleaner. | No leak |
+| IQ-5 | **Bench and vibration:** Check level bench and no vibration from pumps, shakers or a centrifuge nearby. | Level, quiet |
 
 ### DIS: own scripts
 
@@ -111,16 +111,16 @@ The pharmacopoeia fixes stroke, temperature and the size of tubes and mesh. So o
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-5 | none |
-| OQ | OQ-1 and OQ-2 | OQ-DT-1 |
+| IQ | IQ-1 to IQ-7 | none |
+| OQ | OQ-1 | OQ-DT-1 |
 | PQ | none | PQ-DT-1 |
 
 ### DT: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Basket parts:** Measure tubes, discs and mesh opening with a calliper or gauge. | Mesh 1.8 to 2.2 mm [3] [4] |
-| IQ-2 | **Bath:** Fill, check for leaks, check circulation. | No leak |
+| IQ-4 | **Basket parts:** Measure tubes, discs and mesh opening with a calliper or gauge. | Mesh 1.8 to 2.2 mm [3] [4] |
+| IQ-4 | **Bath:** Fill, check for leaks, check circulation. | No leak |
 
 ### DT: own scripts
 
@@ -172,18 +172,18 @@ The load cell is checked with weights or a reference load cell. Weights are in k
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-5 | none |
-| OQ | OQ-1 and OQ-2 | OQ-HARD-1 and OQ-HARD-2 |
+| IQ | IQ-1 to IQ-7 | none |
+| OQ | OQ-1 | OQ-HARD-1 and OQ-HARD-2 |
 | PQ | none | PQ-HARD-1 |
 
-IQ-6, OQ-3 and OQ-4 are added only if the instrument has a computer or stores electronic records.
+IQ-8, OQ-2 and OQ-3 are added only if the instrument has a computer or stores electronic records.
 
 ### HARD: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Jaws:** Check that jaws are clean, flat and parallel, with a feeler gauge or light gap. | Parallel [5] |
-| IQ-2 | **Settings:** Record unit (N), test mode (constant speed or constant force) and its value. | 20 N per second or less, or 3.5 mm per second or less [5] |
+| IQ-4 | **Jaws:** Check that jaws are clean, flat and parallel, with a feeler gauge or light gap. | Parallel [5] |
+| IQ-4 | **Settings:** Record unit (N), test mode (constant speed or constant force) and its value. | 20 N per second or less, or 3.5 mm per second or less [5] |
 
 ### HARD: own scripts
 
@@ -246,16 +246,16 @@ The pharmacopoeia fixes drum size, speed and number of turns. So one OQ script i
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-5 | none |
-| OQ | OQ-1 and OQ-2 | OQ-FRI-1 |
+| IQ | IQ-1 to IQ-7 | none |
+| OQ | OQ-1 | OQ-FRI-1 |
 | PQ | none | PQ-FRI-1 |
 
 ### FRI: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Drum dimensions:** Measure inner diameter (283 to 291 mm), depth (36 to 40 mm) and arm radius. | As in the pharmacopoeia [6] |
-| IQ-2 | **Surface:** Check that the drum is clear, smooth and free of static dust. | No scratch, no crack |
+| IQ-4 | **Drum dimensions:** Measure inner diameter (283 to 291 mm), depth (36 to 40 mm) and arm radius. | As in the pharmacopoeia [6] |
+| IQ-4 | **Surface:** Check that the drum is clear, smooth and free of static dust. | No scratch, no crack |
 
 ### FRI: own scripts
 

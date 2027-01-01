@@ -4,7 +4,7 @@
 
 **IQ** (Installation Qualification) asks: is it installed correctly? **OQ** (Operational Qualification) asks: does each function work? **PQ** (Performance Qualification) asks: does it work for our own samples, with our own people?
 
-**How to use this page.** Scripts that are the same for every instrument (IQ-1 to IQ-6 and OQ-1 to OQ-4) are written once, in the [master guide](00-iq-oq-pq-master-guide.md#6-shared-iq-scripts). This page has only what is special: a few extra checks for the shared scripts, and the instrument's own scripts. Every script ends with the same [closing steps](00-iq-oq-pq-master-guide.md#closing-steps-for-every-script).
+**How to use this page.** Scripts that are the same for every instrument (IQ-1 to IQ-8 and OQ-1 to OQ-3) are written once, in the [master guide](00-iq-oq-pq-master-guide.md#6-shared-iq-scripts). This page has only what is special: a few extra checks for the shared scripts, and the instrument's own scripts. Every script ends with the same [closing steps](00-iq-oq-pq-master-guide.md#closing-steps-for-every-script).
 
 **About the limits.** A number in square brackets points to the source at the end of the page. The word "(typical)" means general knowledge, not a checked source. The approved protocol, the maker's specification and the pharmacopoeia in force always decide.
 
@@ -29,16 +29,16 @@ Three things must be right: the volume that is drawn, the size that is reported 
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-6 | none |
-| OQ | OQ-1 to OQ-4 | OQ-LPC-1 and OQ-LPC-2 |
+| IQ | IQ-1 to IQ-8 | none |
+| OQ | OQ-1 to OQ-3 | OQ-LPC-1 and OQ-LPC-2 |
 | PQ | none | PQ-LPC-1 |
 
 ### LPC: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Sensor and syringe:** Record sensor range, serial number, syringe size and probe length. | Sensor covers 10 µm and 25 µm |
-| IQ-3 | **Clean place:** Set up in filtered air, away from printers and paper. | Low dust |
+| IQ-4 | **Sensor and syringe:** Record sensor range, serial number, syringe size and probe length. | Sensor covers 10 µm and 25 µm |
+| IQ-5 | **Clean place:** Set up in filtered air, away from printers and paper. | Low dust |
 
 ### LPC: own scripts
 
@@ -107,18 +107,18 @@ Reader, incubator and software are one system. The maker sells a test plate with
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-6 | none |
-| OQ | OQ-1 to OQ-4 | OQ-LAL-1 and OQ-LAL-2 |
+| IQ | IQ-1 to IQ-8 | none |
+| OQ | OQ-1 to OQ-3 | OQ-LAL-1 and OQ-LAL-2 |
 | PQ | none | PQ-LAL-1 |
 
 ### LAL: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Reader and computer:** Record serial numbers, software version and filter wavelengths (405 nm). | As ordered [3] |
-| IQ-5 | **Test plate:** Check the certificate of the absorbance test plate. | In date |
-| IQ-6 | **Method files:** Check template, onset colour value, reading interval and who may change them. | Locked for analysts |
-| OQ-2 | **Self test:** start the built-in test of lamp, filters and electronics | Pass [4] |
+| IQ-4 | **Reader and computer:** Record serial numbers, software version and filter wavelengths (405 nm). | As ordered [3] |
+| IQ-7 | **Test plate:** Check the certificate of the absorbance test plate. | In date |
+| IQ-8 | **Method files:** Check template, onset colour value, reading interval and who may change them. | Locked for analysts |
+| OQ-1 | **Self test:** start the built-in test of lamp, filters and electronics | Pass [4] |
 
 ### LAL: own scripts
 
@@ -184,19 +184,19 @@ The pump itself is simple, so it has one OQ script. The large part is PQ: proof 
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-5 | none |
-| OQ | OQ-1 and OQ-2 | OQ-STER-1 |
+| IQ | IQ-1 to IQ-7 | none |
+| OQ | OQ-1 | OQ-STER-1 |
 | PQ | none | PQ-STER-1 and PQ-STER-2 |
 
-IQ-6, OQ-3 and OQ-4 are added only if the instrument has a computer or stores electronic records.
+IQ-8, OQ-2 and OQ-3 are added only if the instrument has a computer or stores electronic records.
 
 ### STER: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Pump and place:** Check pump, bottle holder, foot switch and drain. Check that it fits in the isolator or clean bench. | Complete, surfaces can be disinfected |
-| IQ-2 | **Canister sets:** Record type, 0.45 µm membrane, sterility certificate and expiry date. | As in the method |
-| OQ-2 | **Controls:** test start, stop, foot switch, open pump head and alarms | Each works; pump stops when the head is open (typical) |
+| IQ-4 | **Pump and place:** Check pump, bottle holder, foot switch and drain. Check that it fits in the isolator or clean bench. | Complete, surfaces can be disinfected |
+| IQ-4 | **Canister sets:** Record type, 0.45 µm membrane, sterility certificate and expiry date. | As in the method |
+| OQ-1 | **Controls:** test start, stop, foot switch, open pump head and alarms | Each works; pump stops when the head is open (typical) |
 
 ### STER: own scripts
 
@@ -264,8 +264,8 @@ The two questions are: is the air volume right, and does the sampler catch livin
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-5 | none |
-| OQ | OQ-1 and OQ-2 | OQ-MAS-1 |
+| IQ | IQ-1 to IQ-7 | none |
+| OQ | OQ-1 | OQ-MAS-1 |
 | PQ | none | PQ-MAS-1 |
 
 ### MAS: extra checks in the shared scripts
@@ -273,9 +273,9 @@ The two questions are: is the air volume right, and does the sampler catch livin
 | Add to | Check | Accept if |
 |---|---|---|
 | IQ-1 | **Maker's efficiency report:** File the reports on physical efficiency (d50) and biological efficiency. | Report according to EN 17141 or ISO 14698 [9] |
-| IQ-2 | **Set:** Record sampler, head, battery and charger. Check that your plate size fits the head. | Correct distance between plate and lid |
-| IQ-2 | **Head:** Check that all holes are open and that the head can be sterilised. | No blocked hole |
-| OQ-2 | **Battery alarm:** run full cycles until the low-battery alarm, then measure the flow | Flow still within the limit at the alarm (typical) |
+| IQ-4 | **Set:** Record sampler, head, battery and charger. Check that your plate size fits the head. | Correct distance between plate and lid |
+| IQ-4 | **Head:** Check that all holes are open and that the head can be sterilised. | No blocked hole |
+| OQ-1 | **Battery alarm:** run full cycles until the low-battery alarm, then measure the flow | Flow still within the limit at the alarm (typical) |
 
 ### MAS: own scripts
 
@@ -327,17 +327,17 @@ The full calibration needs a laboratory with known particles, so it goes to a se
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-6 | none |
-| OQ | OQ-1 to OQ-4 | OQ-APC-1 and OQ-APC-2 |
+| IQ | IQ-1 to IQ-8 | none |
+| OQ | OQ-1 to OQ-3 | OQ-APC-1 and OQ-APC-2 |
 | PQ | none | PQ-APC-1 |
 
 ### APC: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Set:** Record counter, probe, tubing length, zero filter, printer and battery. | Tubing short, as the maker allows |
-| IQ-5 | **Certificate:** File the ISO 21501-4 calibration certificate. | In date, no failed point |
-| OQ-2 | **Count alarm:** set a low alarm limit and draw room air | Alarm sounds (typical) |
+| IQ-4 | **Set:** Record counter, probe, tubing length, zero filter, printer and battery. | Tubing short, as the maker allows |
+| IQ-7 | **Certificate:** File the ISO 21501-4 calibration certificate. | In date, no failed point |
+| OQ-1 | **Count alarm:** set a low alarm limit and draw room air | Alarm sounds (typical) |
 
 ### APC: own scripts
 
@@ -402,20 +402,20 @@ The display shows one point only. Mapping with many probes shows the coldest and
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-5 | none |
-| OQ | OQ-1 to OQ-3 | OQ-INC-1 to OQ-INC-3 |
+| IQ | IQ-1 to IQ-7 | none |
+| OQ | OQ-1 and OQ-2 | OQ-INC-1 to OQ-INC-3 |
 | PQ | none | PQ-INC-1 |
 
-IQ-6 and OQ-4 are added only if the instrument has a computer or stores electronic records.
+IQ-8 and OQ-3 are added only if the instrument has a computer or stores electronic records.
 
 ### INC: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Door, shelves and seals:** Check seals with a strip of paper, count the shelves. | Paper is held on all sides |
-| IQ-3 | **Place and power:** Check free space around the cabinet, level feet, no direct sun, emergency power socket. | As in the manual [11] |
-| IQ-5 | **Sensors:** Record controller, built-in probe and independent probe with calibration certificates. | In date |
-| OQ-3 | **Holding time:** leave the mapping probes in, switch the power off and note when the first probe leaves the range | Holding time recorded; same setpoint after restart [12] |
+| IQ-4 | **Door, shelves and seals:** Check seals with a strip of paper, count the shelves. | Paper is held on all sides |
+| IQ-5 | **Place and power:** Check free space around the cabinet, level feet, no direct sun, emergency power socket. | As in the manual [11] |
+| IQ-7 | **Sensors:** Record controller, built-in probe and independent probe with calibration certificates. | In date |
+| OQ-2 | **Holding time:** leave the mapping probes in, switch the power off and note when the first probe leaves the range | Holding time recorded; same setpoint after restart [12] |
 
 ### INC: own scripts
 
@@ -498,19 +498,19 @@ These tests protect people. They are done by a certified field tester, after ins
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-5 | none |
-| OQ | OQ-1 and OQ-2 | OQ-BSC-1 and OQ-BSC-2 |
+| IQ | IQ-1 to IQ-7 | none |
+| OQ | OQ-1 | OQ-BSC-1 and OQ-BSC-2 |
 | PQ | none | PQ-BSC-1 |
 
 ### BSC: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Type and connection:** Record type (for example A2), serial number, filter certificates and exhaust connection. | As ordered |
-| IQ-3 | **Place:** Check distance from doors, windows, air outlets and walkways, and the space above the exhaust. | No draught in front (typical) |
-| IQ-3 | **Services:** Check level stand, power, lamp, socket and gas valve. | Work |
-| OQ-2 | **Sash and exhaust alarm:** raise the sash; lower the exhaust flow if the cabinet is connected to a duct | Sash alarm works; exhaust alarm at 20 % loss of flow [15] |
-| OQ-2 | **Light, noise, UV lamp:** measure at the work surface | As in the protocol (typical) |
+| IQ-4 | **Type and connection:** Record type (for example A2), serial number, filter certificates and exhaust connection. | As ordered |
+| IQ-5 | **Place:** Check distance from doors, windows, air outlets and walkways, and the space above the exhaust. | No draught in front (typical) |
+| IQ-5 | **Services:** Check level stand, power, lamp, socket and gas valve. | Work |
+| OQ-1 | **Sash and exhaust alarm:** raise the sash; lower the exhaust flow if the cabinet is connected to a duct | Sash alarm works; exhaust alarm at 20 % loss of flow [15] |
+| OQ-1 | **Light, noise, UV lamp:** measure at the work surface | As in the protocol (typical) |
 
 ### BSC: own scripts
 
@@ -575,19 +575,19 @@ If it is used only to look, a check is enough. If sizes are measured, the scale 
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-5 | none |
-| OQ | OQ-1 and OQ-2 | OQ-MIC-1 |
+| IQ | IQ-1 to IQ-7 | none |
+| OQ | OQ-1 | OQ-MIC-1 |
 | PQ | none | PQ-MIC-1 |
 
-IQ-6, OQ-3 and OQ-4 are added only if the instrument has a computer or stores electronic records.
+IQ-8, OQ-2 and OQ-3 are added only if the instrument has a computer or stores electronic records.
 
 ### MIC: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Parts:** Record stand, eyepieces, objectives and camera with serial numbers. | Complete, lenses clean, no scratch or fungus |
-| IQ-3 | **Table:** Check steady table without vibration. | Image does not shake at the highest magnification |
-| OQ-2 | **Light and mechanics:** look at an empty field with each objective; move focus and stage over the whole range; focus and wait five minutes | Even bright field; no jump, focus stays (typical) |
+| IQ-4 | **Parts:** Record stand, eyepieces, objectives and camera with serial numbers. | Complete, lenses clean, no scratch or fungus |
+| IQ-5 | **Table:** Check steady table without vibration. | Image does not shake at the highest magnification |
+| OQ-1 | **Light and mechanics:** look at an empty field with each objective; move focus and stage over the whole range; focus and wait five minutes | Even bright field; no jump, focus stays (typical) |
 
 ### MIC: own scripts
 

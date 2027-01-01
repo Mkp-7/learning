@@ -2,7 +2,7 @@
 
 *Qualification file · how it works, documents, shared test scripts · Written 31 Dec 2026, shortened 1 Jan 2027*
 
-Before a QC (Quality Control) instrument may test a medicine, the company must prove on paper that it was installed correctly, that it works, and that it works for its real job. This proof is called **qualification**. This page explains the whole way and gives the 10 shared scripts, written once. The own scripts of each of the 26 instruments are in five more pages.
+Before a QC (Quality Control) instrument may test a medicine, the company must prove on paper that it was installed correctly, that it works, and that it works for its real job. This proof is called **qualification**. This page explains the whole way and gives the 11 shared scripts, written once. The own scripts of each of the 26 instruments are in five more pages.
 
 | Page | Instruments |
 |---|---|
@@ -12,7 +12,7 @@ Before a QC (Quality Control) instrument may test a medicine, the company must p
 | [Microbiology and Particle Instruments](04-microbiology-and-particle-instruments.md) | Liquid particle counter (light obscuration), Endotoxin reader (LAL test), Sterility test pump and canisters, Microbial air sampler and plates, Airborne particle counter, Microbiological incubator, Biosafety cabinet (Class II), Light microscope |
 | [Stability Chamber](05-stability-chamber.md) | Stability chamber |
 
-Together: 6 shared IQ and 4 shared OQ scripts on this page, plus 50 OQ and 27 PQ scripts for the 26 instruments. So one instrument needs 2 to 5 scripts of its own. [Find your instrument](#12-find-your-instrument).
+Together: 8 shared IQ and 3 shared OQ scripts on this page, plus 50 OQ and 27 PQ scripts for the 26 instruments. So one instrument needs 2 to 5 scripts of its own. [Find your instrument](#12-find-your-instrument).
 
 **About the content.** The scripts are written for learning. They show what is really tested, but they are not a copy of one company's protocol. A number in square brackets points to a source. "(typical)" means general knowledge. The approved protocol, the maker's specification and the pharmacopoeia in force always decide.
 
@@ -109,7 +109,7 @@ A traceability matrix shows that nothing was forgotten. Example for an HPLC syst
 |---|---|---|
 | Flow from 0.5 to 2.0 mL/min within 2 % | Methods use this range | OQ-HPLC-1 |
 | Column at 30 to 60 °C | Two methods run at 60 °C | OQ-HPLC-2 |
-| Audit trail for all changes | Data integrity | OQ-4 |
+| Audit trail for all changes | Data integrity | OQ-3 |
 | Resolution of impurity A and B at least 2.0 | Main stability method | PQ-HPLC-1 |
 
 Test the range that *you* use, and not only the standard values of the service company [4].
@@ -183,7 +183,7 @@ These steps are the same each time, so the scripts do not repeat them.
 
 ## 6. Shared IQ scripts
 
-For a simple instrument (group A or B), IQ-1 to IQ-5 fit on one checklist.
+For a simple instrument (group A or B), IQ-1 to IQ-7 fit on one checklist.
 
 #### IQ-1: Documentation verification
 
@@ -200,7 +200,41 @@ For a simple instrument (group A or B), IQ-1 to IQ-5 fit on one checklist.
 
 - All required documents are present, are the right version and match the instrument
 
-#### IQ-2: Component and physical installation verification
+#### IQ-2: SOP verification
+
+**Objective:** To verify that every needed SOP (Standard Operating Procedure) exists, is approved and fits this instrument.
+
+**Prerequisites:** List of activities: use, cleaning, calibration, maintenance, data. Access to the document system.
+
+**Procedure:**
+
+1. Find the SOP for each activity. Record its number, version, status and effective date.
+2. Take the operation SOP to the instrument and follow it step by step without a sample.
+3. Look for open change requests and draft SOPs.
+
+**Acceptance criteria:**
+
+- One approved and effective SOP for each activity, or a draft that QA allows in writing for the qualification
+- Each step of the SOP fits the instrument
+
+#### IQ-3: SOP training verification
+
+**Objective:** To verify that each person was trained on the current SOP version before doing the work.
+
+**Prerequisites:** SOP verification passed. List of persons and their tasks, also of a service company. Access to the training records.
+
+**Procedure:**
+
+1. List each person, the task and the SOPs needed for it.
+2. Compare the version and date in each training record with the current SOP.
+3. Compare the names with the signature log. Training on the protocol itself is recorded there, separately.
+4. If a training is missing, stop this person's work, train first and write a discrepancy.
+
+**Acceptance criteria:**
+
+- Every person was trained on the current version before the first task
+
+#### IQ-4: Component and physical installation verification
 
 **Objective:** To verify that the right instrument is installed correctly and is undamaged.
 
@@ -220,7 +254,7 @@ For a simple instrument (group A or B), IQ-1 to IQ-5 fit on one checklist.
 - Safety parts are in place
 - Self test passes without an error
 
-#### IQ-3: Utilities and environment verification
+#### IQ-5: Utilities and environment verification
 
 **Objective:** To verify that power, supplies and room meet the maker's requirements.
 
@@ -238,7 +272,7 @@ For a simple instrument (group A or B), IQ-1 to IQ-5 fit on one checklist.
 - Every supply and room value is within the maker's limits
 - No leak
 
-#### IQ-4: Asset registration and preventive maintenance verification
+#### IQ-6: Asset induction and preventive maintenance verification
 
 **Objective:** To verify that the instrument is in the equipment system and will be maintained on time.
 
@@ -253,7 +287,7 @@ For a simple instrument (group A or B), IQ-1 to IQ-5 fit on one checklist.
 
 - Entry is correct and the maintenance is scheduled
 
-#### IQ-5: Critical instrument calibration verification
+#### IQ-7: Critical instrument calibration verification
 
 **Objective:** To verify that all built-in sensors that affect the result are calibrated.
 
@@ -269,7 +303,7 @@ For a simple instrument (group A or B), IQ-1 to IQ-5 fit on one checklist.
 
 - All critical sensors are in date, traceable to a national standard and calibrated over the range you use
 
-#### IQ-6: Software installation verification
+#### IQ-8: Software installation verification
 
 **Objective:** To verify that the approved software is installed correctly. Only for instruments with a computer.
 
@@ -290,26 +324,9 @@ For a simple instrument (group A or B), IQ-1 to IQ-5 fit on one checklist.
 
 ## 7. Shared OQ scripts
 
-OQ-3 and OQ-4 apply only to instruments with a computer or stored records. FDA (Food and Drug Administration) guidance on 21 CFR Part 11 (Title 21 of the Code of Federal Regulations, the American rule for electronic records) asks for access only for authorised people, and recommends audit trails based on a written risk assessment [5]. If several instruments use the same software, test OQ-4 once for the software and refer to that report (typical).
+OQ-2 and OQ-3 apply only to instruments with a computer or stored records. FDA (Food and Drug Administration) guidance on 21 CFR Part 11 (Title 21 of the Code of Federal Regulations, the American rule for electronic records) asks for access only for authorised people, and recommends audit trails based on a written risk assessment [5]. If several instruments use the same software, test OQ-3 once for the software and refer to that report (typical).
 
-#### OQ-1: SOP and training verification
-
-**Objective:** To verify that procedures are ready and the testers are trained.
-
-**Prerequisites:** List of SOPs for use, cleaning, calibration and maintenance.
-
-**Procedure:**
-
-1. Record number, version and status of each SOP.
-2. Read the SOP next to the instrument and check that it fits.
-3. Compare the training records with the names of all testers, also those of a service company.
-
-**Acceptance criteria:**
-
-- All SOPs are suitable and approved, or are drafts that QA allows for the qualification
-- Every tester was trained before the test
-
-#### OQ-2: Equipment functionality verification
+#### OQ-1: Equipment functionality verification
 
 **Objective:** To verify that controls, safety stops and alarms work. Measured performance is tested in the instrument's own scripts.
 
@@ -325,11 +342,11 @@ OQ-3 and OQ-4 apply only to instruments with a computer or stored records. FDA (
 
 - Each function, stop and alarm reacts as the manual describes
 
-#### OQ-3: Power loss and recovery verification
+#### OQ-2: Power loss and recovery verification
 
 **Objective:** To verify that settings and data survive a power cut. Only for instruments with stored settings or a computer.
 
-**Prerequisites:** OQ-2 passed. Settings recorded. The maker allows the test.
+**Prerequisites:** OQ-1 passed. Settings recorded. The maker allows the test.
 
 **Procedure:**
 
@@ -343,7 +360,7 @@ OQ-3 and OQ-4 apply only to instruments with a computer or stored records. FDA (
 - Restarts safely with the same settings
 - No data are lost, or the loss is clearly shown
 
-#### OQ-4: Data integrity and security verification
+#### OQ-3: Data integrity and security verification
 
 **Objective:** To verify that electronic records are complete, protected and traceable. Only for instruments that store records.
 

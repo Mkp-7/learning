@@ -4,7 +4,7 @@
 
 **IQ** (Installation Qualification) asks: is it installed correctly? **OQ** (Operational Qualification) asks: does each function work? **PQ** (Performance Qualification) asks: does it work for our own samples, with our own people?
 
-**How to use this page.** Scripts that are the same for every instrument (IQ-1 to IQ-6 and OQ-1 to OQ-4) are written once, in the [master guide](00-iq-oq-pq-master-guide.md#6-shared-iq-scripts). This page has only what is special: a few extra checks for the shared scripts, and the instrument's own scripts. Every script ends with the same [closing steps](00-iq-oq-pq-master-guide.md#closing-steps-for-every-script).
+**How to use this page.** Scripts that are the same for every instrument (IQ-1 to IQ-8 and OQ-1 to OQ-3) are written once, in the [master guide](00-iq-oq-pq-master-guide.md#6-shared-iq-scripts). This page has only what is special: a few extra checks for the shared scripts, and the instrument's own scripts. Every script ends with the same [closing steps](00-iq-oq-pq-master-guide.md#closing-steps-for-every-script).
 
 **About the limits.** A number in square brackets points to the source at the end of the page. The word "(typical)" means general knowledge, not a checked source. The approved protocol, the maker's specification and the pharmacopoeia in force always decide.
 
@@ -18,19 +18,19 @@ Samples stay inside for years. So the PQ must prove temperature and humidity on 
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-6 | none |
-| OQ | OQ-1 to OQ-4 | OQ-STAB-1 to OQ-STAB-3 |
+| IQ | IQ-1 to IQ-8 | none |
+| OQ | OQ-1 to OQ-3 | OQ-STAB-1 to OQ-STAB-3 |
 | PQ | none | PQ-STAB-1 |
 
 ### STAB: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Door and seals:** Check seals, inner door and lock. | Tight, access limited |
-| IQ-3 | **Building and services:** Check floor load, drain, power with emergency supply, and free space. | As in the site guide |
-| IQ-3 | **Water:** Check the quality of the water for the humidifier and its filter. | As in the manual |
-| IQ-5 | **Sensors and monitoring:** Record control probes and independent monitoring probes with certificates. | In date; two separate systems |
-| OQ-3 | **Holding time:** leave the mapping probes in, switch off and record until the limits are passed | Holding time known; same setpoint after restart [1] |
+| IQ-4 | **Door and seals:** Check seals, inner door and lock. | Tight, access limited |
+| IQ-5 | **Building and services:** Check floor load, drain, power with emergency supply, and free space. | As in the site guide |
+| IQ-5 | **Water:** Check the quality of the water for the humidifier and its filter. | As in the manual |
+| IQ-7 | **Sensors and monitoring:** Record control probes and independent monitoring probes with certificates. | In date; two separate systems |
+| OQ-2 | **Holding time:** leave the mapping probes in, switch off and record until the limits are passed | Holding time known; same setpoint after restart [1] |
 
 ### STAB: own scripts
 

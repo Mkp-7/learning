@@ -4,7 +4,7 @@
 
 **IQ** (Installation Qualification) asks: is it installed correctly? **OQ** (Operational Qualification) asks: does each function work? **PQ** (Performance Qualification) asks: does it work for our own samples, with our own people?
 
-**How to use this page.** Scripts that are the same for every instrument (IQ-1 to IQ-6 and OQ-1 to OQ-4) are written once, in the [master guide](00-iq-oq-pq-master-guide.md#6-shared-iq-scripts). This page has only what is special: a few extra checks for the shared scripts, and the instrument's own scripts. Every script ends with the same [closing steps](00-iq-oq-pq-master-guide.md#closing-steps-for-every-script).
+**How to use this page.** Scripts that are the same for every instrument (IQ-1 to IQ-8 and OQ-1 to OQ-3) are written once, in the [master guide](00-iq-oq-pq-master-guide.md#6-shared-iq-scripts). This page has only what is special: a few extra checks for the shared scripts, and the instrument's own scripts. Every script ends with the same [closing steps](00-iq-oq-pq-master-guide.md#closing-steps-for-every-script).
 
 **About the limits.** A number in square brackets points to the source at the end of the page. The word "(typical)" means general knowledge, not a checked source. The approved protocol, the maker's specification and the pharmacopoeia in force always decide.
 
@@ -28,17 +28,17 @@ Each module is tested as one script: pump, temperature, injector, detector. PQ t
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-6 | none |
-| OQ | OQ-1 to OQ-4 | OQ-HPLC-1 to OQ-HPLC-4 |
+| IQ | IQ-1 to IQ-8 | none |
+| OQ | OQ-1 to OQ-3 | OQ-HPLC-1 to OQ-HPLC-4 |
 | PQ | none | PQ-HPLC-1 |
 
 ### HPLC: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Modules and column path:** Compare pump, degasser, autosampler, column oven, detector and software with the purchase order. Follow every tube from bottle to waste. | All modules present, serial numbers recorded, no leak at the fittings |
-| IQ-3 | **Solvents and waste:** Check solvent tray above the pump, waste bottle in a tray, air extraction or filter caps. | As in the installation manual |
-| IQ-6 | **Software link:** Open the chromatography data system and check that each module is seen with the right serial number and firmware. | All modules online, versions recorded |
+| IQ-4 | **Modules and column path:** Compare pump, degasser, autosampler, column oven, detector and software with the purchase order. Follow every tube from bottle to waste. | All modules present, serial numbers recorded, no leak at the fittings |
+| IQ-5 | **Solvents and waste:** Check solvent tray above the pump, waste bottle in a tray, air extraction or filter caps. | As in the installation manual |
+| IQ-8 | **Software link:** Open the chromatography data system and check that each module is seen with the right serial number and firmware. | All modules online, versions recorded |
 
 ### HPLC: own scripts
 
@@ -142,18 +142,18 @@ First qualify the LC part with the HPLC scripts. The scripts here test only the 
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-6 | none |
-| OQ | OQ-1 to OQ-4 | OQ-LCMS-1 and OQ-LCMS-2 |
+| IQ | IQ-1 to IQ-8 | none |
+| OQ | OQ-1 to OQ-3 | OQ-LCMS-1 and OQ-LCMS-2 |
 | PQ | none | PQ-LCMS-1 |
 
 ### LCMS: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Vacuum system:** Record pump serial numbers, oil level and vent line. Pump down overnight. | Vacuum reaches the maker's value |
-| IQ-3 | **Room and services:** Check nitrogen supply and pressure, collision gas, exhaust line, power line, floor load and room temperature. | As in the site preparation guide |
-| IQ-6 | **Software and tune files:** Record versions of the acquisition and evaluation software and save the first tune report. | Versions recorded, tune report filed |
-| OQ-2 | **Source and gas interlocks:** open the source while running; close the gas supply for a short time | High voltage switches off; alarm appears (typical) |
+| IQ-4 | **Vacuum system:** Record pump serial numbers, oil level and vent line. Pump down overnight. | Vacuum reaches the maker's value |
+| IQ-5 | **Room and services:** Check nitrogen supply and pressure, collision gas, exhaust line, power line, floor load and room temperature. | As in the site preparation guide |
+| IQ-8 | **Software and tune files:** Record versions of the acquisition and evaluation software and save the first tune report. | Versions recorded, tune report filed |
+| OQ-1 | **Source and gas interlocks:** open the source while running; close the gas supply for a short time | High voltage switches off; alarm appears (typical) |
 
 ### LCMS: own scripts
 
@@ -224,17 +224,17 @@ The temperatures and gas flows decide the result. A leak is the most common faul
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-6 | none |
-| OQ | OQ-1 to OQ-4 | OQ-GC-1 to OQ-GC-3 |
+| IQ | IQ-1 to IQ-8 | none |
+| OQ | OQ-1 to OQ-3 | OQ-GC-1 to OQ-GC-3 |
 | PQ | none | PQ-GC-1 |
 
 ### GC: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Safety:** Check hydrogen sensor or shut-off, exhaust of hot oven air, space behind the oven. | Installed and tested |
-| IQ-2 | **Column and liner:** Record type, length, inner diameter and serial number of the test column, and the type of liner and septum. | As in the protocol |
-| IQ-3 | **Gases:** Check type, purity and pressure of carrier gas, hydrogen and air. Check gas filters and leak-test every connection. | Purity as in the manual; no leak |
+| IQ-4 | **Safety:** Check hydrogen sensor or shut-off, exhaust of hot oven air, space behind the oven. | Installed and tested |
+| IQ-4 | **Column and liner:** Record type, length, inner diameter and serial number of the test column, and the type of liner and septum. | As in the protocol |
+| IQ-5 | **Gases:** Check type, purity and pressure of carrier gas, hydrogen and air. Check gas filters and leak-test every connection. | Purity as in the manual; no leak |
 
 ### GC: own scripts
 
@@ -325,17 +325,17 @@ Two things must be right: the wavelength and the absorbance. All tests use certi
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-6 | none |
-| OQ | OQ-1 to OQ-4 | OQ-UV-1 to OQ-UV-3 |
+| IQ | IQ-1 to IQ-8 | none |
+| OQ | OQ-1 to OQ-3 | OQ-UV-1 to OQ-UV-3 |
 | PQ | none | PQ-UV-1 |
 
 ### UV: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Cell holder and lamp:** Record lamp type and hours. Check that the cell holder is clean and holds the cell without play. | Recorded, no play |
-| IQ-3 | **Place:** Level bench, no direct sun, no vibration, no draught. | As in the manual |
-| IQ-5 | **Reference materials:** Check certificates of the holmium, dichromate and stray light cells. | In date, traceable |
+| IQ-4 | **Cell holder and lamp:** Record lamp type and hours. Check that the cell holder is clean and holds the cell without play. | Recorded, no play |
+| IQ-5 | **Place:** Level bench, no direct sun, no vibration, no draught. | As in the manual |
+| IQ-7 | **Reference materials:** Check certificates of the holmium, dichromate and stray light cells. | In date, traceable |
 
 ### UV: own scripts
 
@@ -417,17 +417,17 @@ The instrument compares band positions with a reference spectrum. So wave number
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-6 | none |
-| OQ | OQ-1 to OQ-4 | OQ-FTIR-1 and OQ-FTIR-2 |
+| IQ | IQ-1 to IQ-8 | none |
+| OQ | OQ-1 to OQ-3 | OQ-FTIR-1 and OQ-FTIR-2 |
 | PQ | none | PQ-FTIR-1 |
 
 ### FTIR: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **ATR accessory:** Record crystal type (diamond, zinc selenide, germanium). Look at the crystal with a magnifier. | No scratch, clamp moves freely |
-| IQ-3 | **Dry air:** Check desiccant colour, purge gas or humidity indicator. | Dry |
-| IQ-6 | **Spectral library:** Record name and version of the library and who may change it. | Locked for analysts |
+| IQ-4 | **ATR accessory:** Record crystal type (diamond, zinc selenide, germanium). Look at the crystal with a magnifier. | No scratch, clamp moves freely |
+| IQ-5 | **Dry air:** Check desiccant colour, purge gas or humidity indicator. | Dry |
+| IQ-8 | **Spectral library:** Record name and version of the library and who may change it. | Locked for analysts |
 
 ### FTIR: own scripts
 
@@ -496,19 +496,19 @@ It measures parts per billion, so the room, the acid and the tubes must be as cl
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-6 | none |
-| OQ | OQ-1 to OQ-4 | OQ-ICPMS-1 and OQ-ICPMS-2 |
+| IQ | IQ-1 to IQ-8 | none |
+| OQ | OQ-1 to OQ-3 | OQ-ICPMS-1 and OQ-ICPMS-2 |
 | PQ | none | PQ-ICPMS-1 |
 
 ### ICPMS: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-3 | **Argon and exhaust:** Check argon purity and pressure, helium for the cell, exhaust flow above the torch. | As in the site guide |
-| IQ-3 | **Cooling water:** Check chiller temperature, flow and pressure. | Within the maker's limits |
-| IQ-3 | **Clean area:** Check air quality, acid grade and plastic ware. No glass for low levels. | As in the protocol |
-| OQ-2 | **Plasma interlocks:** open the torch cover, stop the water or lower the argon, one at a time, as the manual allows | Plasma does not start, or goes off (typical) |
-| OQ-2 | **Autosampler position:** move the needle to the corner positions and the rinse station | Needle enters the centre of each position [7] |
+| IQ-5 | **Argon and exhaust:** Check argon purity and pressure, helium for the cell, exhaust flow above the torch. | As in the site guide |
+| IQ-5 | **Cooling water:** Check chiller temperature, flow and pressure. | Within the maker's limits |
+| IQ-5 | **Clean area:** Check air quality, acid grade and plastic ware. No glass for low levels. | As in the protocol |
+| OQ-1 | **Plasma interlocks:** open the torch cover, stop the water or lower the argon, one at a time, as the manual allows | Plasma does not start, or goes off (typical) |
+| OQ-1 | **Autosampler position:** move the needle to the corner positions and the rinse station | Needle enters the centre of each position [7] |
 
 ### ICPMS: own scripts
 
@@ -579,17 +579,17 @@ The analyser must find every kind of organic carbon. So it is tested with one co
 
 | Phase | Shared scripts | Own scripts |
 |---|---|---|
-| IQ | IQ-1 to IQ-6 | none |
-| OQ | OQ-1 to OQ-4 | OQ-TOC-1 and OQ-TOC-2 |
+| IQ | IQ-1 to IQ-8 | none |
+| OQ | OQ-1 to OQ-3 | OQ-TOC-1 and OQ-TOC-2 |
 | PQ | none | PQ-TOC-1 |
 
 ### TOC: extra checks in the shared scripts
 
 | Add to | Check | Accept if |
 |---|---|---|
-| IQ-2 | **Reagents:** Check acid and oxidiser cartridges, lamp hours and membrane or resin. | In date, recorded |
-| IQ-3 | **Water and waste lines:** Check sample line material, waste line, and vial or online connection. | As in the manual |
-| IQ-6 | **Data output:** Check date, time, units (ppb or mg/L) and printer or network link. | Correct |
+| IQ-4 | **Reagents:** Check acid and oxidiser cartridges, lamp hours and membrane or resin. | In date, recorded |
+| IQ-5 | **Water and waste lines:** Check sample line material, waste line, and vial or online connection. | As in the manual |
+| IQ-8 | **Data output:** Check date, time, units (ppb or mg/L) and printer or network link. | Correct |
 
 ### TOC: own scripts
 
