@@ -8,7 +8,7 @@ Quality control (QC) is the department that tests. Before a batch can be sold, Q
 
 **About the videos.** Each instrument has a short video with a spoken explanation and captions. It shows one full run, from preparation to result. The voice is computer-made, and the numbers are examples. If GitHub shows no player, press "View raw" or the download button and the video opens on your device.
 
-**Qualification.** How each instrument is proved fit for use (IQ, OQ and PQ, with all test scripts) is in the [master guide for qualification](qc-qualification/00-iq-oq-pq-master-guide.md).
+**Qualification.** How each instrument is proved fit for use (IQ, OQ and PQ, with the test scripts) is in the [master guide for qualification](qc-qualification/00-iq-oq-pq-master-guide.md).
 
 **Short forms.** Every short form is written out under its instrument and in [section 13](#13-full-forms).
 
@@ -134,7 +134,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** System suitability injections before the run, stable pressure, a flat baseline and no peaks in the blank.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#1-hplc--uplc-system) (16 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#1-hplc--uplc-system) (5 own scripts, plus the shared ones).
 
 ### 4.2 LC-MS (mass spectrometer)
 
@@ -156,7 +156,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Mass calibration, clean source, good vacuum.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#2-lc-ms-mass-spectrometer) (13 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#2-lc-ms-mass-spectrometer) (3 own scripts, plus the shared ones).
 
 ### 4.3 Headspace gas chromatograph (GC-FID)
 
@@ -177,7 +177,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Leak-free septum, flame lit, correct gas flows, clean blank.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#3-headspace-gas-chromatograph-gc-fid) (16 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#3-headspace-gas-chromatograph-gc-fid) (4 own scripts, plus the shared ones).
 
 ### 4.4 UV-Vis spectrophotometer
 
@@ -199,7 +199,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Clean, scratch-free cuvettes, correct blank, and wavelength and absorbance checks with certified standards.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#4-uv-vis-spectrophotometer) (12 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#4-uv-vis-spectrophotometer) (4 own scripts, plus the shared ones).
 
 ### 4.5 FT-IR spectrometer with ATR
 
@@ -221,7 +221,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Fresh background scan, clean crystal, firm contact between sample and crystal.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#5-ft-ir-spectrometer-with-atr) (11 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#5-ft-ir-spectrometer-with-atr) (3 own scripts, plus the shared ones).
 
 ### 4.6 ICP-MS
 
@@ -242,7 +242,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Clean cones and tubing, tuning solution, internal standard, very clean acids and tubes.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#6-icp-ms) (14 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#6-icp-ms) (3 own scripts, plus the shared ones).
 
 ### 4.7 TOC analyser
 
@@ -263,7 +263,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** System suitability with sucrose (easy to oxidise) and 1,4-benzoquinone (hard to oxidise).
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#7-toc-analyser) (11 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/01-chemistry-instruments.md#7-toc-analyser) (3 own scripts, plus the shared ones).
 
 ---
 
@@ -290,7 +290,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Calibrate with at least two buffers that bracket the sample, rinse between samples, never let the bulb dry out.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/02-physical-instruments.md#8-ph-meter) (9 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/02-physical-instruments.md#8-ph-meter) (3 own scripts, plus the shared ones).
 
 ### 5.2 Karl Fischer titrator
 
@@ -311,7 +311,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Low, steady background drift, fresh drying tube, check with a certified water standard.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/02-physical-instruments.md#9-karl-fischer-titrator) (10 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/02-physical-instruments.md#9-karl-fischer-titrator) (3 own scripts, plus the shared ones).
 
 ### 5.3 Freezing point osmometer
 
@@ -332,7 +332,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Calibration standards on both sides of the expected value, no air bubbles in the tube.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/02-physical-instruments.md#10-freezing-point-osmometer) (8 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/02-physical-instruments.md#10-freezing-point-osmometer) (2 own scripts, plus the shared ones).
 
 ### 5.4 Analytical balance
 
@@ -351,7 +351,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Level bubble centred, daily check with certified weights, doors shut, sample at room temperature.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/02-physical-instruments.md#11-analytical-balance) (11 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/02-physical-instruments.md#11-analytical-balance) (2 own scripts, plus the shared ones).
 
 ### 5.5 Moisture analyser (loss on drying)
 
@@ -372,7 +372,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Thin even layer, a temperature that does not burn the sample, balance and temperature calibration.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/02-physical-instruments.md#12-moisture-analyser-loss-on-drying) (7 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/02-physical-instruments.md#12-moisture-analyser-loss-on-drying) (2 own scripts, plus the shared ones).
 
 ### 5.6 Rotational viscometer
 
@@ -393,7 +393,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Right spindle and speed so the torque reading is between 10 and 100 %, steady temperature, no bubbles.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/02-physical-instruments.md#13-rotational-viscometer) (9 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/02-physical-instruments.md#13-rotational-viscometer) (3 own scripts, plus the shared ones).
 
 ---
 
@@ -420,7 +420,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Speed within ±4 %, straight centred shafts, degassed medium, and exact sampling times.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/03-tablet-testers.md#14-dissolution-tester) (13 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/03-tablet-testers.md#14-dissolution-tester) (3 own scripts, plus the shared ones).
 
 ### 6.2 Disintegration tester
 
@@ -439,7 +439,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Stroke rate, temperature, and no damaged mesh.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/03-tablet-testers.md#15-disintegration-tester) (8 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/03-tablet-testers.md#15-disintegration-tester) (2 own scripts, plus the shared ones).
 
 ### 6.3 Tablet hardness tester
 
@@ -457,7 +457,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Remove fragments before each tablet, place each tablet the same way round, force calibration.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/03-tablet-testers.md#16-tablet-hardness-tester) (8 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/03-tablet-testers.md#16-tablet-hardness-tester) (3 own scripts, plus the shared ones).
 
 ### 6.4 Friability tester
 
@@ -477,7 +477,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Drum speed, turn counter, and careful dedusting before both weighings.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/03-tablet-testers.md#17-friability-tester) (7 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/03-tablet-testers.md#17-friability-tester) (2 own scripts, plus the shared ones).
 
 ---
 
@@ -504,7 +504,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Particle-free water blank, clean glassware, no air bubbles, because bubbles are counted as particles.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#18-liquid-particle-counter-light-obscuration) (10 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#18-liquid-particle-counter-light-obscuration) (3 own scripts, plus the shared ones).
 
 ### 7.2 Endotoxin reader (LAL test)
 
@@ -525,7 +525,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Standard curve, spiked samples to prove the product does not block the reaction, endotoxin-free tips and tubes.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#19-endotoxin-reader-lal-test) (12 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#19-endotoxin-reader-lal-test) (3 own scripts, plus the shared ones).
 
 ### 7.3 Sterility test pump and canisters
 
@@ -545,7 +545,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Negative controls, proof that the media support growth, and proof that rinsing removes any antibiotic effect.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#20-sterility-test-pump-and-canisters) (11 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#20-sterility-test-pump-and-canisters) (3 own scripts, plus the shared ones).
 
 ### 7.4 Microbial air sampler and plates
 
@@ -566,7 +566,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Airflow calibration, lid sterilised between uses, plates checked for growth before use.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#21-microbial-air-sampler-and-plates) (10 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#21-microbial-air-sampler-and-plates) (2 own scripts, plus the shared ones).
 
 ### 7.5 Airborne particle counter
 
@@ -586,7 +586,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Zero-count check with a filter, flow calibration, short tubing, probe facing the airflow.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#22-airborne-particle-counter) (10 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#22-airborne-particle-counter) (3 own scripts, plus the shared ones).
 
 ### 7.6 Microbiological incubator
 
@@ -604,7 +604,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Temperature mapping of all shelves, an independent alarm, and not overfilling the shelves.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#23-microbiological-incubator) (10 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#23-microbiological-incubator) (4 own scripts, plus the shared ones).
 
 ### 7.7 Biosafety cabinet (Class II)
 
@@ -624,7 +624,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Airflow alarm, yearly certification, clear grilles, and wiping down before and after use.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#24-biosafety-cabinet-class-ii) (11 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#24-biosafety-cabinet-class-ii) (3 own scripts, plus the shared ones).
 
 ### 7.8 Light microscope
 
@@ -643,7 +643,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Clean lenses, immersion oil only on the 100x lens, a scale calibrated with a stage micrometer.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#25-light-microscope) (9 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/04-microbiology-and-particle-instruments.md#25-light-microscope) (2 own scripts, plus the shared ones).
 
 ---
 
@@ -669,7 +669,7 @@ The selection was checked against the equipment list that the World Health Organ
 
 **What the analyst checks.** Mapping of all shelves, continuous recording, alarms, and backup power.
 
-**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/05-stability-chamber.md#26-stability-chamber) (13 scripts).
+**Qualification.** [IQ, OQ and PQ test scripts for this instrument](qc-qualification/05-stability-chamber.md#26-stability-chamber) (4 own scripts, plus the shared ones).
 
 ---
 
@@ -718,7 +718,7 @@ These have no picture here because they are less common or simpler.
 ## 11. Rules that apply to every instrument
 
 - **Calibrate** on a written schedule. An instrument that fails calibration must not be used. [21]
-- **Qualify** before first use: Installation Qualification (IQ), Operational Qualification (OQ), Performance Qualification (PQ). See the [master guide with all test scripts](qc-qualification/00-iq-oq-pq-master-guide.md).
+- **Qualify** before first use: Installation Qualification (IQ), Operational Qualification (OQ), Performance Qualification (PQ). See the [master guide with the test scripts](qc-qualification/00-iq-oq-pq-master-guide.md).
 - **Check before use:** weights for the balance, buffers for the pH meter, system suitability for HPLC.
 - **Keep all the data,** including failed runs. A failing result starts an investigation. It is not simply tested again until it passes. [21]
 

@@ -1,8 +1,8 @@
 # IQ, OQ and PQ: Master Guide for QC Equipment
 
-*Qualification file · how it works, documents, common test scripts · Written 31 Dec 2026*
+*Qualification file · how it works, documents, shared test scripts · Written 31 Dec 2026, shortened 1 Jan 2027*
 
-Before a QC (Quality Control) instrument may test a medicine, the company must prove on paper that it was installed correctly, that it works, and that it works for its real job. This proof is called **qualification**. This page explains the whole way and gives the scripts that every instrument needs. The special scripts for each of the 26 instruments are in five more pages.
+Before a QC (Quality Control) instrument may test a medicine, the company must prove on paper that it was installed correctly, that it works, and that it works for its real job. This proof is called **qualification**. This page explains the whole way and gives the 10 shared scripts, written once. The own scripts of each of the 26 instruments are in five more pages.
 
 | Page | Instruments |
 |---|---|
@@ -12,7 +12,7 @@ Before a QC (Quality Control) instrument may test a medicine, the company must p
 | [Microbiology and Particle Instruments](04-microbiology-and-particle-instruments.md) | Liquid particle counter (light obscuration), Endotoxin reader (LAL test), Sterility test pump and canisters, Microbial air sampler and plates, Airborne particle counter, Microbiological incubator, Biosafety cabinet (Class II), Light microscope |
 | [Stability Chamber](05-stability-chamber.md) | Stability chamber |
 
-Together: 70 IQ, 159 OQ and 50 PQ scripts for the instruments, plus 12 common IQ, 12 common software and 2 common PQ scripts on this page. [Find your instrument](#12-find-your-instrument).
+Together: 6 shared IQ and 4 shared OQ scripts on this page, plus 50 OQ and 27 PQ scripts for the 26 instruments. So one instrument needs 2 to 5 scripts of its own. [Find your instrument](#12-find-your-instrument).
 
 **About the content.** The scripts are written for learning. They show what is really tested, but they are not a copy of one company's protocol. A number in square brackets points to a source. "(typical)" means general knowledge. The approved protocol, the maker's specification and the pharmacopoeia in force always decide.
 
@@ -107,26 +107,46 @@ A traceability matrix shows that nothing was forgotten. Example for an HPLC syst
 
 | Need in the URS | Why | Tested in |
 |---|---|---|
-| Flow from 0.5 to 2.0 mL/min within 2 % | Methods use this range | OQ-HPLC-01 |
-| Column at 30 to 60 °C | Two methods run at 60 °C | OQ-HPLC-04 |
-| Audit trail for all changes | Data integrity | OQ-SW-04, OQ-SW-05 |
-| Resolution of impurity A and B at least 2.0 | Main stability method | PQ-HPLC-01 |
+| Flow from 0.5 to 2.0 mL/min within 2 % | Methods use this range | OQ-HPLC-1 |
+| Column at 30 to 60 °C | Two methods run at 60 °C | OQ-HPLC-2 |
+| Audit trail for all changes | Data integrity | OQ-4 |
+| Resolution of impurity A and B at least 2.0 | Main stability method | PQ-HPLC-1 |
 
 Test the range that *you* use, and not only the standard values of the service company [4].
 
 ## 5. What does a test script look like?
 
-Every script answers the same questions. This is an empty form:
+Every script has the same four parts: **objective, prerequisites, procedure, acceptance criteria**.
+
+### One script for one function, not for one reading
+
+- **Group** checks that use the same set-up and prove the same function. Flow, leak and gradient are all "pump performance", so they are one script with three acceptance criteria.
+- **Separate** checks that need another set-up, another person or another day, such as empty and loaded mapping.
+- **Write shared checks once.** Documents, utilities, calibration and data integrity are the same for every instrument.
+- **Refer, do not repeat.** If a service report or an earlier script already proves a point, write its number.
+- **Keep one result for each criterion.** If one fails, only that part is investigated and repeated.
+
+### Closing steps for every script
+
+These steps are the same each time, so the scripts do not repeat them.
+
+1. Record the ID and calibration date of every test tool.
+2. Write the actual result next to each acceptance criterion.
+3. Attach the evidence, such as prints, curves, photos and certificates.
+4. Write a deviation for each result that does not meet its criterion.
+5. Mark pass or fail, and sign. A second person reviews and signs.
+
+### Empty form
 
 | Field | Fill in |
 |---|---|
 | Script number and version | |
 | Title | |
-| Purpose | |
+| Objective | |
 | Requirement in the URS | |
-| Test tools with ID and calibration date | |
-| Steps | 1. ... 2. ... 3. ... |
-| Expected result (acceptance criterion) | |
+| Prerequisites; test tools with ID and calibration date | |
+| Procedure | 1. ... 2. ... 3. ... |
+| Acceptance criteria | |
 | **Actual result** (the real value, not only "OK") | |
 | Pass or fail | |
 | Deviation number, if any | |
@@ -138,12 +158,12 @@ Every script answers the same questions. This is an empty form:
 
 | Field | Example |
 |---|---|
-| Script | OQ-HPLC-04, version 1, Column oven temperature |
-| Purpose | Show that the oven is right at the temperatures we use |
+| Script | OQ-HPLC-2, version 1, Temperature verification (column oven part) |
+| Objective | Show that the oven is right at the temperatures we use |
 | Requirement | URS 3.2: 30 to 60 °C |
 | Test tool | Thermometer TH-017, certificate valid to 30 Sep 2027 |
-| Steps | 1. Probe at the column position. 2. Set 40.0 °C. 3. Wait until steady. 4. Read ten times, once a minute. |
-| Expected | Mean within 2.0 °C of 40.0 °C, change 1.0 °C or less |
+| Procedure | 1. Probe at the column position. 2. Set 40.0 °C. 3. Wait until steady. 4. Read ten times, once a minute. |
+| Acceptance criterion | Mean within 2.0 °C of 40.0 °C, change 1.0 °C or less |
 | Actual | Mean 40.4 °C, lowest 40.3 °C, highest 40.5 °C, change 0.2 °C |
 | Result | Pass |
 | Deviation | None |
@@ -161,277 +181,200 @@ Every script answers the same questions. This is an empty form:
 
 ---
 
-## 6. Common IQ scripts (for every instrument)
+## 6. Shared IQ scripts
 
-#### IQ-ALL-01: Delivery check
+For a simple instrument (group A or B), IQ-1 to IQ-5 fit on one checklist.
 
-| | |
-|---|---|
-| **Why** | Damage or a wrong part must be found before the maker's warranty questions start. |
-| **You need** | Purchase order, packing list, camera |
-| **Steps** | 1. Look at the boxes before opening them.<br>2. Open them and compare every part with the packing list and the purchase order.<br>3. Take a photo of any damage. |
-| **Accept if** | Every ordered part is there, no damage, or a deviation is written |
-| **Record** | Packing list with tick marks, photos |
+#### IQ-1: Documentation verification
 
-#### IQ-ALL-02: Identity of the instrument
+**Objective:** To verify that the instrument's documents are complete and can be found.
 
-| | |
-|---|---|
-| **Why** | The report must belong to this one instrument. |
-| **You need** | Name plate, asset list |
-| **Steps** | 1. Write down maker, model, serial number and firmware of each module.<br>2. Give it an internal ID number and fix the label. |
-| **Accept if** | Model and serial number agree with the order; ID is in the equipment list |
-| **Record** | Table, photo of the name plate |
+**Prerequisites:** Purchase order, URS and document list.
 
-#### IQ-ALL-03: Documents
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | Users and service need them for years. |
-| **You need** | Document list |
-| **Steps** | 1. Check that manual, declaration of conformity, factory test report and material certificates are there.<br>2. File them. |
-| **Accept if** | Complete, right language, right version |
-| **Record** | List with file location |
+1. List the manual, declaration of conformity, factory test report, drawings and certificates with number, version and storage place.
+2. Check that each one belongs to this model and serial number.
 
-#### IQ-ALL-04: Place and room
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Room conditions change results. |
-| **You need** | Calibrated thermometer, hygrometer, level |
-| **Steps** | 1. Measure temperature and humidity for at least one working day.<br>2. Check bench, level, free space, sun, draught and vibration. |
-| **Accept if** | Inside the range in the manual |
-| **Record** | Values, photo |
+- All required documents are present, are the right version and match the instrument
 
-#### IQ-ALL-05: Power and earthing
+#### IQ-2: Component and physical installation verification
 
-| | |
-|---|---|
-| **Why** | Wrong voltage can destroy it. |
-| **You need** | Multimeter, electrician |
-| **Steps** | 1. Measure the voltage at the socket.<br>2. Check the fuse, earth and emergency power if needed. |
-| **Accept if** | Within the range on the name plate |
-| **Record** | Values, name of the electrician |
+**Objective:** To verify that the right instrument is installed correctly and is undamaged.
 
-#### IQ-ALL-06: Gases, water, exhaust, waste
+**Prerequisites:** Packing list, drawing from the manual.
 
-| | |
-|---|---|
-| **Why** | Most modules need clean supplies. |
-| **You need** | Manual, pressure gauge, leak detector |
-| **Steps** | 1. Check type, quality and pressure of every supply.<br>2. Leak-test each connection.<br>3. Check exhaust and waste line. |
-| **Accept if** | As in the manual, no leak, lines labelled |
-| **Record** | Values |
+**Procedure:**
 
-#### IQ-ALL-07: Assembly
+1. Compare every part with the purchase order and look for damage.
+2. Record maker, model, serial number, firmware, internal ID and location.
+3. Check assembly, cables and tubes against the drawing.
+4. Check covers, emergency stop and warning labels.
+5. Switch it on and let the self test run.
 
-| | |
-|---|---|
-| **Why** | A wrongly connected tube gives wrong results later. |
-| **You need** | Drawing from the manual |
-| **Steps** | 1. Follow the drawing and tick every connection, cable and tube. |
-| **Accept if** | Installed as drawn |
-| **Record** | Marked drawing |
+**Acceptance criteria:**
 
-#### IQ-ALL-08: First start
+- All parts are present, undamaged and installed as drawn
+- Safety parts are in place
+- Self test passes without an error
 
-| | |
-|---|---|
-| **Why** | Shows that nothing is dead on arrival. |
-| **You need** | None |
-| **Steps** | 1. Switch it on.<br>2. Let the self test run.<br>3. Write down all messages. |
-| **Accept if** | Self test passes, no error |
-| **Record** | Print or screen copy |
+#### IQ-3: Utilities and environment verification
 
-#### IQ-ALL-09: Software installation
+**Objective:** To verify that power, supplies and room meet the maker's requirements.
 
-| | |
-|---|---|
-| **Why** | The version must be known for ever. |
-| **You need** | Installation guide, administrator |
-| **Steps** | 1. Install as described.<br>2. Write down name, version, licence, computer name and operating system.<br>3. Run the maker's file check if there is one. |
-| **Accept if** | Version is the approved version; file check passes |
-| **Record** | Screen copies |
+**Prerequisites:** Calibrated multimeter, thermometer and hygrometer; site guide of the maker.
 
-#### IQ-ALL-10: Calibration of measuring parts and test tools
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | A test with an uncalibrated tool proves nothing. |
-| **You need** | Certificates |
-| **Steps** | 1. List every sensor and every test tool with ID, certificate and next date. |
-| **Accept if** | All in date and traceable to a national standard |
-| **Record** | List |
+1. Measure voltage and record circuit, fuse and emergency power.
+2. Check type, quality and pressure of gas and water, leak-test the connections, and check exhaust and waste. Write "not applicable" with a reason if a supply is not used.
+3. Record room temperature and humidity for one working day.
+4. Check bench, level, free space, sun, draught and vibration.
 
-#### IQ-ALL-11: Safety
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | People come first. |
-| **You need** | Safety officer |
-| **Steps** | 1. Check emergency stop, covers, warning signs, hot and moving parts, laser and gas risks.<br>2. Do a risk assessment. |
-| **Accept if** | Signed by the safety officer |
-| **Record** | Form |
+- Every supply and room value is within the maker's limits
+- No leak
 
-#### IQ-ALL-12: Procedures, maintenance, spare parts, training
+#### IQ-4: Asset registration and preventive maintenance verification
 
-| | |
-|---|---|
-| **Why** | An instrument without a procedure cannot be used. |
-| **You need** | Draft SOPs |
-| **Steps** | 1. Check drafts of the SOPs for use, cleaning, calibration and maintenance.<br>2. Enter the dates in the maintenance plan.<br>3. Train the test team. |
-| **Accept if** | Drafts exist, plan is filled in, training is signed |
-| **Record** | List |
+**Objective:** To verify that the instrument is in the equipment system and will be maintained on time.
+
+**Prerequisites:** ID number, maintenance plan.
+
+**Procedure:**
+
+1. Find the instrument in the asset system and compare the entry with the real one.
+2. Check that maintenance tasks, interval and next date are entered.
+
+**Acceptance criteria:**
+
+- Entry is correct and the maintenance is scheduled
+
+#### IQ-5: Critical instrument calibration verification
+
+**Objective:** To verify that all built-in sensors that affect the result are calibrated.
+
+**Prerequisites:** List of critical sensors, certificates.
+
+**Procedure:**
+
+1. Match each sensor with its certificate by serial number.
+2. Check calibration date, next date, tested range and result.
+3. Check that the next calibration is scheduled.
+
+**Acceptance criteria:**
+
+- All critical sensors are in date, traceable to a national standard and calibrated over the range you use
+
+#### IQ-6: Software installation verification
+
+**Objective:** To verify that the approved software is installed correctly. Only for instruments with a computer.
+
+**Prerequisites:** Installation guide, administrator account.
+
+**Procedure:**
+
+1. Record software name, version, licence, computer name and operating system.
+2. Run the maker's file check, if there is one.
+3. Check that every module is connected and that date, time and time zone are right.
+
+**Acceptance criteria:**
+
+- Version is the approved one
+- File check passes, all modules are online
 
 ---
 
-## 7. Common software scripts (for every instrument with a computer)
+## 7. Shared OQ scripts
 
-FDA (Food and Drug Administration) guidance on 21 CFR Part 11 (Title 21 of the Code of Federal Regulations, the American rule for electronic records) asks for access only for authorised people, and recommends audit trails based on a written risk assessment [5]. The limits below are typical practice.
+OQ-3 and OQ-4 apply only to instruments with a computer or stored records. FDA (Food and Drug Administration) guidance on 21 CFR Part 11 (Title 21 of the Code of Federal Regulations, the American rule for electronic records) asks for access only for authorised people, and recommends audit trails based on a written risk assessment [5]. If several instruments use the same software, test OQ-4 once for the software and refer to that report (typical).
 
-#### OQ-SW-01: User names and access
+#### OQ-1: SOP and training verification
 
-| | |
-|---|---|
-| **Why** | Only known people may enter. |
-| **You need** | Two test users |
-| **Steps** | 1. Log in with a right name and password.<br>2. Try a wrong password.<br>3. Try a user that is switched off. |
-| **Accept if** | Right one enters; both others are refused and recorded |
-| **Record** | Screen copies |
+**Objective:** To verify that procedures are ready and the testers are trained.
 
-#### OQ-SW-02: Roles and rights
+**Prerequisites:** List of SOPs for use, cleaning, calibration and maintenance.
 
-| | |
-|---|---|
-| **Why** | An analyst must not be able to change the rules. |
-| **You need** | One user for each role: analyst, reviewer, administrator |
-| **Steps** | 1. As analyst, try to delete a result, change a method, change the clock and create a user.<br>2. Try the same as administrator. |
-| **Accept if** | Analyst is refused each time; administrator works in the lab only if the procedure allows it |
-| **Record** | Table of rights: expected and seen |
+**Procedure:**
 
-#### OQ-SW-03: Password and automatic lock
+1. Record number, version and status of each SOP.
+2. Read the SOP next to the instrument and check that it fits.
+3. Compare the training records with the names of all testers, also those of a service company.
 
-| | |
-|---|---|
-| **Why** | Nobody may work under another name. |
-| **You need** | One test user |
-| **Steps** | 1. Try a password that is too short.<br>2. Enter a wrong password until the account locks.<br>3. Leave the screen alone for the set time. |
-| **Accept if** | Short password refused; account locks; screen locks |
-| **Record** | Screen copies |
+**Acceptance criteria:**
 
-#### OQ-SW-04: Audit trail: is every change recorded?
+- All SOPs are suitable and approved, or are drafts that QA allows for the qualification
+- Every tester was trained before the test
 
-| | |
-|---|---|
-| **Why** | The audit trail is the diary of the data. |
-| **You need** | Test data set |
-| **Steps** | 1. Create a result.<br>2. Change one value, for example an integration line.<br>3. Open the audit trail. |
-| **Accept if** | It shows who, when, old value, new value and the reason; the old result is still there |
-| **Record** | Print of the audit trail |
+#### OQ-2: Equipment functionality verification
 
-#### OQ-SW-05: Audit trail: can it be switched off or edited?
+**Objective:** To verify that controls, safety stops and alarms work. Measured performance is tested in the instrument's own scripts.
 
-| | |
-|---|---|
-| **Why** | A diary with an eraser is worthless. |
-| **You need** | Analyst and administrator |
-| **Steps** | 1. Try to switch it off, change it and delete it, in the program and in the file folder. |
-| **Accept if** | Not possible for users; every switch-off by an administrator is itself recorded |
-| **Record** | Screen copies |
+**Prerequisites:** IQ passed. List of functions from the manual.
 
-#### OQ-SW-06: Electronic signature
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | It must be as strong as a signature on paper. |
-| **You need** | Two users |
-| **Steps** | 1. Sign a result.<br>2. Change the result after signing.<br>3. Try to sign with another person's password. |
-| **Accept if** | Signature shows name, date, time and meaning (for example "reviewed"); it falls away or a new version starts when data change |
-| **Record** | Report |
+1. Operate each control, display and mode that you will use.
+2. Trigger each safety stop and interlock that the manual allows you to test.
+3. Trigger each alarm.
 
-#### OQ-SW-07: Date and time
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | The order of events must be true. |
-| **You need** | Clock of the network |
-| **Steps** | 1. Compare the clock.<br>2. Try to change it as analyst.<br>3. Check the time zone. |
-| **Accept if** | Difference one minute or less; change refused (typical) |
-| **Record** | Screen copy |
+- Each function, stop and alarm reacts as the manual describes
 
-#### OQ-SW-08: Raw data are complete
+#### OQ-3: Power loss and recovery verification
 
-| | |
-|---|---|
-| **Why** | Failed runs count too. |
-| **You need** | Short test run |
-| **Steps** | 1. Do one normal run, one stopped run and one failed run.<br>2. Look for all three in the data list. |
-| **Accept if** | All three are stored with status and reason |
-| **Record** | Data list |
+**Objective:** To verify that settings and data survive a power cut. Only for instruments with stored settings or a computer.
 
-#### OQ-SW-09: Calculation check
+**Prerequisites:** OQ-2 passed. Settings recorded. The maker allows the test.
 
-| | |
-|---|---|
-| **Why** | The computer can calculate wrongly after a wrong setting. |
-| **You need** | Known data set, calculator or checked spreadsheet |
-| **Steps** | 1. Let the software calculate the result.<br>2. Calculate by hand.<br>3. Compare rounding too. |
-| **Accept if** | Same result to the last reported digit |
-| **Record** | Both calculations |
+**Procedure:**
 
-#### OQ-SW-10: Backup and restore
+1. Cut the power during a test run, as the protocol allows.
+2. Wait for the set time, then restore it.
+3. Compare all settings and data with those before.
+4. For a networked system, repeat with the network cable.
 
-| | |
-|---|---|
-| **Why** | A backup that was never restored is only a hope. |
-| **You need** | Test data, IT department |
-| **Steps** | 1. Make a backup.<br>2. Delete or move the test data.<br>3. Restore them.<br>4. Open and compare. |
-| **Accept if** | All data, methods and audit trails are back and can be read |
-| **Record** | Backup record, comparison |
+**Acceptance criteria:**
 
-#### OQ-SW-11: Power cut and network loss
+- Restarts safely with the same settings
+- No data are lost, or the loss is clearly shown
 
-| | |
-|---|---|
-| **Why** | This happens in real life. |
-| **You need** | Test run, IT department |
-| **Steps** | 1. Pull the network cable during a run.<br>2. Plug it in again.<br>3. Repeat with a power cut if the maker allows it. |
-| **Accept if** | No data are lost, or the loss is shown clearly; the system restarts safely |
-| **Record** | Event list |
+#### OQ-4: Data integrity and security verification
 
-#### OQ-SW-12: Report and export
+**Objective:** To verify that electronic records are complete, protected and traceable. Only for instruments that store records.
 
-| | |
-|---|---|
-| **Why** | The reviewer must see everything. |
-| **You need** | Finished test run |
-| **Steps** | 1. Print and export the report.<br>2. Compare values, units, user, method version and file name with the screen. |
-| **Accept if** | Everything agrees |
-| **Record** | Report |
+**Prerequisites:** One test user for each role, a known data set, IT support for the backup.
+
+**Procedure:**
+
+1. **Access:** log in with a right password, a wrong password and a blocked user. Check password rules and automatic lock.
+2. **Roles:** as analyst, try to delete a result, change a method and change the clock.
+3. **Audit trail:** change one value and read the entry. Try to switch the audit trail off.
+4. **Signature:** sign a result, then change it.
+5. **Raw data:** do one normal, one stopped and one failed run and find all three.
+6. **Calculation:** compare one result and its printed report with a hand calculation.
+7. **Backup:** back up, remove and restore the test data.
+
+**Acceptance criteria:**
+
+- Only known users enter; analysts cannot delete data or change rules
+- Audit trail shows who, when, old value, new value and reason, and users cannot switch it off
+- The signature shows name, date, time and meaning, and is no longer valid after a change
+- All three runs are stored
+- Calculation and report agree to the last reported digit
+- Restored data are complete and can be read
 
 ---
 
-## 8. Common PQ scripts (for every instrument)
+## 8. PQ and release
 
-#### PQ-ALL-01: Work by the approved procedure
+There is no shared PQ script, because PQ is the real job and every instrument has another one. Most instruments need one PQ script, done by two analysts with the approved SOP only.
 
-| | |
-|---|---|
-| **Why** | Shows that people, paper and instrument fit together. |
-| **You need** | Approved SOP, two trained analysts |
-| **Steps** | 1. Each analyst does one complete routine test with the SOP only, without help. |
-| **Accept if** | No step is missing or unclear; results agree within the protocol limit |
-| **Record** | Both records |
-
-#### PQ-ALL-02: Release for use
-
-| | |
-|---|---|
-| **Why** | The end of the project. |
-| **You need** | All reports |
-| **Steps** | 1. QA checks that all scripts passed and all deviations are closed.<br>2. Fix the status label "Qualified, next due ...". |
-| **Accept if** | QA signature; label is on the instrument |
-| **Record** | Report, photo of the label |
+After PQ, QA checks that all scripts passed and all deviations are closed. Then QA signs the report, and the label "Qualified, next due ..." goes on the instrument.
 
 ---
 
@@ -480,34 +423,34 @@ Equipment is checked again at planned times, and changes are judged under change
 
 ## 12. Find your instrument
 
-| No. | Instrument | Scripts | Picture and video |
+| No. | Instrument | Own scripts | Picture and video |
 |---|---|---|---|
-| 1 | HPLC / UPLC system | [16 scripts](01-chemistry-instruments.md#1-hplc--uplc-system) | [Guide](../qc-equipment-visual-guide.md#41-hplc--uplc-system) |
-| 2 | LC-MS (mass spectrometer) | [13 scripts](01-chemistry-instruments.md#2-lc-ms-mass-spectrometer) | [Guide](../qc-equipment-visual-guide.md#42-lc-ms-mass-spectrometer) |
-| 3 | Headspace gas chromatograph (GC-FID) | [16 scripts](01-chemistry-instruments.md#3-headspace-gas-chromatograph-gc-fid) | [Guide](../qc-equipment-visual-guide.md#43-headspace-gas-chromatograph-gc-fid) |
-| 4 | UV-Vis spectrophotometer | [12 scripts](01-chemistry-instruments.md#4-uv-vis-spectrophotometer) | [Guide](../qc-equipment-visual-guide.md#44-uv-vis-spectrophotometer) |
-| 5 | FT-IR spectrometer with ATR | [11 scripts](01-chemistry-instruments.md#5-ft-ir-spectrometer-with-atr) | [Guide](../qc-equipment-visual-guide.md#45-ft-ir-spectrometer-with-atr) |
-| 6 | ICP-MS | [14 scripts](01-chemistry-instruments.md#6-icp-ms) | [Guide](../qc-equipment-visual-guide.md#46-icp-ms) |
-| 7 | TOC analyser | [11 scripts](01-chemistry-instruments.md#7-toc-analyser) | [Guide](../qc-equipment-visual-guide.md#47-toc-analyser) |
-| 8 | pH meter | [9 scripts](02-physical-instruments.md#8-ph-meter) | [Guide](../qc-equipment-visual-guide.md#51-ph-meter) |
-| 9 | Karl Fischer titrator | [10 scripts](02-physical-instruments.md#9-karl-fischer-titrator) | [Guide](../qc-equipment-visual-guide.md#52-karl-fischer-titrator) |
-| 10 | Freezing point osmometer | [8 scripts](02-physical-instruments.md#10-freezing-point-osmometer) | [Guide](../qc-equipment-visual-guide.md#53-freezing-point-osmometer) |
-| 11 | Analytical balance | [11 scripts](02-physical-instruments.md#11-analytical-balance) | [Guide](../qc-equipment-visual-guide.md#54-analytical-balance) |
-| 12 | Moisture analyser (loss on drying) | [7 scripts](02-physical-instruments.md#12-moisture-analyser-loss-on-drying) | [Guide](../qc-equipment-visual-guide.md#55-moisture-analyser-loss-on-drying) |
-| 13 | Rotational viscometer | [9 scripts](02-physical-instruments.md#13-rotational-viscometer) | [Guide](../qc-equipment-visual-guide.md#56-rotational-viscometer) |
-| 14 | Dissolution tester | [13 scripts](03-tablet-testers.md#14-dissolution-tester) | [Guide](../qc-equipment-visual-guide.md#61-dissolution-tester) |
-| 15 | Disintegration tester | [8 scripts](03-tablet-testers.md#15-disintegration-tester) | [Guide](../qc-equipment-visual-guide.md#62-disintegration-tester) |
-| 16 | Tablet hardness tester | [8 scripts](03-tablet-testers.md#16-tablet-hardness-tester) | [Guide](../qc-equipment-visual-guide.md#63-tablet-hardness-tester) |
-| 17 | Friability tester | [7 scripts](03-tablet-testers.md#17-friability-tester) | [Guide](../qc-equipment-visual-guide.md#64-friability-tester) |
-| 18 | Liquid particle counter (light obscuration) | [10 scripts](04-microbiology-and-particle-instruments.md#18-liquid-particle-counter-light-obscuration) | [Guide](../qc-equipment-visual-guide.md#71-liquid-particle-counter-light-obscuration) |
-| 19 | Endotoxin reader (LAL test) | [12 scripts](04-microbiology-and-particle-instruments.md#19-endotoxin-reader-lal-test) | [Guide](../qc-equipment-visual-guide.md#72-endotoxin-reader-lal-test) |
-| 20 | Sterility test pump and canisters | [11 scripts](04-microbiology-and-particle-instruments.md#20-sterility-test-pump-and-canisters) | [Guide](../qc-equipment-visual-guide.md#73-sterility-test-pump-and-canisters) |
-| 21 | Microbial air sampler and plates | [10 scripts](04-microbiology-and-particle-instruments.md#21-microbial-air-sampler-and-plates) | [Guide](../qc-equipment-visual-guide.md#74-microbial-air-sampler-and-plates) |
-| 22 | Airborne particle counter | [10 scripts](04-microbiology-and-particle-instruments.md#22-airborne-particle-counter) | [Guide](../qc-equipment-visual-guide.md#75-airborne-particle-counter) |
-| 23 | Microbiological incubator | [10 scripts](04-microbiology-and-particle-instruments.md#23-microbiological-incubator) | [Guide](../qc-equipment-visual-guide.md#76-microbiological-incubator) |
-| 24 | Biosafety cabinet (Class II) | [11 scripts](04-microbiology-and-particle-instruments.md#24-biosafety-cabinet-class-ii) | [Guide](../qc-equipment-visual-guide.md#77-biosafety-cabinet-class-ii) |
-| 25 | Light microscope | [9 scripts](04-microbiology-and-particle-instruments.md#25-light-microscope) | [Guide](../qc-equipment-visual-guide.md#78-light-microscope) |
-| 26 | Stability chamber | [13 scripts](05-stability-chamber.md#26-stability-chamber) | [Guide](../qc-equipment-visual-guide.md#81-stability-chamber) |
+| 1 | HPLC / UPLC system | [4 OQ, 1 PQ](01-chemistry-instruments.md#1-hplc--uplc-system) | [Guide](../qc-equipment-visual-guide.md#41-hplc--uplc-system) |
+| 2 | LC-MS (mass spectrometer) | [2 OQ, 1 PQ](01-chemistry-instruments.md#2-lc-ms-mass-spectrometer) | [Guide](../qc-equipment-visual-guide.md#42-lc-ms-mass-spectrometer) |
+| 3 | Headspace gas chromatograph (GC-FID) | [3 OQ, 1 PQ](01-chemistry-instruments.md#3-headspace-gas-chromatograph-gc-fid) | [Guide](../qc-equipment-visual-guide.md#43-headspace-gas-chromatograph-gc-fid) |
+| 4 | UV-Vis spectrophotometer | [3 OQ, 1 PQ](01-chemistry-instruments.md#4-uv-vis-spectrophotometer) | [Guide](../qc-equipment-visual-guide.md#44-uv-vis-spectrophotometer) |
+| 5 | FT-IR spectrometer with ATR | [2 OQ, 1 PQ](01-chemistry-instruments.md#5-ft-ir-spectrometer-with-atr) | [Guide](../qc-equipment-visual-guide.md#45-ft-ir-spectrometer-with-atr) |
+| 6 | ICP-MS | [2 OQ, 1 PQ](01-chemistry-instruments.md#6-icp-ms) | [Guide](../qc-equipment-visual-guide.md#46-icp-ms) |
+| 7 | TOC analyser | [2 OQ, 1 PQ](01-chemistry-instruments.md#7-toc-analyser) | [Guide](../qc-equipment-visual-guide.md#47-toc-analyser) |
+| 8 | pH meter | [2 OQ, 1 PQ](02-physical-instruments.md#8-ph-meter) | [Guide](../qc-equipment-visual-guide.md#51-ph-meter) |
+| 9 | Karl Fischer titrator | [2 OQ, 1 PQ](02-physical-instruments.md#9-karl-fischer-titrator) | [Guide](../qc-equipment-visual-guide.md#52-karl-fischer-titrator) |
+| 10 | Freezing point osmometer | [1 OQ, 1 PQ](02-physical-instruments.md#10-freezing-point-osmometer) | [Guide](../qc-equipment-visual-guide.md#53-freezing-point-osmometer) |
+| 11 | Analytical balance | [1 OQ, 1 PQ](02-physical-instruments.md#11-analytical-balance) | [Guide](../qc-equipment-visual-guide.md#54-analytical-balance) |
+| 12 | Moisture analyser (loss on drying) | [1 OQ, 1 PQ](02-physical-instruments.md#12-moisture-analyser-loss-on-drying) | [Guide](../qc-equipment-visual-guide.md#55-moisture-analyser-loss-on-drying) |
+| 13 | Rotational viscometer | [2 OQ, 1 PQ](02-physical-instruments.md#13-rotational-viscometer) | [Guide](../qc-equipment-visual-guide.md#56-rotational-viscometer) |
+| 14 | Dissolution tester | [2 OQ, 1 PQ](03-tablet-testers.md#14-dissolution-tester) | [Guide](../qc-equipment-visual-guide.md#61-dissolution-tester) |
+| 15 | Disintegration tester | [1 OQ, 1 PQ](03-tablet-testers.md#15-disintegration-tester) | [Guide](../qc-equipment-visual-guide.md#62-disintegration-tester) |
+| 16 | Tablet hardness tester | [2 OQ, 1 PQ](03-tablet-testers.md#16-tablet-hardness-tester) | [Guide](../qc-equipment-visual-guide.md#63-tablet-hardness-tester) |
+| 17 | Friability tester | [1 OQ, 1 PQ](03-tablet-testers.md#17-friability-tester) | [Guide](../qc-equipment-visual-guide.md#64-friability-tester) |
+| 18 | Liquid particle counter (light obscuration) | [2 OQ, 1 PQ](04-microbiology-and-particle-instruments.md#18-liquid-particle-counter-light-obscuration) | [Guide](../qc-equipment-visual-guide.md#71-liquid-particle-counter-light-obscuration) |
+| 19 | Endotoxin reader (LAL test) | [2 OQ, 1 PQ](04-microbiology-and-particle-instruments.md#19-endotoxin-reader-lal-test) | [Guide](../qc-equipment-visual-guide.md#72-endotoxin-reader-lal-test) |
+| 20 | Sterility test pump and canisters | [1 OQ, 2 PQ](04-microbiology-and-particle-instruments.md#20-sterility-test-pump-and-canisters) | [Guide](../qc-equipment-visual-guide.md#73-sterility-test-pump-and-canisters) |
+| 21 | Microbial air sampler and plates | [1 OQ, 1 PQ](04-microbiology-and-particle-instruments.md#21-microbial-air-sampler-and-plates) | [Guide](../qc-equipment-visual-guide.md#74-microbial-air-sampler-and-plates) |
+| 22 | Airborne particle counter | [2 OQ, 1 PQ](04-microbiology-and-particle-instruments.md#22-airborne-particle-counter) | [Guide](../qc-equipment-visual-guide.md#75-airborne-particle-counter) |
+| 23 | Microbiological incubator | [3 OQ, 1 PQ](04-microbiology-and-particle-instruments.md#23-microbiological-incubator) | [Guide](../qc-equipment-visual-guide.md#76-microbiological-incubator) |
+| 24 | Biosafety cabinet (Class II) | [2 OQ, 1 PQ](04-microbiology-and-particle-instruments.md#24-biosafety-cabinet-class-ii) | [Guide](../qc-equipment-visual-guide.md#77-biosafety-cabinet-class-ii) |
+| 25 | Light microscope | [1 OQ, 1 PQ](04-microbiology-and-particle-instruments.md#25-light-microscope) | [Guide](../qc-equipment-visual-guide.md#78-light-microscope) |
+| 26 | Stability chamber | [3 OQ, 1 PQ](05-stability-chamber.md#26-stability-chamber) | [Guide](../qc-equipment-visual-guide.md#81-stability-chamber) |
 ## 13. Self-check questions
 
 1. A new balance shows the right weight on day one. Why is it still not qualified?
@@ -620,7 +563,7 @@ Equipment is checked again at planned times, and changes are judged under change
 | WFI | Water for Injection |
 | WHO | World Health Organization |
 
-**Codes in script numbers.** ALL = every instrument, SW = software, UV = UV-Vis, PH = pH meter, KF = Karl Fischer, OSM = osmometer, BAL = balance, LOD = moisture analyser (loss on drying), VISC = viscometer, DIS = dissolution, DT = disintegration tester, HARD = hardness, FRI = friability, LPC = liquid particle counter, LAL = endotoxin reader, STER = sterility test pump, MAS = microbial air sampler, APC = airborne particle counter, INC = incubator, BSC = biosafety cabinet, MIC = microscope, STAB = stability chamber.
+**Codes in script numbers.** No letters (IQ-1, OQ-1) = shared by every instrument, UV = UV-Vis, PH = pH meter, KF = Karl Fischer, OSM = osmometer, BAL = balance, LOD = moisture analyser (loss on drying), VISC = viscometer, DIS = dissolution, DT = disintegration tester, HARD = hardness, FRI = friability, LPC = liquid particle counter, LAL = endotoxin reader, STER = sterility test pump, MAS = microbial air sampler, APC = airborne particle counter, INC = incubator, BSC = biosafety cabinet, MIC = microscope, STAB = stability chamber.
 
 ## Resources
 
@@ -634,6 +577,6 @@ Read on 30 and 31 Dec 2026.
 
 ### General knowledge (verify before formal use)
 
-- The common scripts in sections 6, 7 and 8, the example of a filled form, and sections 5, 9, 10 and 11, except the lines with a source number.
+- The shared scripts in sections 6 and 7, section 8, the example of a filled form, and sections 5, 9, 10 and 11, except the lines with a source number.
 - Every limit marked "(typical)" on the instrument pages.
 - The bakery example and the invented examples are for learning only.

@@ -1,10 +1,10 @@
 # Microbiology and Particle Instruments: IQ, OQ and PQ Test Scripts
 
-*Qualification file · 8 instruments · 83 test scripts · Written 31 Dec 2026*
+*Qualification file · 8 instruments · 23 instrument scripts · Written 31 Dec 2026, shortened 1 Jan 2027*
 
 **IQ** (Installation Qualification) asks: is it installed correctly? **OQ** (Operational Qualification) asks: does each function work? **PQ** (Performance Qualification) asks: does it work for our own samples, with our own people?
 
-**How to use this page.** Every instrument needs the 12 common IQ scripts first, and the 12 common software scripts if it has a computer. They are in the [master guide](00-iq-oq-pq-master-guide.md). This page adds the scripts that are special for each instrument.
+**How to use this page.** Scripts that are the same for every instrument (IQ-1 to IQ-6 and OQ-1 to OQ-4) are written once, in the [master guide](00-iq-oq-pq-master-guide.md#6-shared-iq-scripts). This page has only what is special: a few extra checks for the shared scripts, and the instrument's own scripts. Every script ends with the same [closing steps](00-iq-oq-pq-master-guide.md#closing-steps-for-every-script).
 
 **About the limits.** A number in square brackets points to the source at the end of the page. The word "(typical)" means general knowledge, not a checked source. The approved protocol, the maker's specification and the pharmacopoeia in force always decide.
 
@@ -27,104 +27,73 @@
 
 Three things must be right: the volume that is drawn, the size that is reported and the number that is counted. Standards are tiny plastic beads of known size and number.
 
-### LPC: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-6 | none |
+| OQ | OQ-1 to OQ-4 | OQ-LPC-1 and OQ-LPC-2 |
+| PQ | none | PQ-LPC-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-LPC-01 | **Clean place** | Set up in filtered air, away from printers and paper. | Low dust |
-| IQ-LPC-02 | **Sensor and syringe** | Record sensor range, serial number, syringe size and probe length. | Sensor covers 10 µm and 25 µm |
-| IQ-LPC-03 | **Glassware** | Rinse with filtered water and test the blank. | Blank meets the limit in the method |
+### LPC: extra checks in the shared scripts
 
-### LPC: operation (OQ)
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-2 | **Sensor and syringe:** Record sensor range, serial number, syringe size and probe length. | Sensor covers 10 µm and 25 µm |
+| IQ-3 | **Clean place:** Set up in filtered air, away from printers and paper. | Low dust |
 
-#### OQ-LPC-01: Sample volume accuracy
+### LPC: own scripts
 
-| | |
-|---|---|
-| **Why** | Counts are given for a volume. |
-| **You need** | Balance, water |
-| **Steps** | 1. Weigh a beaker with water.<br>2. Draw the set volume, for example 5 mL.<br>3. Weigh again.<br>4. Repeat. |
-| **Accept if** | Within 5 % [1] |
-| **Record** | Weights |
+#### OQ-LPC-1: Sample volume and flow verification
 
-#### OQ-LPC-02: Sample flow rate
+**Objective:** To verify that the counted volume is right and the flow suits the sensor.
 
-| | |
-|---|---|
-| **Why** | The sensor is calibrated for one flow. |
-| **You need** | Stopwatch, balance |
-| **Steps** | 1. Time the draw of the set volume. |
-| **Accept if** | Within the range given for the sensor [1] |
-| **Record** | Time, volume |
+**Prerequisites:** Balance, stopwatch, filtered water.
 
-#### OQ-LPC-03: Size calibration
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | Turns a dip in light into micrometres. |
-| **You need** | Certified beads, at least 10, 15 and 25 µm |
-| **Steps** | 1. Measure each bead size.<br>2. Let the software build the calibration curve. |
-| **Accept if** | Curve accepted by the software; repeated at least every six months [1] |
-| **Record** | Curve |
+1. Weigh a beaker with water, draw the set volume, for example 5 mL, and weigh again. Repeat.
+2. Time each draw and calculate the flow.
 
-#### OQ-LPC-04: Sensor resolution
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Beads of one size must not look like many sizes. |
-| **You need** | 10 µm beads |
-| **Steps** | 1. Measure the spread of the signal around the 10 µm peak. |
-| **Accept if** | 10 % or less [1] |
-| **Record** | Calculation |
+- Volume: within 5 % [1]
+- Flow: within the range given for the sensor [1]
 
-#### OQ-LPC-05: Counting accuracy
+#### OQ-LPC-2: Particle size and count verification
 
-| | |
-|---|---|
-| **Why** | The number is the result. |
-| **You need** | USP Particle Count reference standard: blank and suspension |
-| **Steps** | 1. Degas and swirl gently.<br>2. Measure blank and suspension as described in the certificate.<br>3. Calculate the count per mL and the ratio of 10 µm to 15 µm. |
-| **Accept if** | Within the limits on the certificate [1] |
-| **Record** | Counts |
+**Objective:** To verify that the counter reports the right size and the right number.
 
-#### OQ-LPC-06: Threshold setting check
+**Prerequisites:** Certified beads of at least 10, 15 and 25 µm; USP Particle Count reference standard (blank and suspension).
 
-| | |
-|---|---|
-| **Why** | The size borders must sit at the right place. |
-| **You need** | 15 µm or 25 µm beads |
-| **Steps** | 1. Count above and below the bead size. |
-| **Accept if** | Close to half on each side, as in the maker's limit (typical) |
-| **Record** | Counts |
+**Procedure:**
 
-### LPC: performance (PQ)
+1. **Size calibration:** measure each bead size and let the software build the curve.
+2. **Resolution:** measure the spread of the signal for the 10 µm beads.
+3. **Threshold:** count above and below one bead size.
+4. **Count:** degas and swirl gently, measure blank and suspension, and calculate the count per mL and the ratio of 10 µm to 15 µm.
 
-#### PQ-LPC-01: Water blank and your product
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Shows normal use. |
-| **You need** | Filtered water, product batch |
-| **Steps** | 1. Run a blank.<br>2. Test the product by the full method: four portions of 5 mL or more, first one thrown away [2].<br>3. Second analyst repeats. |
-| **Accept if** | Blank within the limit; both analysts agree within the protocol limit |
-| **Record** | Counts |
+- Curve accepted by the software [1]
+- Resolution: 10 % or less [1]
+- Threshold: close to half on each side, as in the maker's limit (typical)
+- Count and ratio: within the limits on the certificate [1]
 
-### LPC: execution record
+#### PQ-LPC-1: Blank and product test
 
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
+**Objective:** To show that the full method works with clean glassware and your product.
 
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-LPC-01 | Clean place | | | | |
-| IQ-LPC-02 | Sensor and syringe | | | | |
-| IQ-LPC-03 | Glassware | | | | |
-| OQ-LPC-01 | Sample volume accuracy | | | | |
-| OQ-LPC-02 | Sample flow rate | | | | |
-| OQ-LPC-03 | Size calibration | | | | |
-| OQ-LPC-04 | Sensor resolution | | | | |
-| OQ-LPC-05 | Counting accuracy | | | | |
-| OQ-LPC-06 | Threshold setting check | | | | |
-| PQ-LPC-01 | Water blank and your product | | | | |
+**Prerequisites:** OQ passed. Rinsed glassware, filtered water, one product batch.
+
+**Procedure:**
+
+1. Run a water blank.
+2. Test the product by the full method: four portions of 5 mL or more, the first one thrown away [2].
+3. A second analyst repeats the test.
+
+**Acceptance criteria:**
+
+- Blank within the limit of the method
+- Both analysts agree within the protocol limit
 
 **When to repeat.** Calibration at least every six months [1]; count standard at the same time.
 
@@ -136,126 +105,72 @@ Copy this table into the protocol and fill it in by hand or on the screen while 
 
 Reader, incubator and software are one system. The maker sells a test plate with certified filters for the OQ.
 
-### LAL: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-6 | none |
+| OQ | OQ-1 to OQ-4 | OQ-LAL-1 and OQ-LAL-2 |
+| PQ | none | PQ-LAL-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-LAL-01 | **Reader and computer** | Record serial numbers, software version and filter wavelengths (405 nm). | As ordered [3] |
-| IQ-LAL-02 | **Test plate** | Check the certificate of the absorbance test plate. | In date |
-| IQ-LAL-03 | **Method files** | Check template, onset colour value, reading interval and who may change them. | Locked for analysts |
+### LAL: extra checks in the shared scripts
 
-### LAL: operation (OQ)
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-2 | **Reader and computer:** Record serial numbers, software version and filter wavelengths (405 nm). | As ordered [3] |
+| IQ-5 | **Test plate:** Check the certificate of the absorbance test plate. | In date |
+| IQ-6 | **Method files:** Check template, onset colour value, reading interval and who may change them. | Locked for analysts |
+| OQ-2 | **Self test:** start the built-in test of lamp, filters and electronics | Pass [4] |
 
-#### OQ-LAL-01: System self test
+### LAL: own scripts
 
-| | |
-|---|---|
-| **Why** | Checks lamp, filters and electronics. |
-| **You need** | None |
-| **Steps** | 1. Start the built-in test and print the report. |
-| **Accept if** | Pass [4] |
-| **Record** | Report |
+#### OQ-LAL-1: Optical performance verification
 
-#### OQ-LAL-02: Absorbance accuracy and repeatability
+**Objective:** To verify that every well is read at the right place with the right absorbance.
 
-| | |
-|---|---|
-| **Why** | The colour is the signal. |
-| **You need** | Certified test plate |
-| **Steps** | 1. Measure the plate as described.<br>2. Compare with the certificate.<br>3. Repeat, also with the plate turned if the maker says so. |
-| **Accept if** | Within the plate certificate and the maker's limits [4], often 0.010 A plus 1 % (typical) |
-| **Record** | Report |
+**Prerequisites:** Certified absorbance test plate; yellow or blue dye in rising strength.
 
-#### OQ-LAL-03: Plate position (alignment)
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | The beam must pass the centre of each well. |
-| **You need** | Test plate with holes |
-| **Steps** | 1. Run the alignment test. |
-| **Accept if** | Pass [4] |
-| **Record** | Report |
+1. **Alignment:** run the plate position test.
+2. **Accuracy and repeatability:** read the test plate several times and compare with the certificate.
+3. **Liquid test:** fill a plate with the dye as in the manual, read it and let the software calculate linearity and repeatability.
 
-#### OQ-LAL-04: Liquid test: linearity and repeatability
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Wells with liquid behave differently from glass. |
-| **You need** | Yellow or blue dye in rising strength |
-| **Steps** | 1. Fill the plate as in the manual.<br>2. Read it.<br>3. Let the software calculate. |
-| **Accept if** | Within the maker's limits [4] |
-| **Record** | Report |
+- Alignment: pass [4]
+- Accuracy: within the plate certificate and the maker's limits [4], often 0.010 A plus 1 % (typical)
+- Liquid test: within the maker's limits [4]
 
-#### OQ-LAL-05: Chamber temperature
+#### OQ-LAL-2: Chamber temperature and timer verification
 
-| | |
-|---|---|
-| **Why** | The enzyme reaction depends on it. |
-| **You need** | Calibrated thin probes or a sensor plate |
-| **Steps** | 1. Fill wells with water.<br>2. Measure centre and corners for 60 minutes at 37 °C. |
-| **Accept if** | 37 ± 1 °C in all wells [5] |
-| **Record** | Table |
+**Objective:** To verify the two conditions that control the enzyme reaction.
 
-#### OQ-LAL-06: Timer
+**Prerequisites:** Calibrated thin probes or a sensor plate, stopwatch.
 
-| | |
-|---|---|
-| **Why** | Onset time is the result. |
-| **You need** | Stopwatch |
-| **Steps** | 1. Compare over 30 minutes. |
-| **Accept if** | Within 1 % (typical) |
-| **Record** | Times |
+**Procedure:**
 
-### LAL: performance (PQ)
+1. Fill wells with water and measure centre and corners for 60 minutes at 37 °C.
+2. Compare the timer with the stopwatch over 30 minutes.
 
-#### PQ-LAL-01: Standard curve
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Tests reader, reagent and analyst. |
-| **You need** | LAL reagent, endotoxin standard, endotoxin-free water |
-| **Steps** | 1. Prepare at least three levels, three wells each.<br>2. Run the test and draw the line. |
-| **Accept if** | Correlation |r| 0.980 or more; blank below the lowest standard [5] |
-| **Record** | Curve |
+- 37 ± 1 °C in all wells [5]
+- Timer: within 1 % (typical)
 
-#### PQ-LAL-02: Your product with added endotoxin
+#### PQ-LAL-1: Standard curve and product recovery
 
-| | |
-|---|---|
-| **Why** | The product may block or increase the reaction. |
-| **You need** | Three product batches, dilutions, standard |
-| **Steps** | 1. Test the diluted product with and without added endotoxin.<br>2. Calculate recovery. |
-| **Accept if** | 50 to 200 % [5] |
-| **Record** | Recovery |
+**Objective:** To show that reader, reagent, analyst and product work together.
 
-#### PQ-LAL-03: Analyst qualification
+**Prerequisites:** OQ passed. LAL reagent, endotoxin standard, endotoxin-free water, three product batches.
 
-| | |
-|---|---|
-| **Why** | Pipetting is the main source of error. |
-| **You need** | Same as above |
-| **Steps** | 1. Each analyst prepares a full curve alone, without help. |
-| **Accept if** | Same limits |
-| **Record** | Curves |
+**Procedure:**
 
-### LAL: execution record
+1. Each analyst prepares a full standard curve alone: at least three levels, three wells each.
+2. Test the diluted product with and without added endotoxin and calculate the recovery.
 
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
+**Acceptance criteria:**
 
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-LAL-01 | Reader and computer | | | | |
-| IQ-LAL-02 | Test plate | | | | |
-| IQ-LAL-03 | Method files | | | | |
-| OQ-LAL-01 | System self test | | | | |
-| OQ-LAL-02 | Absorbance accuracy and repeatability | | | | |
-| OQ-LAL-03 | Plate position (alignment) | | | | |
-| OQ-LAL-04 | Liquid test: linearity and repeatability | | | | |
-| OQ-LAL-05 | Chamber temperature | | | | |
-| OQ-LAL-06 | Timer | | | | |
-| PQ-LAL-01 | Standard curve | | | | |
-| PQ-LAL-02 | Your product with added endotoxin | | | | |
-| PQ-LAL-03 | Analyst qualification | | | | |
+- Correlation |r| 0.980 or more; blank below the lowest standard [5]
+- Recovery 50 to 200 % [5]
 
 **When to repeat.** Service and OQ at least once a year [6]. A standard curve is run with every test or as your procedure allows.
 
@@ -265,126 +180,77 @@ Copy this table into the protocol and fill it in by hand or on the screen while 
 
 [Picture, video and explanation](../qc-equipment-visual-guide.md#73-sterility-test-pump-and-canisters) · Instrument group B ([what is this?](00-iq-oq-pq-master-guide.md#3-how-much-testing-does-an-instrument-need))
 
-The pump itself is simple. The large part of the work is PQ: proof that the method finds microbes and that it does not add any.
+The pump itself is simple, so it has one OQ script. The large part is PQ: proof that the method finds microbes and does not add any.
 
-### STER: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-5 | none |
+| OQ | OQ-1 and OQ-2 | OQ-STER-1 |
+| PQ | none | PQ-STER-1 and PQ-STER-2 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-STER-01 | **Pump and place** | Check pump, bottle holder, foot switch and drain. Check that it fits in the isolator or clean bench. | Complete, surfaces can be disinfected |
-| IQ-STER-02 | **Canister sets** | Record type, 0.45 µm membrane, sterility certificate and expiry date. | As in the method |
+IQ-6, OQ-3 and OQ-4 are added only if the instrument has a computer or stores electronic records.
 
-### STER: operation (OQ)
+### STER: extra checks in the shared scripts
 
-#### OQ-STER-01: Pump speed and flow
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-2 | **Pump and place:** Check pump, bottle holder, foot switch and drain. Check that it fits in the isolator or clean bench. | Complete, surfaces can be disinfected |
+| IQ-2 | **Canister sets:** Record type, 0.45 µm membrane, sterility certificate and expiry date. | As in the method |
+| OQ-2 | **Controls:** test start, stop, foot switch, open pump head and alarms | Each works; pump stops when the head is open (typical) |
 
-| | |
-|---|---|
-| **Why** | Too much speed can damage the membrane. |
-| **You need** | Stopwatch, measuring cylinder, water |
-| **Steps** | 1. Set a low, middle and high speed (maximum for one model is 240 rpm [7]).<br>2. Collect water for one minute. |
-| **Accept if** | Within the maker's limit, often 10 % (typical) |
-| **Record** | Volumes |
+### STER: own scripts
 
-#### OQ-STER-02: Equal split between canisters
+#### OQ-STER-1: Pump and filtration verification
 
-| | |
-|---|---|
-| **Why** | Both media must get the same amount of product. |
-| **You need** | Two measuring cylinders |
-| **Steps** | 1. Pump 200 mL through a set and collect each side. |
-| **Accept if** | Difference 10 % or less (typical) |
-| **Record** | Volumes |
+**Objective:** To verify flow, equal filling, pressure stop and an undamaged membrane.
 
-#### OQ-STER-03: Pressure sensor and stop
+**Prerequisites:** Stopwatch, two measuring cylinders, water, pressure tool and integrity test of the maker.
 
-| | |
-|---|---|
-| **Why** | Protects the membrane and the tubes. |
-| **You need** | Pressure tool of the maker |
-| **Steps** | 1. Run the pressure sensor test in the menu.<br>2. Repeat every six months. |
-| **Accept if** | 37 to 53 psi (2.5 to 3.6 bar) [7] |
-| **Record** | Print |
+**Procedure:**
 
-#### OQ-STER-04: Controls and safety
+1. **Flow:** set a low, middle and high speed (maximum for one model is 240 rpm [7]) and collect water for one minute.
+2. **Equal split:** pump 200 mL through a set and collect each side.
+3. **Pressure stop:** run the pressure sensor test in the menu.
+4. **Membrane:** test used sets after the highest volume and speed.
 
-| | |
-|---|---|
-| **Why** | The operator wears thick gloves. |
-| **You need** | None |
-| **Steps** | 1. Test start, stop, foot switch, open pump head and alarms. |
-| **Accept if** | Each works; pump stops when the head is open (typical) |
-| **Record** | Check list |
+**Acceptance criteria:**
 
-#### OQ-STER-05: Membrane integrity after filtration
+- Flow: within the maker's limit, often 10 % (typical)
+- Split: difference 10 % or less (typical)
+- Pressure: 37 to 53 psi (2.5 to 3.6 bar) [7]
+- Membrane: no defect (typical)
 
-| | |
-|---|---|
-| **Why** | A broken membrane loses microbes. |
-| **You need** | Used canisters, bubble point or dye test by the maker |
-| **Steps** | 1. Test sets after the highest used volume and speed. |
-| **Accept if** | No defect (typical) |
-| **Record** | Result |
+#### PQ-STER-1: Method suitability with your product
 
-### STER: performance (PQ)
+**Objective:** To show that microbes still grow when your product is tested.
 
-#### PQ-STER-01: Growth promotion of the media
+**Prerequisites:** OQ passed. FTM and SCDM, rinse fluid, six named test organisms at 100 CFU or less.
 
-| | |
-|---|---|
-| **Why** | Dead media would always give a pass. |
-| **You need** | FTM and SCDM; six named test organisms, 100 CFU or less each |
-| **Steps** | 1. Add each organism to a fresh bottle.<br>2. Incubate up to 3 days for bacteria and 5 days for fungi. |
-| **Accept if** | Clear growth in every bottle (typical) |
-| **Record** | Reading |
+**Procedure:**
 
-#### PQ-STER-02: Method suitability with your product
+1. **Growth promotion:** add each organism to a fresh bottle and incubate up to 3 days for bacteria and 5 days for fungi.
+2. **Suitability:** filter the product and rinse, add the organism to the last rinse, add media and incubate up to 5 days. Compare with a control without product.
 
-| | |
-|---|---|
-| **Why** | Antibiotic or preservative can hide growth. |
-| **You need** | Product, rinse fluid, same organisms, 100 CFU or less |
-| **Steps** | 1. Filter the product and rinse.<br>2. Add the organism to the last rinse.<br>3. Add media and incubate up to 5 days.<br>4. Compare with a control without product. |
-| **Accept if** | Growth like the control for all organisms (typical) |
-| **Record** | Reading |
+**Acceptance criteria:**
 
-#### PQ-STER-03: Negative controls
+- Clear growth in every bottle (typical)
+- Growth like the control for all organisms (typical)
 
-| | |
-|---|---|
-| **Why** | Shows that the analyst adds nothing. |
-| **You need** | Sterile rinse fluid |
-| **Steps** | 1. Run at least three full tests with sterile fluid.<br>2. Incubate 14 days [8]. |
-| **Accept if** | No growth in any canister |
-| **Record** | Reading |
+#### PQ-STER-2: Negative control runs
 
-#### PQ-STER-04: Isolator decontamination (if used)
+**Objective:** To show that analyst, place and equipment add no microbes.
 
-| | |
-|---|---|
-| **Why** | The outside of the bottles must be free of germs. |
-| **You need** | Biological indicators, 10⁶ spores |
-| **Steps** | 1. Put indicators at the worst places in the full load.<br>2. Run the hydrogen peroxide cycle three times. |
-| **Accept if** | No indicator grows (typical) |
-| **Record** | Map and readings |
+**Prerequisites:** Method suitability passed. Sterile rinse fluid; decontaminated isolator or clean bench.
 
-### STER: execution record
+**Procedure:**
 
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
+1. Run at least three full tests with sterile fluid and incubate for 14 days [8].
+2. If an isolator is used, put biological indicators (10⁶ spores) at the worst places of the full load and run the hydrogen peroxide cycle three times.
 
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-STER-01 | Pump and place | | | | |
-| IQ-STER-02 | Canister sets | | | | |
-| OQ-STER-01 | Pump speed and flow | | | | |
-| OQ-STER-02 | Equal split between canisters | | | | |
-| OQ-STER-03 | Pressure sensor and stop | | | | |
-| OQ-STER-04 | Controls and safety | | | | |
-| OQ-STER-05 | Membrane integrity after filtration | | | | |
-| PQ-STER-01 | Growth promotion of the media | | | | |
-| PQ-STER-02 | Method suitability with your product | | | | |
-| PQ-STER-03 | Negative controls | | | | |
-| PQ-STER-04 | Isolator decontamination (if used) | | | | |
+**Acceptance criteria:**
+
+- No growth in any canister
+- No indicator grows (typical)
 
 **When to repeat.** Pump service once a year [7]. Method suitability again when product, volume or media change.
 
@@ -396,104 +262,58 @@ Copy this table into the protocol and fill it in by hand or on the screen while 
 
 The two questions are: is the air volume right, and does the sampler catch living microbes? The user tests the first. The maker proves the second.
 
-### MAS: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-5 | none |
+| OQ | OQ-1 and OQ-2 | OQ-MAS-1 |
+| PQ | none | PQ-MAS-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-MAS-01 | **Set** | Record sampler, head, battery and charger. Check that your plate size fits the head. | Correct distance between plate and lid |
-| IQ-MAS-02 | **Head** | Check that all holes are open and that the head can be sterilised. | No blocked hole |
-| IQ-MAS-03 | **Maker's efficiency report** | File the reports on physical efficiency (d50) and biological efficiency. | Report according to EN 17141 or ISO 14698 [9] |
+### MAS: extra checks in the shared scripts
 
-### MAS: operation (OQ)
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-1 | **Maker's efficiency report:** File the reports on physical efficiency (d50) and biological efficiency. | Report according to EN 17141 or ISO 14698 [9] |
+| IQ-2 | **Set:** Record sampler, head, battery and charger. Check that your plate size fits the head. | Correct distance between plate and lid |
+| IQ-2 | **Head:** Check that all holes are open and that the head can be sterilised. | No blocked hole |
+| OQ-2 | **Battery alarm:** run full cycles until the low-battery alarm, then measure the flow | Flow still within the limit at the alarm (typical) |
 
-#### OQ-MAS-01: Air flow
+### MAS: own scripts
 
-| | |
-|---|---|
-| **Why** | The volume is part of the result. |
-| **You need** | Calibrated anemometer or flow adapter |
-| **Steps** | 1. Fit the adapter with an agar plate in place.<br>2. Start and read the flow.<br>3. Repeat three times. |
-| **Accept if** | Within 5 % of 100 L/min, or the maker's limit [9] (typical) |
-| **Record** | Readings |
+#### OQ-MAS-1: Air flow and volume verification
 
-#### OQ-MAS-02: Time and total volume
+**Objective:** To verify that the sampler draws the volume it shows, without disturbing the clean air.
 
-| | |
-|---|---|
-| **Why** | 1,000 L takes 10 minutes at 100 L/min. |
-| **You need** | Stopwatch |
-| **Steps** | 1. Run 100, 500 and 1,000 L. |
-| **Accept if** | Time within 2 % (typical) |
-| **Record** | Times |
+**Prerequisites:** Calibrated anemometer or flow adapter, stopwatch, smoke generator, agar plate in place.
 
-#### OQ-MAS-03: Battery and low-battery alarm
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | A weak battery lowers the flow. |
-| **You need** | None |
-| **Steps** | 1. Run full cycles until the alarm.<br>2. Measure the flow at the end. |
-| **Accept if** | Flow still in the limit at the alarm (typical) |
-| **Record** | Values |
+1. **Flow:** fit the adapter, start and read. Repeat three times.
+2. **Volume:** run 100, 500 and 1,000 L and take the time.
+3. **Smoke:** film the air around the sampler at its place in the room.
 
-#### OQ-MAS-04: Smoke picture
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | The sampler must not disturb the clean air flow. |
-| **You need** | Smoke generator, camera |
-| **Steps** | 1. Film the air around the sampler at its place in the room. |
-| **Accept if** | No backflow over the product (typical) |
-| **Record** | Video |
+- Flow: within 5 % of 100 L/min, or the maker's limit [9] (typical)
+- Time: within 2 % (typical)
+- Smoke: no backflow over the product (typical)
 
-### MAS: performance (PQ)
+#### PQ-MAS-1: Sampling in the real room
 
-#### PQ-MAS-01: Plate quality
+**Objective:** To show that plates, cleaning and sampler work in normal use.
 
-| | |
-|---|---|
-| **Why** | The agar must feed the microbes, also after 4 hours in moving air. |
-| **You need** | Agar plates, test organisms |
-| **Steps** | 1. Expose empty plates for the longest time used.<br>2. Add 100 CFU or less and incubate. |
-| **Accept if** | 50 % or more, often 70 % or more, of the control plate (typical) |
-| **Record** | Counts |
+**Prerequisites:** OQ passed. Agar plates, test organisms, a second qualified sampler.
 
-#### PQ-MAS-02: Head cleaning
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | Old germs must not count twice. |
-| **You need** | Sterile head, plates |
-| **Steps** | 1. Load and unload a plate without sampling, ten times. |
-| **Accept if** | No growth (typical) |
-| **Record** | Counts |
+1. **Plates:** expose empty plates for the longest time used, add 100 CFU or less and incubate.
+2. **Head cleaning:** load and unload a plate ten times without sampling.
+3. **Comparison:** sample side by side at least ten times in a room with some microbes.
 
-#### PQ-MAS-03: Comparison in a real room
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Shows normal use. |
-| **You need** | Second qualified sampler |
-| **Steps** | 1. Sample side by side at least ten times in a room with some microbes. |
-| **Accept if** | No large difference by the test in the protocol (typical) |
-| **Record** | Counts |
-
-### MAS: execution record
-
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
-
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-MAS-01 | Set | | | | |
-| IQ-MAS-02 | Head | | | | |
-| IQ-MAS-03 | Maker's efficiency report | | | | |
-| OQ-MAS-01 | Air flow | | | | |
-| OQ-MAS-02 | Time and total volume | | | | |
-| OQ-MAS-03 | Battery and low-battery alarm | | | | |
-| OQ-MAS-04 | Smoke picture | | | | |
-| PQ-MAS-01 | Plate quality | | | | |
-| PQ-MAS-02 | Head cleaning | | | | |
-| PQ-MAS-03 | Comparison in a real room | | | | |
+- Plates: 50 % or more, often 70 % or more, of the control plate (typical)
+- Head cleaning: no growth (typical)
+- Comparison: no large difference by the test in the protocol (typical)
 
 **When to repeat.** Calibration once a year by an ISO 17025 laboratory [9].
 
@@ -503,115 +323,72 @@ Copy this table into the protocol and fill it in by hand or on the screen while 
 
 [Picture, video and explanation](../qc-equipment-visual-guide.md#75-airborne-particle-counter) · Instrument group C ([what is this?](00-iq-oq-pq-master-guide.md#3-how-much-testing-does-an-instrument-need))
 
-The full calibration needs a laboratory with known particles, so it goes to a service. The user checks flow, zero count and use in the room.
+The full calibration needs a laboratory with known particles, so it goes to a service. The user checks the certificate, the flow and the zero count.
 
-### APC: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-6 | none |
+| OQ | OQ-1 to OQ-4 | OQ-APC-1 and OQ-APC-2 |
+| PQ | none | PQ-APC-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-APC-01 | **Set** | Record counter, probe, tubing length, zero filter, printer and battery. | Tubing short, as the maker allows |
-| IQ-APC-02 | **Certificate** | File the ISO 21501-4 calibration certificate. | In date, no failed point |
+### APC: extra checks in the shared scripts
 
-### APC: operation (OQ)
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-2 | **Set:** Record counter, probe, tubing length, zero filter, printer and battery. | Tubing short, as the maker allows |
+| IQ-5 | **Certificate:** File the ISO 21501-4 calibration certificate. | In date, no failed point |
+| OQ-2 | **Count alarm:** set a low alarm limit and draw room air | Alarm sounds (typical) |
 
-#### OQ-APC-01: Flow rate
+### APC: own scripts
 
-| | |
-|---|---|
-| **Why** | The volume of air is part of the result. |
-| **You need** | Calibrated flow meter with low resistance |
-| **Steps** | 1. Connect the meter to the inlet.<br>2. Read after one minute. |
-| **Accept if** | Within 5 % [10] |
-| **Record** | Reading |
+#### OQ-APC-1: Service calibration review
 
-#### OQ-APC-02: Size calibration
+**Objective:** To verify that size, resolution and counting efficiency were calibrated and passed.
 
-| | |
-|---|---|
-| **Why** | A flash of light becomes a size. |
-| **You need** | Certified beads in clean air (service) |
-| **Steps** | 1. Measure bead sizes such as 0.5 µm and 5 µm. |
-| **Accept if** | Size error 10 % or less [10] |
-| **Record** | Certificate |
+**Prerequisites:** ISO 21501-4 certificate of the service laboratory for this serial number.
 
-#### OQ-APC-03: Counting efficiency
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | How many of the particles are really seen. |
-| **You need** | Reference counter (service) |
-| **Steps** | 1. Compare with the reference at the smallest size and at a larger size. |
-| **Accept if** | 50 ± 20 % at the smallest size, 100 ± 10 % at 1.5 to 2 times this size [10] |
-| **Record** | Certificate |
+1. Compare serial number and date with the counter.
+2. Check each result on the certificate against the limits.
 
-#### OQ-APC-04: Size resolution
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Different sizes must stay apart. |
-| **You need** | Beads (service) |
-| **Steps** | 1. Measure the spread of the signal. |
-| **Accept if** | 15 % or less [10] |
-| **Record** | Certificate |
+- Size error 10 % or less [10]
+- Counting efficiency 50 ± 20 % at the smallest size, 100 ± 10 % at 1.5 to 2 times this size [10]
+- Size resolution 15 % or less [10]
 
-#### OQ-APC-05: Zero count (false count)
+#### OQ-APC-2: Flow and zero count verification
 
-| | |
-|---|---|
-| **Why** | Electronic noise must not look like dust. |
-| **You need** | Zero filter |
-| **Steps** | 1. Fit the filter and let it run to clean itself.<br>2. Count for five minutes or longer. |
-| **Accept if** | No more than about 1 count in 5 minutes (typical) |
-| **Record** | Count |
+**Objective:** To verify that the air volume is right and that the counter shows no false particles.
 
-#### OQ-APC-06: Alarm, clock and data
+**Prerequisites:** Calibrated flow meter with low resistance, zero filter.
 
-| | |
-|---|---|
-| **Why** | Records need time and place. |
-| **You need** | None |
-| **Steps** | 1. Set a low alarm limit and draw room air.<br>2. Export the data. |
-| **Accept if** | Alarm sounds; data complete |
-| **Record** | Print |
+**Procedure:**
 
-### APC: performance (PQ)
+1. **Flow:** connect the meter to the inlet and read after one minute.
+2. **Zero count:** fit the filter, let the counter clean itself, then count for five minutes or longer.
 
-#### PQ-APC-01: Room classification exercise
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Shows normal use. |
-| **You need** | Cleanroom, plan with positions |
-| **Steps** | 1. Measure all positions of one room with the normal method.<br>2. Compare with a second counter. |
-| **Accept if** | Same room class with both counters |
-| **Record** | Report |
+- Flow: within 5 % [10]
+- Zero count: no more than about 1 count in 5 minutes (typical)
 
-#### PQ-APC-02: Tubing loss
+#### PQ-APC-1: Room classification exercise
 
-| | |
-|---|---|
-| **Why** | Large particles stick in long or bent tubing. |
-| **You need** | Tubing as used |
-| **Steps** | 1. Compare counts at 5 µm with and without the tubing. |
-| **Accept if** | Loss 20 % or less, or as set in the protocol (typical) |
-| **Record** | Counts |
+**Objective:** To show that the counter gives the right room class in normal use.
 
-### APC: execution record
+**Prerequisites:** OQ passed. Cleanroom plan with positions, tubing as used, a second qualified counter.
 
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
+**Procedure:**
 
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-APC-01 | Set | | | | |
-| IQ-APC-02 | Certificate | | | | |
-| OQ-APC-01 | Flow rate | | | | |
-| OQ-APC-02 | Size calibration | | | | |
-| OQ-APC-03 | Counting efficiency | | | | |
-| OQ-APC-04 | Size resolution | | | | |
-| OQ-APC-05 | Zero count (false count) | | | | |
-| OQ-APC-06 | Alarm, clock and data | | | | |
-| PQ-APC-01 | Room classification exercise | | | | |
-| PQ-APC-02 | Tubing loss | | | | |
+1. Measure all positions of one room with the normal method and compare with the second counter.
+2. Compare the counts at 5 µm with and without the tubing.
+
+**Acceptance criteria:**
+
+- Same room class with both counters
+- Tubing loss 20 % or less, or as set in the protocol (typical)
 
 **When to repeat.** Calibration once a year; zero count before each use.
 
@@ -623,104 +400,91 @@ Copy this table into the protocol and fill it in by hand or on the screen while 
 
 The display shows one point only. Mapping with many probes shows the coldest and the hottest place. Then these places get the permanent sensor.
 
-### INC: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-5 | none |
+| OQ | OQ-1 to OQ-3 | OQ-INC-1 to OQ-INC-3 |
+| PQ | none | PQ-INC-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-INC-01 | **Place and power** | Check free space around the cabinet, level feet, no direct sun, emergency power socket. | As in the manual [11] |
-| IQ-INC-02 | **Sensors** | Record controller, built-in probe and independent probe with calibration certificates. | In date |
-| IQ-INC-03 | **Door, shelves and seals** | Check seals with a strip of paper, count the shelves. | Paper is held on all sides |
+IQ-6 and OQ-4 are added only if the instrument has a computer or stores electronic records.
 
-### INC: operation (OQ)
+### INC: extra checks in the shared scripts
 
-#### OQ-INC-01: Controller and display accuracy
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-2 | **Door, shelves and seals:** Check seals with a strip of paper, count the shelves. | Paper is held on all sides |
+| IQ-3 | **Place and power:** Check free space around the cabinet, level feet, no direct sun, emergency power socket. | As in the manual [11] |
+| IQ-5 | **Sensors:** Record controller, built-in probe and independent probe with calibration certificates. | In date |
+| OQ-3 | **Holding time:** leave the mapping probes in, switch the power off and note when the first probe leaves the range | Holding time recorded; same setpoint after restart [12] |
 
-| | |
-|---|---|
-| **Why** | The display is used every day. |
-| **You need** | Calibrated logger next to the built-in probe |
-| **Steps** | 1. Compare at the setpoint for one hour. |
-| **Accept if** | Within 0.5 to 1.0 °C (typical) |
-| **Record** | Table |
+### INC: own scripts
 
-#### OQ-INC-02: Empty chamber mapping
+#### OQ-INC-1: Setpoint and alarm verification
 
-| | |
-|---|---|
-| **Why** | Finds hot and cold places. |
-| **You need** | At least 9 calibrated probes, 15 for larger cabinets [12] |
-| **Steps** | 1. Put probes in all corners and the centre, not touching the walls.<br>2. Set 32.5 °C and wait until it is steady.<br>3. Record every 1 to 5 minutes for at least 24 hours [12]. |
-| **Accept if** | All probes 30 to 35 °C all the time (or 20 to 25 °C) |
-| **Record** | Drawing, curves, minimum and maximum |
+**Objective:** To verify the settings and that a fault reaches a person.
 
-#### OQ-INC-03: Door opening and recovery
+**Prerequisites:** Approved list of setpoints and alarm limits, calibrated logger next to the built-in probe.
 
-| | |
-|---|---|
-| **Why** | The door opens every day. |
-| **You need** | Same probes |
-| **Steps** | 1. Open the door for one minute [12].<br>2. Close it and measure the time to return to the range. |
-| **Accept if** | Time as in the protocol, often 15 to 30 minutes (typical) |
-| **Record** | Curve |
+**Procedure:**
 
-#### OQ-INC-04: Power failure
+1. Compare setpoint, alarm limits and delays with the approved list.
+2. Compare the display with the logger for one hour.
+3. Challenge the high, low, door and power alarm and check the phone message. Restore the settings.
 
-| | |
-|---|---|
-| **Why** | Shows how long the plates are safe. |
-| **You need** | Same probes |
-| **Steps** | 1. Switch the power off.<br>2. Note when the first probe leaves the range.<br>3. Switch on again and note the restart. |
-| **Accept if** | Holding time recorded; same setpoint after restart [12] |
-| **Record** | Curve |
+**Acceptance criteria:**
 
-#### OQ-INC-05: Alarms
+- All settings agree with the list
+- Display: within 0.5 to 1.0 °C (typical)
+- Each alarm sounds and reaches the person on duty [13]
 
-| | |
-|---|---|
-| **Why** | Someone must hear about a fault. |
-| **You need** | None |
-| **Steps** | 1. Change the alarm limits or warm the alarm probe.<br>2. Test high, low, door and power alarm and the phone message. |
-| **Accept if** | Each alarm sounds and reaches the person on duty [13] |
-| **Record** | Print |
+#### OQ-INC-2: Empty chamber temperature distribution study
 
-### INC: performance (PQ)
+**Objective:** To verify that every place in the empty chamber stays in the range.
 
-#### PQ-INC-01: Loaded chamber mapping
+**Prerequisites:** Setpoint script passed. Calibrated probes, checked before and after the study (typical); approved probe layout.
 
-| | |
-|---|---|
-| **Why** | Plates block the air. |
-| **You need** | Same probes, normal full load of plates and bottles |
-| **Steps** | 1. Load the cabinet as described in the procedure.<br>2. Record at least 24 hours, better 48 to 72 hours [12].<br>3. Do normal door openings. |
-| **Accept if** | All probes in the range |
-| **Record** | Curves, load picture |
+**Procedure:**
 
-#### PQ-INC-02: Growth test
+1. Put at least 9 probes, 15 in larger cabinets [12], in all corners and the centre, without touching the walls.
+2. Set 32.5 °C and wait until steady.
+3. Record every 1 to 5 minutes for at least 24 hours [12].
+4. Report lowest and highest value and their places.
 
-| | |
-|---|---|
-| **Why** | Proves that microbes really grow. |
-| **You need** | Plates with 100 CFU or less of two or three organisms |
-| **Steps** | 1. Put plates at the hottest and the coldest place. |
-| **Accept if** | Normal colonies, 50 to 200 % of the control (typical) |
-| **Record** | Counts |
+**Acceptance criteria:**
 
-### INC: execution record
+- All probes 30 to 35 °C (or 20 to 25 °C) during the whole study
 
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
+#### OQ-INC-3: Open door and recovery study
 
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-INC-01 | Place and power | | | | |
-| IQ-INC-02 | Sensors | | | | |
-| IQ-INC-03 | Door, shelves and seals | | | | |
-| OQ-INC-01 | Controller and display accuracy | | | | |
-| OQ-INC-02 | Empty chamber mapping | | | | |
-| OQ-INC-03 | Door opening and recovery | | | | |
-| OQ-INC-04 | Power failure | | | | |
-| OQ-INC-05 | Alarms | | | | |
-| PQ-INC-01 | Loaded chamber mapping | | | | |
-| PQ-INC-02 | Growth test | | | | |
+**Objective:** To verify that the chamber returns to its range after a normal door opening.
+
+**Prerequisites:** Empty chamber study passed, same probes.
+
+**Procedure:**
+
+1. Open the door for one minute [12] and close it.
+2. Measure the time until the last probe is back in the range.
+
+**Acceptance criteria:**
+
+- Recovery time as in the protocol, often 15 to 30 minutes (typical)
+
+#### PQ-INC-1: Loaded chamber study with growth test
+
+**Objective:** To show that a full load stays in the range and that microbes really grow.
+
+**Prerequisites:** OQ passed. Calibrated probes, checked before and after the study (typical); approved probe layout. Normal full load; plates with 100 CFU or less of two or three organisms.
+
+**Procedure:**
+
+1. Load the cabinet as the SOP says and take a picture.
+2. Record at least 24 hours, better 48 to 72 hours [12], with normal door openings.
+3. Put the inoculated plates at the hottest and the coldest place.
+
+**Acceptance criteria:**
+
+- All probes in the range
+- Normal colonies, 50 to 200 % of the control (typical)
 
 **When to repeat.** Mapping again every one to three years by risk, and after moving, repair or a new load pattern (typical).
 
@@ -732,115 +496,72 @@ Copy this table into the protocol and fill it in by hand or on the screen while 
 
 These tests protect people. They are done by a certified field tester, after installation, every year, after moving and after a repair [14].
 
-### BSC: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-5 | none |
+| OQ | OQ-1 and OQ-2 | OQ-BSC-1 and OQ-BSC-2 |
+| PQ | none | PQ-BSC-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-BSC-01 | **Place** | Check distance from doors, windows, air outlets and walkways, and the space above the exhaust. | No draught in front (typical) |
-| IQ-BSC-02 | **Type and connection** | Record type (for example A2), serial number, filter certificates and exhaust connection. | As ordered |
-| IQ-BSC-03 | **Services** | Check level stand, power, lamp, socket and gas valve. | Work |
+### BSC: extra checks in the shared scripts
 
-### BSC: operation (OQ)
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-2 | **Type and connection:** Record type (for example A2), serial number, filter certificates and exhaust connection. | As ordered |
+| IQ-3 | **Place:** Check distance from doors, windows, air outlets and walkways, and the space above the exhaust. | No draught in front (typical) |
+| IQ-3 | **Services:** Check level stand, power, lamp, socket and gas valve. | Work |
+| OQ-2 | **Sash and exhaust alarm:** raise the sash; lower the exhaust flow if the cabinet is connected to a duct | Sash alarm works; exhaust alarm at 20 % loss of flow [15] |
+| OQ-2 | **Light, noise, UV lamp:** measure at the work surface | As in the protocol (typical) |
 
-#### OQ-BSC-01: Downflow speed
+### BSC: own scripts
 
-| | |
-|---|---|
-| **Why** | Clean air must cover the whole work surface. |
-| **You need** | Calibrated thermal anemometer |
-| **Steps** | 1. Measure on a grid of points at the height named by the maker.<br>2. Calculate the average. |
-| **Accept if** | Average within 5 % of the certified value in this guide, single points within 25 % or 16 fpm, whichever is larger [15] |
-| **Record** | Grid |
+#### OQ-BSC-1: Airflow verification
 
-#### OQ-BSC-02: Inflow speed
+**Objective:** To verify that the air protects both the product and the analyst.
 
-| | |
-|---|---|
-| **Why** | The air curtain protects the analyst. |
-| **You need** | Flow hood or anemometer |
-| **Steps** | 1. Measure the inflow with the sash at the working height. |
-| **Accept if** | Type A2: 100 feet per minute (0.51 m/s) or more [14] |
-| **Record** | Reading |
+**Prerequisites:** Certified field tester, calibrated anemometer or flow hood, smoke stick. Sash at working height.
 
-#### OQ-BSC-03: HEPA filter leak test
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | One small hole lets microbes pass. |
-| **You need** | Aerosol (for example PAO oil) and photometer |
-| **Steps** | 1. Fill the space before the filter with aerosol.<br>2. Scan filter, frame and seal slowly.<br>3. Test both filters. |
-| **Accept if** | 0.01 % or less at every point [15] |
-| **Record** | Scan report |
+1. **Downflow:** measure on a grid at the height named by the maker and calculate the average.
+2. **Inflow:** measure the air drawn in at the front.
+3. **Smoke:** test along the sash, the middle line, the edges and the front opening.
 
-#### OQ-BSC-04: Smoke picture
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Shows the direction of the air. |
-| **You need** | Smoke stick or smoke generator |
-| **Steps** | 1. Test along the sash, the middle line, the edges and the front opening. |
-| **Accept if** | No smoke comes out; no dead zone; no smoke passes over the grille to the work [15] |
-| **Record** | Video or check list |
+- Downflow: average within 5 % of the certified value in this guide, single points within 25 % or 16 fpm, whichever is larger [15]
+- Inflow, type A2: 100 feet per minute (0.51 m/s) or more [14]
+- Smoke: none comes out, no dead zone, none passes over the grille to the work [15]
 
-#### OQ-BSC-05: Alarms and interlocks
+#### OQ-BSC-2: HEPA filter leak verification
 
-| | |
-|---|---|
-| **Why** | The user must see a fault. |
-| **You need** | None |
-| **Steps** | 1. Raise the sash.<br>2. Lower the exhaust flow if it is connected to a duct. |
-| **Accept if** | Sash alarm works; exhaust alarm at 20 % loss of flow [15] |
-| **Record** | Check list |
+**Objective:** To verify that both filters and their seals have no hole.
 
-#### OQ-BSC-06: Light, noise, UV lamp
+**Prerequisites:** Aerosol, for example PAO oil, and a calibrated photometer.
 
-| | |
-|---|---|
-| **Why** | For safe and good work. |
-| **You need** | Lux, sound and UV meter |
-| **Steps** | 1. Measure at the work surface. |
-| **Accept if** | As in the protocol (typical) |
-| **Record** | Values |
+**Procedure:**
 
-### BSC: performance (PQ)
+1. Fill the space before the filter with aerosol.
+2. Scan filter, frame and seal slowly. Test the downflow and the exhaust filter.
 
-#### PQ-BSC-01: Air quality during work
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | The cabinet should give grade A air. |
-| **You need** | Particle counter, air sampler, settle plates |
-| **Steps** | 1. Measure at rest and during normal work, on three days. |
-| **Accept if** | Particle and microbe limits of grade A (typical) |
-| **Record** | Results |
+- 0.01 % or less at every point [15]
 
-#### PQ-BSC-02: Cleaning check
+#### PQ-BSC-1: Air quality during normal work
 
-| | |
-|---|---|
-| **Why** | Shows that wiping works. |
-| **You need** | Contact plates |
-| **Steps** | 1. Take samples before and after the cleaning. |
-| **Accept if** | No growth after cleaning (typical) |
-| **Record** | Counts |
+**Objective:** To show that the cabinet keeps the work area clean.
 
-### BSC: execution record
+**Prerequisites:** OQ passed. Particle counter, air sampler, settle plates and contact plates.
 
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
+**Procedure:**
 
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-BSC-01 | Place | | | | |
-| IQ-BSC-02 | Type and connection | | | | |
-| IQ-BSC-03 | Services | | | | |
-| OQ-BSC-01 | Downflow speed | | | | |
-| OQ-BSC-02 | Inflow speed | | | | |
-| OQ-BSC-03 | HEPA filter leak test | | | | |
-| OQ-BSC-04 | Smoke picture | | | | |
-| OQ-BSC-05 | Alarms and interlocks | | | | |
-| OQ-BSC-06 | Light, noise, UV lamp | | | | |
-| PQ-BSC-01 | Air quality during work | | | | |
-| PQ-BSC-02 | Cleaning check | | | | |
+1. Measure particles and microbes at rest and during normal work, on three days.
+2. Take contact plates before and after the cleaning.
+
+**Acceptance criteria:**
+
+- Particle and microbe limits of grade A (typical)
+- No growth after cleaning (typical)
 
 **When to repeat.** Every year, after moving and after repair [14].
 
@@ -852,102 +573,56 @@ Copy this table into the protocol and fill it in by hand or on the screen while 
 
 If it is used only to look, a check is enough. If sizes are measured, the scale in the eyepiece or the software must be calibrated.
 
-### MIC: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-5 | none |
+| OQ | OQ-1 and OQ-2 | OQ-MIC-1 |
+| PQ | none | PQ-MIC-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-MIC-01 | **Parts** | Record stand, eyepieces, objectives and camera with serial numbers. | Complete, lenses clean, no scratch or fungus |
-| IQ-MIC-02 | **Table** | Check steady table without vibration. | Image does not shake at the highest magnification |
+IQ-6, OQ-3 and OQ-4 are added only if the instrument has a computer or stores electronic records.
 
-### MIC: operation (OQ)
+### MIC: extra checks in the shared scripts
 
-#### OQ-MIC-01: Even light and centring
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-2 | **Parts:** Record stand, eyepieces, objectives and camera with serial numbers. | Complete, lenses clean, no scratch or fungus |
+| IQ-3 | **Table:** Check steady table without vibration. | Image does not shake at the highest magnification |
+| OQ-2 | **Light and mechanics:** look at an empty field with each objective; move focus and stage over the whole range; focus and wait five minutes | Even bright field; no jump, focus stays (typical) |
 
-| | |
-|---|---|
-| **Why** | Uneven light hides details. |
-| **You need** | Clean slide |
-| **Steps** | 1. Centre the condenser.<br>2. Look at an empty field with every objective. |
-| **Accept if** | Even bright field, no shadow (typical) |
-| **Record** | Pictures |
+### MIC: own scripts
 
-#### OQ-MIC-02: Mechanical parts
+#### OQ-MIC-1: Magnification and measurement verification
 
-| | |
-|---|---|
-| **Why** | The focus must hold. |
-| **You need** | Slide |
-| **Steps** | 1. Move focus and stage over the whole range.<br>2. Focus and wait five minutes. |
-| **Accept if** | No jump, focus stays (typical) |
-| **Record** | Observation |
+**Objective:** To verify sizes in micrometres for each objective. Not needed if the microscope is used only to look.
 
-#### OQ-MIC-03: Scale calibration for each objective
+**Prerequisites:** Certified stage micrometer (0.01 mm steps), test slide with lines.
 
-| | |
-|---|---|
-| **Why** | Turns scale marks into micrometres. |
-| **You need** | Certified stage micrometer (0.01 mm steps) |
-| **Steps** | 1. Lay the eyepiece scale and the stage scale over each other.<br>2. Find two places where the lines meet.<br>3. One eyepiece step = stage steps × 10 µm ÷ eyepiece steps [16].<br>4. Repeat for 10x, 40x and 100x. |
-| **Accept if** | Within 2 to 5 % of the expected value (typical) |
-| **Record** | Table for each objective |
+**Procedure:**
 
-#### OQ-MIC-04: Camera and software measurement
+1. **Eyepiece scale:** lay it over the stage scale and find two places where the lines meet. One eyepiece step = stage steps × 10 µm ÷ eyepiece steps [16]. Repeat for 10x, 40x and 100x.
+2. **Camera software:** measure 100 µm five times with each objective.
+3. **Resolution:** find the finest group of lines that is still separate.
 
-| | |
-|---|---|
-| **Why** | The software uses its own scale. |
-| **You need** | Same stage micrometer |
-| **Steps** | 1. Measure 100 µm on the screen five times with each objective. |
-| **Accept if** | Within 2 to 5 % (typical) |
-| **Record** | Readings |
+**Acceptance criteria:**
 
-#### OQ-MIC-05: Resolution
+- Scale and software: within 2 to 5 % of the expected value (typical)
+- Resolution: as expected for the objective (typical)
 
-| | |
-|---|---|
-| **Why** | Shows that fine details can be seen. |
-| **You need** | Test slide with lines |
-| **Steps** | 1. Find the finest group of lines that is still separate. |
-| **Accept if** | As expected for the objective (typical) |
-| **Record** | Picture |
+#### PQ-MIC-1: Gram stain and size controls
 
-### MIC: performance (PQ)
+**Objective:** To show that analysts get the right answer in normal use.
 
-#### PQ-MIC-01: Gram stain controls
+**Prerequisites:** OQ passed. Known Gram-positive and Gram-negative bacteria; certified beads, for example 10 and 25 µm, if sizes are measured.
 
-| | |
-|---|---|
-| **Why** | The real use. |
-| **You need** | Known Gram-positive and Gram-negative bacteria |
-| **Steps** | 1. Two analysts stain and judge coded slides. |
-| **Accept if** | All correct |
-| **Record** | Record |
+**Procedure:**
 
-#### PQ-MIC-02: Size measurement
+1. Two analysts stain and judge coded slides.
+2. Measure at least 20 beads.
 
-| | |
-|---|---|
-| **Why** | Only if particles are measured. |
-| **You need** | Certified beads, for example 10 µm and 25 µm |
-| **Steps** | 1. Measure at least 20 beads. |
-| **Accept if** | Mean within 5 to 10 % (typical) |
-| **Record** | Table |
+**Acceptance criteria:**
 
-### MIC: execution record
-
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
-
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-MIC-01 | Parts | | | | |
-| IQ-MIC-02 | Table | | | | |
-| OQ-MIC-01 | Even light and centring | | | | |
-| OQ-MIC-02 | Mechanical parts | | | | |
-| OQ-MIC-03 | Scale calibration for each objective | | | | |
-| OQ-MIC-04 | Camera and software measurement | | | | |
-| OQ-MIC-05 | Resolution | | | | |
-| PQ-MIC-01 | Gram stain controls | | | | |
-| PQ-MIC-02 | Size measurement | | | | |
+- All slides correct
+- Mean size within 5 to 10 % (typical)
 
 **When to repeat.** Scale calibration once a year and after service [16].
 
@@ -973,6 +648,7 @@ Copy this table into the protocol and fill it in by hand or on the screen while 
 | psi | Pound-force per Square Inch, a unit of pressure |
 | rpm | Revolutions Per Minute |
 | SCDM | Soybean Casein Digest Medium |
+| SOP | Standard Operating Procedure |
 | USP | United States Pharmacopeia |
 | UV | Ultraviolet |
 

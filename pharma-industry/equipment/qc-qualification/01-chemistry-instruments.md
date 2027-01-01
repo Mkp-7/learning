@@ -1,10 +1,10 @@
 # Chemistry Instruments: IQ, OQ and PQ Test Scripts
 
-*Qualification file · 7 instruments · 93 test scripts · Written 31 Dec 2026*
+*Qualification file · 7 instruments · 25 instrument scripts · Written 31 Dec 2026, shortened 1 Jan 2027*
 
 **IQ** (Installation Qualification) asks: is it installed correctly? **OQ** (Operational Qualification) asks: does each function work? **PQ** (Performance Qualification) asks: does it work for our own samples, with our own people?
 
-**How to use this page.** Every instrument needs the 12 common IQ scripts first, and the 12 common software scripts if it has a computer. They are in the [master guide](00-iq-oq-pq-master-guide.md). This page adds the scripts that are special for each instrument.
+**How to use this page.** Scripts that are the same for every instrument (IQ-1 to IQ-6 and OQ-1 to OQ-4) are written once, in the [master guide](00-iq-oq-pq-master-guide.md#6-shared-iq-scripts). This page has only what is special: a few extra checks for the shared scripts, and the instrument's own scripts. Every script ends with the same [closing steps](00-iq-oq-pq-master-guide.md#closing-steps-for-every-script).
 
 **About the limits.** A number in square brackets points to the source at the end of the page. The word "(typical)" means general knowledge, not a checked source. The approved protocol, the maker's specification and the pharmacopoeia in force always decide.
 
@@ -24,172 +24,111 @@
 
 [Picture, video and explanation](../qc-equipment-visual-guide.md#41-hplc--uplc-system) · Instrument group C ([what is this?](00-iq-oq-pq-master-guide.md#3-how-much-testing-does-an-instrument-need))
 
-Flow, injected volume, column temperature, detector wavelength and gradient mixing decide whether a result is right. So each one gets its own OQ test. The last tests check the whole system at once.
+Each module is tested as one script: pump, temperature, injector, detector. PQ then tests the whole system with a real method.
 
-### HPLC: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-6 | none |
+| OQ | OQ-1 to OQ-4 | OQ-HPLC-1 to OQ-HPLC-4 |
+| PQ | none | PQ-HPLC-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-HPLC-01 | **Modules and column path** | Compare pump, degasser, autosampler, column oven, detector and software with the purchase order. Follow every tube from bottle to waste. | All modules present, serial numbers recorded, no leak at the fittings |
-| IQ-HPLC-02 | **Solvents and waste** | Check solvent tray above the pump, waste bottle in a tray, air extraction or filter caps. | As in the installation manual |
-| IQ-HPLC-03 | **Software link** | Open the chromatography data system and check that each module is seen with the right serial number and firmware. | All modules online, versions recorded |
+### HPLC: extra checks in the shared scripts
 
-### HPLC: operation (OQ)
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-2 | **Modules and column path:** Compare pump, degasser, autosampler, column oven, detector and software with the purchase order. Follow every tube from bottle to waste. | All modules present, serial numbers recorded, no leak at the fittings |
+| IQ-3 | **Solvents and waste:** Check solvent tray above the pump, waste bottle in a tray, air extraction or filter caps. | As in the installation manual |
+| IQ-6 | **Software link:** Open the chromatography data system and check that each module is seen with the right serial number and firmware. | All modules online, versions recorded |
 
-#### OQ-HPLC-01: Flow rate accuracy and precision
+### HPLC: own scripts
 
-| | |
-|---|---|
-| **Why** | A wrong flow moves every peak and changes the peak area. |
-| **You need** | Calibrated flow meter, or a volumetric flask and stopwatch; water |
-| **Steps** | 1. Replace the column by a restriction capillary.<br>2. Set 0.5 mL/min. Wait until pressure is steady.<br>3. Read the flow six times.<br>4. Repeat at a high setpoint, for example 5.0 mL/min or the highest flow you use.<br>5. Calculate mean error and RSD. |
-| **Accept if** | Mean within 5 % of the setpoint; RSD 0.50 % or less [1]. Many labs set 2 % |
-| **Record** | Six readings for each flow, meter ID and calibration date |
+#### OQ-HPLC-1: Pump performance verification
 
-#### OQ-HPLC-02: Pressure and leak test
+**Objective:** To verify that the pump delivers the set flow and solvent mixture, without leaks.
 
-| | |
-|---|---|
-| **Why** | A small leak lowers the flow and the injected amount. |
-| **You need** | Blank nut, water or isopropanol |
-| **Steps** | 1. Block the outlet.<br>2. Let the pump build pressure to the test value.<br>3. Stop the pump and follow the pressure for some minutes. |
-| **Accept if** | Pressure drop within the maker's limit; no visible drops (typical) |
-| **Record** | Pressure curve |
+**Prerequisites:** Calibrated flow meter (or volumetric flask and stopwatch), restriction capillary in place of the column, water, water with 0.5 % acetone.
 
-#### OQ-HPLC-03: Gradient composition
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | Most methods change the solvent mixture during the run. |
-| **You need** | Water in line A; water with 0.5 % acetone (a UV tracer) in line B; detector at 265 nm |
-| **Steps** | 1. Run steps of 0, 20, 40, 60, 80 and 100 % B.<br>2. Then run a straight ramp from 0 to 100 % B.<br>3. Compare the height of each step with the 0 and 100 % steps. |
-| **Accept if** | Each step within 2 % of the setpoint; ramp r² 0.999 or more [1] |
-| **Record** | Step chromatogram and table |
+1. **Leak:** block the outlet, let the pressure build up, stop the pump and watch the pressure.
+2. **Flow:** set 0.5 mL/min, wait for steady pressure and read the flow six times. Repeat at the highest flow you use, for example 5.0 mL/min.
+3. **Gradient:** with acetone water in line B and the detector at 265 nm, run steps of 0, 20, 40, 60, 80 and 100 % B, then a straight ramp.
 
-#### OQ-HPLC-04: Column oven temperature
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Temperature moves retention times. |
-| **You need** | Calibrated thermometer with a thin probe |
-| **Steps** | 1. Fix the probe at the column position.<br>2. Set 40 °C and wait for a steady value.<br>3. Read every minute for ten minutes.<br>4. Repeat at 80 °C or your highest setpoint. |
-| **Accept if** | Within 2 °C at 40 °C and 3 °C at 80 °C; stable within 1.0 °C [1] |
-| **Record** | Readings, thermometer ID |
+- Leak: pressure drop within the maker's limit, no visible drops (typical)
+- Flow: mean within 5 % of the setpoint, RSD 0.50 % or less [1]. Many labs set 2 % (typical)
+- Gradient: each step within 2 % of the setpoint, ramp r² 0.999 or more [1]
 
-#### OQ-HPLC-05: Autosampler temperature
+#### OQ-HPLC-2: Temperature verification (column oven and autosampler)
 
-| | |
-|---|---|
-| **Why** | Some samples break down when warm. |
-| **You need** | Calibrated thermometer, vial with water |
-| **Steps** | 1. Put the probe in a vial with water in the tray.<br>2. Set 4 °C and wait at least one hour.<br>3. Read the temperature. |
-| **Accept if** | From 2 °C to 7 °C at a 4 °C setpoint (−2 / +3 °C) [1] |
-| **Record** | Readings |
+**Objective:** To verify that column and samples are kept at the set temperature.
 
-#### OQ-HPLC-06: Detector wavelength accuracy
+**Prerequisites:** Calibrated thermometer with a thin probe, vial with water.
 
-| | |
-|---|---|
-| **Why** | The drug absorbs a different amount at a wrong wavelength. |
-| **You need** | Caffeine solution, or the built-in holmium filter |
-| **Steps** | 1. Fill the flow cell with caffeine solution.<br>2. Scan around 205, 245 and 273 nm.<br>3. Note the exact position of the two maxima and the minimum. |
-| **Accept if** | Each within 2 nm [1] |
-| **Record** | Scan with peak positions |
+**Procedure:**
 
-#### OQ-HPLC-07: Detector noise and drift
+1. **Column oven:** fix the probe at the column position. Set 40 °C, wait until steady and read every minute for ten minutes. Repeat at 80 °C or your highest setpoint.
+2. **Autosampler:** put the probe in a vial with water, set 4 °C, wait at least one hour and read.
 
-| | |
-|---|---|
-| **Why** | Noise hides small impurities. |
-| **You need** | Pure solvent, restriction capillary |
-| **Steps** | 1. Let lamp and flow run for at least one hour.<br>2. Record the baseline for 20 minutes.<br>3. Let the software calculate noise and drift. |
-| **Accept if** | Diode array: noise 0.050 mAU or less, drift 5 mAU per hour or less. Variable wavelength: 0.040 and 0.500 [1] |
-| **Record** | Baseline and values |
+**Acceptance criteria:**
 
-#### OQ-HPLC-08: Signal to noise
+- Column oven: within 2 °C at 40 °C and 3 °C at 80 °C, stable within 1.0 °C [1]
+- Autosampler: 2 °C to 7 °C at a 4 °C setpoint [1]
 
-| | |
-|---|---|
-| **Why** | Shows that small amounts can still be seen. |
-| **You need** | Dilute caffeine standard |
-| **Steps** | 1. Inject the standard.<br>2. Compare the peak height with the noise of the blank. |
-| **Accept if** | 3000 or more in the maker's test [1] |
-| **Record** | Chromatogram |
+#### OQ-HPLC-3: Injector performance verification
 
-#### OQ-HPLC-09: Injection precision
+**Objective:** To verify that every injection has the same volume and leaves nothing behind.
 
-| | |
-|---|---|
-| **Why** | Every result depends on the injected volume. |
-| **You need** | Caffeine standard, test column |
-| **Steps** | 1. Inject the same vial six times.<br>2. Calculate RSD of peak area and height. |
-| **Accept if** | Area RSD 1 % or less, height RSD 2 % or less [1] |
-| **Record** | Six areas and heights |
+**Prerequisites:** Normal and strong caffeine standard, blank, test column.
 
-#### OQ-HPLC-10: Injection carryover
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | The last sample must not appear in the next one. |
-| **You need** | Strong caffeine standard, blank |
-| **Steps** | 1. Inject the strong standard.<br>2. Inject a blank straight after it.<br>3. Compare the peak in the blank with the standard. |
-| **Accept if** | Area 0.20 % or less, height 0.40 % or less (20 µL) [1] |
-| **Record** | Both chromatograms |
+1. **Precision:** inject the same vial six times and calculate the RSD of area and height.
+2. **Carryover:** inject the strong standard, then a blank, and compare the peaks.
 
-#### OQ-HPLC-11: Detector linearity
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Area must grow in step with the amount. |
-| **You need** | Five caffeine standards over the working range |
-| **Steps** | 1. Inject each standard.<br>2. Draw area against concentration. |
-| **Accept if** | r² 0.999 or more; response factor RSD 5 % or less [1] |
-| **Record** | Graph and table |
+- Precision: area RSD 1 % or less, height RSD 2 % or less [1]
+- Carryover: area 0.20 % or less, height 0.40 % or less at 20 µL [1]
 
-### HPLC: performance (PQ)
+#### OQ-HPLC-4: Detector performance verification
 
-#### PQ-HPLC-01: System suitability with a real method
+**Objective:** To verify wavelength, noise and linear response of the detector.
 
-| | |
-|---|---|
-| **Why** | Proves that the complete system can run your own test. |
-| **You need** | Your most demanding method, its column, standard and sample |
-| **Steps** | 1. Run a blank.<br>2. Inject the standard six times.<br>3. Inject the resolution solution.<br>4. Check tailing, plates, resolution and RSD against the method. |
-| **Accept if** | All system suitability limits of the method; area RSD often 2.0 % or less for assay (typical) |
-| **Record** | Sequence, chromatograms, results |
+**Prerequisites:** Caffeine standards at five levels (or the built-in holmium filter for the wavelength), pure solvent. Lamp on for at least one hour.
 
-#### PQ-HPLC-02: Known sample on two days
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | Shows that the system stays good over time. |
-| **You need** | A batch with a known result, second analyst if possible |
-| **Steps** | 1. Test the batch on day 1.<br>2. Repeat on another day.<br>3. Compare with the known value. |
-| **Accept if** | Difference within the limit in the protocol, for example 2.0 % for assay (typical) |
-| **Record** | Results of both days |
+1. **Wavelength:** scan caffeine and note the positions near 205, 245 and 273 nm.
+2. **Noise and drift:** record the baseline for 20 minutes.
+3. **Signal to noise:** inject the dilute standard and compare the peak with the noise.
+4. **Linearity:** inject the five levels and draw area against concentration.
 
-### HPLC: execution record
+**Acceptance criteria:**
 
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
+- Wavelength: each within 2 nm [1]
+- Diode array: noise 0.050 mAU or less, drift 5 mAU per hour or less. Variable wavelength: 0.040 and 0.500 [1]
+- Signal to noise: 3000 or more in the maker's test [1]
+- Linearity: r² 0.999 or more, response factor RSD 5 % or less [1]
 
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-HPLC-01 | Modules and column path | | | | |
-| IQ-HPLC-02 | Solvents and waste | | | | |
-| IQ-HPLC-03 | Software link | | | | |
-| OQ-HPLC-01 | Flow rate accuracy and precision | | | | |
-| OQ-HPLC-02 | Pressure and leak test | | | | |
-| OQ-HPLC-03 | Gradient composition | | | | |
-| OQ-HPLC-04 | Column oven temperature | | | | |
-| OQ-HPLC-05 | Autosampler temperature | | | | |
-| OQ-HPLC-06 | Detector wavelength accuracy | | | | |
-| OQ-HPLC-07 | Detector noise and drift | | | | |
-| OQ-HPLC-08 | Signal to noise | | | | |
-| OQ-HPLC-09 | Injection precision | | | | |
-| OQ-HPLC-10 | Injection carryover | | | | |
-| OQ-HPLC-11 | Detector linearity | | | | |
-| PQ-HPLC-01 | System suitability with a real method | | | | |
-| PQ-HPLC-02 | Known sample on two days | | | | |
+#### PQ-HPLC-1: System suitability with a routine method
+
+**Objective:** To show that the complete system gives right results with your own method, on more than one day.
+
+**Prerequisites:** OQ passed. Your most demanding method with its column and standard, and a batch with a known result.
+
+**Procedure:**
+
+1. Run a blank, the standard six times and the resolution solution.
+2. Check tailing, plates, resolution and RSD against the method.
+3. Test the known batch.
+4. Repeat on another day, with a second analyst if possible.
+
+**Acceptance criteria:**
+
+- All system suitability limits of the method are met; area RSD often 2.0 % or less for an assay (typical)
+- Known batch: difference within the protocol limit, for example 2.0 % (typical)
 
 **When to repeat.** Usually once a year, and after repair of pump, injector or detector (repeat the tests that the repair can affect).
 
@@ -199,139 +138,79 @@ Copy this table into the protocol and fill it in by hand or on the screen while 
 
 [Picture, video and explanation](../qc-equipment-visual-guide.md#42-lc-ms-mass-spectrometer) · Instrument group C ([what is this?](00-iq-oq-pq-master-guide.md#3-how-much-testing-does-an-instrument-need))
 
-First qualify the LC part with the HPLC scripts above. The scripts here test the mass spectrometer: does it give the right mass, is it sensitive enough, and does it give the same answer twice?
+First qualify the LC part with the HPLC scripts. The scripts here test only the mass spectrometer.
 
-### LCMS: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-6 | none |
+| OQ | OQ-1 to OQ-4 | OQ-LCMS-1 and OQ-LCMS-2 |
+| PQ | none | PQ-LCMS-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-LCMS-01 | **Room and services** | Check nitrogen supply and pressure, collision gas, exhaust line, power line, floor load and room temperature. | As in the site preparation guide |
-| IQ-LCMS-02 | **Vacuum system** | Record pump serial numbers, oil level and vent line. Pump down overnight. | Vacuum reaches the maker's value |
-| IQ-LCMS-03 | **Software and tune files** | Record versions of the acquisition and evaluation software and save the first tune report. | Versions recorded, tune report filed |
+### LCMS: extra checks in the shared scripts
 
-### LCMS: operation (OQ)
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-2 | **Vacuum system:** Record pump serial numbers, oil level and vent line. Pump down overnight. | Vacuum reaches the maker's value |
+| IQ-3 | **Room and services:** Check nitrogen supply and pressure, collision gas, exhaust line, power line, floor load and room temperature. | As in the site preparation guide |
+| IQ-6 | **Software and tune files:** Record versions of the acquisition and evaluation software and save the first tune report. | Versions recorded, tune report filed |
+| OQ-2 | **Source and gas interlocks:** open the source while running; close the gas supply for a short time | High voltage switches off; alarm appears (typical) |
 
-#### OQ-LCMS-01: Autotune and mass calibration
+### LCMS: own scripts
 
-| | |
-|---|---|
-| **Why** | Sets the mass scale and checks the ion optics. |
-| **You need** | Maker's tuning mix |
-| **Steps** | 1. Spray the tuning mix.<br>2. Run the automatic tune in positive and in negative mode.<br>3. Print the report. |
-| **Accept if** | Tune passes; all calibration masses found (typical) |
-| **Record** | Tune report |
+#### OQ-LCMS-1: Mass calibration, accuracy and resolution verification
 
-#### OQ-LCMS-02: Mass accuracy
+**Objective:** To verify that the instrument finds the right mass and separates close masses.
 
-| | |
-|---|---|
-| **Why** | The mass is the proof of identity. |
-| **You need** | Compound with a known exact mass |
-| **Steps** | 1. Measure the compound.<br>2. Compare the measured with the true mass. |
-| **Accept if** | Single and triple quadrupole: within 0.2 m/z. TOF: within 3 ppm. Q-TOF: 0.5 m/z for the quadrupole and 3 ppm for the TOF [2] |
-| **Record** | Spectrum, calculation |
+**Prerequisites:** Maker's tuning mix, compound with a known exact mass, stable vacuum.
 
-#### OQ-LCMS-03: Mass resolution
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | Two close masses must be seen as two. |
-| **You need** | Tuning mix |
-| **Steps** | 1. Measure the peak width at half height for a low, middle and high mass. |
-| **Accept if** | Within the maker's limit for the model (typical) |
-| **Record** | Peak widths |
+1. Run the automatic tune in positive and negative mode and print the report.
+2. Measure the known compound and compare the measured with the true mass.
+3. Measure the peak width at half height for a low, middle and high mass.
 
-#### OQ-LCMS-04: Signal to noise
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Shows that traces can be measured. |
-| **You need** | Test compound named by the maker, for example reserpine |
-| **Steps** | 1. Inject the named amount.<br>2. Calculate signal to noise. |
-| **Accept if** | Limit for the model; for example 100 or more for a TOF [2] |
-| **Record** | Chromatogram |
+- Tune passes, all calibration masses found (typical)
+- Mass accuracy: single and triple quadrupole within 0.2 m/z; TOF within 3 ppm; Q-TOF 0.5 m/z for the quadrupole and 3 ppm for the TOF [2]
+- Peak widths within the maker's limit for the model (typical)
 
-#### OQ-LCMS-05: Injection precision
+#### OQ-LCMS-2: Sensitivity, precision and linearity verification
 
-| | |
-|---|---|
-| **Why** | Checks LC and spray together. |
-| **You need** | Test compound |
-| **Steps** | 1. Inject six times.<br>2. Calculate RSD of the area. |
-| **Accept if** | 10 % or less; Q-TOF 20 % or less [2] |
-| **Record** | Six areas |
+**Objective:** To verify that the system can measure small amounts again and again.
 
-#### OQ-LCMS-06: Carryover
+**Prerequisites:** Test compound named by the maker (for example reserpine), standards at several levels, blank.
 
-| | |
-|---|---|
-| **Why** | Sticky molecules can appear in the next run. |
-| **You need** | High standard, blank |
-| **Steps** | 1. Inject the high standard, then a blank. |
-| **Accept if** | 1.00 % or less [2] |
-| **Record** | Both chromatograms |
+**Procedure:**
 
-#### OQ-LCMS-07: Linearity
+1. **Sensitivity:** inject the named amount and calculate signal to noise.
+2. **Precision:** inject six times and calculate the RSD of the area.
+3. **Carryover:** inject the high standard, then a blank.
+4. **Linearity:** inject each level and draw the line.
 
-| | |
-|---|---|
-| **Why** | Needed when the method measures an amount. |
-| **You need** | Standards at several levels |
-| **Steps** | 1. Inject each level.<br>2. Draw the line. |
-| **Accept if** | r² 0.98 or more [2] |
-| **Record** | Graph |
+**Acceptance criteria:**
 
-#### OQ-LCMS-08: Vacuum and gas safety interlocks
+- Signal to noise: limit for the model, for example 100 or more for a TOF [2]
+- Precision: RSD 10 % or less; Q-TOF 20 % or less [2]
+- Carryover: 1.00 % or less [2]
+- Linearity: r² 0.98 or more [2]
 
-| | |
-|---|---|
-| **Why** | Protects people and pumps. |
-| **You need** | None |
-| **Steps** | 1. Open the source while running.<br>2. Close the gas supply for a short time. |
-| **Accept if** | High voltage switches off; alarm appears (typical) |
-| **Record** | Observation |
+#### PQ-LCMS-1: Identity test over a routine sequence
 
-### LCMS: performance (PQ)
+**Objective:** To show that your product is identified correctly and that the signal stays steady over a long run.
 
-#### PQ-LCMS-01: Identity of a known product
+**Prerequisites:** OQ passed. Reference standard of your product, control sample, your own method.
 
-| | |
-|---|---|
-| **Why** | Tests the real use. |
-| **You need** | Reference standard of your peptide or antibody |
-| **Steps** | 1. Run the standard with your own method.<br>2. Compare the calculated molecular mass with the theoretical one. |
-| **Accept if** | Within the limit of the method; correct charge pattern (typical) |
-| **Record** | Spectrum and report |
+**Procedure:**
 
-#### PQ-LCMS-02: Sensitivity over a long sequence
+1. Run the standard and compare the calculated molecular mass with the theoretical one.
+2. Run a typical sequence with real samples.
+3. Inject the control at the start, in the middle and at the end.
 
-| | |
-|---|---|
-| **Why** | Dirt in the source lowers the signal slowly. |
-| **You need** | Control sample, real sample matrix |
-| **Steps** | 1. Inject the control at the start, in the middle and at the end of a typical sequence. |
-| **Accept if** | Control stays within the method limit, for example 15 % (typical) |
-| **Record** | Trend of the control |
+**Acceptance criteria:**
 
-### LCMS: execution record
-
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
-
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-LCMS-01 | Room and services | | | | |
-| IQ-LCMS-02 | Vacuum system | | | | |
-| IQ-LCMS-03 | Software and tune files | | | | |
-| OQ-LCMS-01 | Autotune and mass calibration | | | | |
-| OQ-LCMS-02 | Mass accuracy | | | | |
-| OQ-LCMS-03 | Mass resolution | | | | |
-| OQ-LCMS-04 | Signal to noise | | | | |
-| OQ-LCMS-05 | Injection precision | | | | |
-| OQ-LCMS-06 | Carryover | | | | |
-| OQ-LCMS-07 | Linearity | | | | |
-| OQ-LCMS-08 | Vacuum and gas safety interlocks | | | | |
-| PQ-LCMS-01 | Identity of a known product | | | | |
-| PQ-LCMS-02 | Sensitivity over a long sequence | | | | |
+- Mass within the limit of the method, correct charge pattern (typical)
+- Control stays within the method limit, for example 15 % (typical)
 
 **When to repeat.** Once a year with the service. Mass calibration follows the maker's interval and is checked before use.
 
@@ -343,170 +222,96 @@ Copy this table into the protocol and fill it in by hand or on the screen while 
 
 The temperatures and gas flows decide the result. A leak is the most common fault, so the leak test comes first.
 
-### GC: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-6 | none |
+| OQ | OQ-1 to OQ-4 | OQ-GC-1 to OQ-GC-3 |
+| PQ | none | PQ-GC-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-GC-01 | **Gases** | Check type, purity and pressure of carrier gas, hydrogen and air. Check gas filters and leak-test every connection. | Purity as in the manual; no leak |
-| IQ-GC-02 | **Safety** | Check hydrogen sensor or shut-off, exhaust of hot oven air, space behind the oven. | Installed and tested |
-| IQ-GC-03 | **Column and liner** | Record type, length, inner diameter and serial number of the test column, and the type of liner and septum. | As in the protocol |
+### GC: extra checks in the shared scripts
 
-### GC: operation (OQ)
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-2 | **Safety:** Check hydrogen sensor or shut-off, exhaust of hot oven air, space behind the oven. | Installed and tested |
+| IQ-2 | **Column and liner:** Record type, length, inner diameter and serial number of the test column, and the type of liner and septum. | As in the protocol |
+| IQ-3 | **Gases:** Check type, purity and pressure of carrier gas, hydrogen and air. Check gas filters and leak-test every connection. | Purity as in the manual; no leak |
 
-#### OQ-GC-01: Inlet leak test (pressure decay)
+### GC: own scripts
 
-| | |
-|---|---|
-| **Why** | A leak changes retention times and lets air into the column. |
-| **You need** | Blank ferrule |
-| **Steps** | 1. Close the column outlet and the vents.<br>2. Bring the inlet to the test pressure.<br>3. Close the supply and watch the pressure for five minutes. |
-| **Accept if** | Change between −2.0 and +0.5 psi in 5 minutes [3]; European network guide: 15 kPa or less in 5 minutes [4] |
-| **Record** | Start and end pressure |
+#### OQ-GC-1: Gas and inlet verification
 
-#### OQ-GC-02: Inlet pressure accuracy
+**Objective:** To verify that the gas path is tight and the gas flows are right. A leak spoils every later test, so this script comes first.
 
-| | |
-|---|---|
-| **Why** | Pressure sets the carrier flow. |
-| **You need** | Calibrated pressure meter |
-| **Steps** | 1. Set 25 psi.<br>2. Read the meter. |
-| **Accept if** | Within 1.2 psi [3] |
-| **Record** | Reading, meter ID |
+**Prerequisites:** Blank ferrule, calibrated pressure meter and gas flow meter.
 
-#### OQ-GC-03: Detector gas flows
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | The flame needs the right mixture. |
-| **You need** | Calibrated gas flow meter |
-| **Steps** | 1. Measure hydrogen, air and make-up gas one by one at the detector outlet. |
-| **Accept if** | Within 10 % of the setpoint, or 0.5 mL/min, whichever is larger [3] |
-| **Record** | Flows |
+1. **Leak:** close the column outlet and vents, bring the inlet to the test pressure, close the supply and watch the pressure for five minutes.
+2. **Pressure:** set 25 psi and read the meter.
+3. **Flows:** measure hydrogen, air and make-up gas one by one at the detector.
 
-#### OQ-GC-04: Oven temperature accuracy and stability
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Oven temperature controls when each solvent leaves. |
-| **You need** | Calibrated thermometer with a thin probe |
-| **Steps** | 1. Fix the probe near the column.<br>2. Set 100 °C, wait, read for ten minutes.<br>3. Repeat at 230 °C. |
-| **Accept if** | Within 1.0 % of the setpoint in kelvin; stable within 0.5 °C [3] |
-| **Record** | Readings |
+- Leak: change between −2.0 and +0.5 psi in 5 minutes [3]; European network guide: 15 kPa or less [4]
+- Pressure: within 1.2 psi [3]
+- Flows: within 10 % of the setpoint or 0.5 mL/min, whichever is larger [3]
 
-#### OQ-GC-05: Oven temperature programme
+#### OQ-GC-2: Temperature verification (column oven and headspace sampler)
 
-| | |
-|---|---|
-| **Why** | Most methods heat in steps. |
-| **You need** | Test mix |
-| **Steps** | 1. Run the same temperature programme three to six times.<br>2. Compare retention times. |
-| **Accept if** | RSD of retention time 1 % or less [3]; 2 % or less [4] |
-| **Record** | Retention times |
+**Objective:** To verify all heated zones that affect the result.
 
-#### OQ-GC-06: FID noise and drift
+**Prerequisites:** Calibrated thermometer with a thin probe, test mix.
 
-| | |
-|---|---|
-| **Why** | Decides the smallest amount you can see. |
-| **You need** | None |
-| **Steps** | 1. Heat the detector and light the flame.<br>2. Record the baseline for 20 minutes. |
-| **Accept if** | Noise 0.10 pA or less, drift 2.50 pA per hour or less [3] |
-| **Record** | Baseline |
+**Procedure:**
 
-#### OQ-GC-07: Injection precision
+1. **Column oven:** fix the probe near the column, set 100 °C, wait and read for ten minutes. Repeat at 230 °C.
+2. **Oven programme:** run the same programme three to six times and compare the retention times.
+3. **Headspace:** measure vial oven, loop and transfer line at the setpoints of your method.
 
-| | |
-|---|---|
-| **Why** | Checks injector, column and detector together. |
-| **You need** | Test mix of alkanes, or solvent standard |
-| **Steps** | 1. Inject six times.<br>2. Calculate RSD of the areas. |
-| **Accept if** | Area RSD 3 % or less [3] [4] |
-| **Record** | Six areas |
+**Acceptance criteria:**
 
-#### OQ-GC-08: Detector linearity
+- Column oven: within 1.0 % of the setpoint in kelvin, stable within 0.5 °C [3]
+- Programme: RSD of retention time 1 % or less [3]; 2 % or less [4]
+- Headspace: vial oven, loop and transfer line within 4 °C, vial heater within 2 °C [3]; vial heater within 4 °C [4]
 
-| | |
-|---|---|
-| **Why** | Area must follow the amount. |
-| **You need** | At least five levels |
-| **Steps** | 1. Inject each level and draw the line. |
-| **Accept if** | r² 0.999 or more [4] |
-| **Record** | Graph |
+#### OQ-GC-3: Injection and detector performance verification
 
-#### OQ-GC-09: Headspace oven, loop and transfer line temperature
+**Objective:** To verify that injector, headspace sampler and detector give steady, correct signals.
 
-| | |
-|---|---|
-| **Why** | These temperatures decide how much solvent enters the gas. |
-| **You need** | Calibrated thermometer for the sampler |
-| **Steps** | 1. Measure each heated zone at the setpoint used in your method. |
-| **Accept if** | Vial oven, loop and transfer line within 4 °C, vial heater within 2 °C [3]; vial heater within 4 °C [4] |
-| **Record** | Readings |
+**Prerequisites:** Test mix or solvent standards at five levels, six vials with 0.5 % ethanol in water, empty vial. Flame lit and stable.
 
-#### OQ-GC-10: Headspace precision
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | Every vial must be treated the same way. |
-| **You need** | Six vials with 0.5 % ethanol in water |
-| **Steps** | 1. Run the six vials.<br>2. Calculate RSD of the area. |
-| **Accept if** | 5 % or less [4] |
-| **Record** | Six areas |
+1. **Noise and drift:** record the baseline for 20 minutes.
+2. **Injection precision:** inject the test mix six times.
+3. **Headspace precision:** run the six ethanol vials.
+4. **Carryover:** run the high standard, then an empty vial.
+5. **Linearity:** inject the five levels and draw the line.
 
-#### OQ-GC-11: Headspace carryover
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Solvent can stay in the loop or line. |
-| **You need** | High standard, empty vial |
-| **Steps** | 1. Run the high standard, then a blank vial. |
-| **Accept if** | 1 % or less [3]; 0.2 % or less [4] |
-| **Record** | Both chromatograms |
+- Noise 0.10 pA or less, drift 2.50 pA per hour or less [3]
+- Injection: area RSD 3 % or less [3] [4]
+- Headspace: area RSD 5 % or less [4]
+- Carryover: 1 % or less [3]; 0.2 % or less [4]
+- Linearity: r² 0.999 or more [4]
 
-### GC: performance (PQ)
+#### PQ-GC-1: Residual solvent test with a routine method
 
-#### PQ-GC-01: Residual solvents system suitability
+**Objective:** To show that the real method works on this system and with your product.
 
-| | |
-|---|---|
-| **Why** | Proves the real method works. |
-| **You need** | Solvent standard at the limit, your method |
-| **Steps** | 1. Run blank, standard six times and sensitivity solution.<br>2. Check resolution of the critical pair. |
-| **Accept if** | Limits in the method; signal to noise at the limit often 10 or more; RSD often 15 % or less (typical) |
-| **Record** | Sequence and results |
+**Prerequisites:** OQ passed. Solvent standard at the limit, product with and without a known added amount of solvent.
 
-#### PQ-GC-02: Spiked sample recovery
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | The product itself can hold back solvent. |
-| **You need** | Product with a known added amount of solvent |
-| **Steps** | 1. Test product with and without added solvent.<br>2. Calculate recovery. |
-| **Accept if** | Often 80 to 120 % (typical) |
-| **Record** | Calculation |
+1. Run a blank, the standard six times and the sensitivity solution.
+2. Check the resolution of the critical pair.
+3. Test the product with and without added solvent and calculate the recovery.
 
-### GC: execution record
+**Acceptance criteria:**
 
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
-
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-GC-01 | Gases | | | | |
-| IQ-GC-02 | Safety | | | | |
-| IQ-GC-03 | Column and liner | | | | |
-| OQ-GC-01 | Inlet leak test (pressure decay) | | | | |
-| OQ-GC-02 | Inlet pressure accuracy | | | | |
-| OQ-GC-03 | Detector gas flows | | | | |
-| OQ-GC-04 | Oven temperature accuracy and stability | | | | |
-| OQ-GC-05 | Oven temperature programme | | | | |
-| OQ-GC-06 | FID noise and drift | | | | |
-| OQ-GC-07 | Injection precision | | | | |
-| OQ-GC-08 | Detector linearity | | | | |
-| OQ-GC-09 | Headspace oven, loop and transfer line temperature | | | | |
-| OQ-GC-10 | Headspace precision | | | | |
-| OQ-GC-11 | Headspace carryover | | | | |
-| PQ-GC-01 | Residual solvents system suitability | | | | |
-| PQ-GC-02 | Spiked sample recovery | | | | |
+- All limits of the method are met; signal to noise at the limit often 10 or more, RSD often 15 % or less (typical)
+- Recovery often 80 to 120 % (typical)
 
 **When to repeat.** Usually once a year. After a change of column only system suitability is needed, not a new OQ.
 
@@ -518,126 +323,87 @@ Copy this table into the protocol and fill it in by hand or on the screen while 
 
 Two things must be right: the wavelength and the absorbance. All tests use certified reference materials, sealed cells or filters with a certificate.
 
-### UV: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-6 | none |
+| OQ | OQ-1 to OQ-4 | OQ-UV-1 to OQ-UV-3 |
+| PQ | none | PQ-UV-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-UV-01 | **Place** | Level bench, no direct sun, no vibration, no draught. | As in the manual |
-| IQ-UV-02 | **Cell holder and lamp** | Record lamp type and hours. Check that the cell holder is clean and holds the cell without play. | Recorded, no play |
-| IQ-UV-03 | **Reference materials** | Check certificates of the holmium, dichromate and stray light cells. | In date, traceable |
+### UV: extra checks in the shared scripts
 
-### UV: operation (OQ)
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-2 | **Cell holder and lamp:** Record lamp type and hours. Check that the cell holder is clean and holds the cell without play. | Recorded, no play |
+| IQ-3 | **Place:** Level bench, no direct sun, no vibration, no draught. | As in the manual |
+| IQ-5 | **Reference materials:** Check certificates of the holmium, dichromate and stray light cells. | In date, traceable |
 
-#### OQ-UV-01: Wavelength accuracy and repeatability
+### UV: own scripts
 
-| | |
-|---|---|
-| **Why** | A wrong wavelength gives a wrong absorbance. |
-| **You need** | Sealed holmium oxide cell |
-| **Steps** | 1. Scan the holmium cell from 240 to 650 nm.<br>2. Note the peaks, for example 241, 287, 361, 451 and 537 nm.<br>3. Repeat six times. |
-| **Accept if** | Within 1 to 2 nm depending on range and model; standard deviation 0.5 nm or less [5] |
-| **Record** | Peak table and certificate values |
+#### OQ-UV-1: Wavelength and resolution verification
 
-#### OQ-UV-02: Absorbance accuracy
+**Objective:** To verify that the wavelength scale is right and close peaks are separated.
 
-| | |
-|---|---|
-| **Why** | The absorbance is the result. |
-| **You need** | Potassium dichromate cells, or neutral glass filters |
-| **Steps** | 1. Zero with the blank cell.<br>2. Measure each cell at 235, 257, 313 and 350 nm.<br>3. Compare with the certificate. |
-| **Accept if** | Within 0.010 A or 1.0 %, whichever is larger; glass filters within 0.008 A [5] |
-| **Record** | Table |
+**Prerequisites:** Certified holmium oxide cell; 0.02 % toluene in hexane. Lamps warm.
 
-#### OQ-UV-03: Absorbance precision
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | The same sample must give the same value. |
-| **You need** | One dichromate cell |
-| **Steps** | 1. Measure six times without moving the cell, then six times with taking it out. |
-| **Accept if** | Standard deviation 0.005 A or less, or 0.5 % [5] |
-| **Record** | Readings |
+1. **Wavelength:** scan the holmium cell from 240 to 650 nm six times and compare the peaks, for example 241, 287, 361, 451 and 537 nm, with the certificate.
+2. **Resolution:** scan toluene from 260 to 280 nm and divide the maximum near 269 nm by the minimum near 266 nm.
 
-#### OQ-UV-04: Stray light
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Unwanted light makes strong samples look weak. |
-| **You need** | 1.2 % potassium chloride (198 nm), sodium iodide (220 nm), sodium nitrite (340 nm) |
-| **Steps** | 1. Measure each solution against its blank at its wavelength. |
-| **Accept if** | Classic method: absorbance 2.0 or more (typical). Two-cell ratio method: 0.7 or more, which means stray light of 0.01 or less [5] |
-| **Record** | Values |
+- Wavelength: within 1 to 2 nm depending on range and model, standard deviation 0.5 nm or less [5]
+- Resolution: ratio 1.6 or more, or as the method requires [5]
 
-#### OQ-UV-05: Resolution
+#### OQ-UV-2: Photometric performance verification
 
-| | |
-|---|---|
-| **Why** | Shows that close peaks are separated. |
-| **You need** | 0.02 % toluene in hexane |
-| **Steps** | 1. Scan from 260 to 280 nm.<br>2. Divide the maximum near 269 nm by the minimum near 266 nm. |
-| **Accept if** | Ratio 1.6 or more, or as the method requires [5] |
-| **Record** | Scan and ratio |
+**Objective:** To verify that the absorbance is true, repeatable and linear.
 
-#### OQ-UV-06: Baseline flatness, noise and drift
+**Prerequisites:** Certified potassium dichromate cells in rising strength or neutral glass filters, blank cell.
 
-| | |
-|---|---|
-| **Why** | The zero line must be flat. |
-| **You need** | Empty cell compartment |
-| **Steps** | 1. Record a baseline over the full range.<br>2. Follow the absorbance at one wavelength for one hour. |
-| **Accept if** | Flatness about ±0.001 A; noise and drift within the maker's limit [5] |
-| **Record** | Baseline |
+**Procedure:**
 
-#### OQ-UV-07: Linearity
+1. **Accuracy:** zero with the blank, then measure each cell at 235, 257, 313 and 350 nm.
+2. **Precision:** measure one cell six times without moving it, then six times taking it out.
+3. **Linearity:** draw absorbance against concentration for the set of cells.
 
-| | |
-|---|---|
-| **Why** | Absorbance must follow the concentration. |
-| **You need** | Set of dichromate cells with rising strength |
-| **Steps** | 1. Measure each cell and draw the line. |
-| **Accept if** | r² 0.999 or more [5] |
-| **Record** | Graph |
+**Acceptance criteria:**
 
-### UV: performance (PQ)
+- Accuracy: within 0.010 A or 1.0 %, whichever is larger; glass filters within 0.008 A [5]
+- Precision: standard deviation 0.005 A or less, or 0.5 % [5]
+- Linearity: r² 0.999 or more [5]
 
-#### PQ-UV-01: Assay of a known solution
+#### OQ-UV-3: Stray light and baseline verification
 
-| | |
-|---|---|
-| **Why** | Tests the instrument, the cuvettes and the analyst. |
-| **You need** | Reference standard with your method |
-| **Steps** | 1. Prepare the standard twice, independently.<br>2. Measure both and compare the response factors. |
-| **Accept if** | Agreement within 2.0 % (typical) |
-| **Record** | Results |
+**Objective:** To verify that unwanted light and baseline noise do not change the result.
 
-#### PQ-UV-02: Daily or weekly quick check
+**Prerequisites:** 1.2 % potassium chloride (198 nm), sodium iodide (220 nm), sodium nitrite (340 nm), each with its blank.
 
-| | |
-|---|---|
-| **Why** | Shows that nothing has changed. |
-| **You need** | One holmium and one absorbance filter |
-| **Steps** | 1. Measure before use.<br>2. Plot the values on a control chart. |
-| **Accept if** | Same limits as OQ |
-| **Record** | Control chart |
+**Procedure:**
 
-### UV: execution record
+1. **Stray light:** measure each solution against its blank at its wavelength.
+2. **Baseline:** with the cell compartment empty, record the full range, then follow one wavelength for one hour.
 
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
+**Acceptance criteria:**
 
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-UV-01 | Place | | | | |
-| IQ-UV-02 | Cell holder and lamp | | | | |
-| IQ-UV-03 | Reference materials | | | | |
-| OQ-UV-01 | Wavelength accuracy and repeatability | | | | |
-| OQ-UV-02 | Absorbance accuracy | | | | |
-| OQ-UV-03 | Absorbance precision | | | | |
-| OQ-UV-04 | Stray light | | | | |
-| OQ-UV-05 | Resolution | | | | |
-| OQ-UV-06 | Baseline flatness, noise and drift | | | | |
-| OQ-UV-07 | Linearity | | | | |
-| PQ-UV-01 | Assay of a known solution | | | | |
-| PQ-UV-02 | Daily or weekly quick check | | | | |
+- Stray light: absorbance 2.0 or more in the classic method (typical); 0.7 or more in the two-cell ratio method [5]
+- Baseline: flat within about ±0.001 A; noise and drift within the maker's limit [5]
+
+#### PQ-UV-1: Assay of a known solution
+
+**Objective:** To show that instrument, cuvettes and analyst together give the right result.
+
+**Prerequisites:** OQ passed. Reference standard and your method.
+
+**Procedure:**
+
+1. Prepare the standard twice, independently.
+2. Measure both and compare the response factors.
+3. Repeat on another day with a second analyst.
+
+**Acceptance criteria:**
+
+- Agreement within 2.0 % (typical)
 
 **When to repeat.** Once or twice a year, and after a lamp change (wavelength and noise only).
 
@@ -649,115 +415,74 @@ Copy this table into the protocol and fill it in by hand or on the screen while 
 
 The instrument compares band positions with a reference spectrum. So wave number accuracy matters most. A polystyrene film is the standard for almost every test.
 
-### FTIR: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-6 | none |
+| OQ | OQ-1 to OQ-4 | OQ-FTIR-1 and OQ-FTIR-2 |
+| PQ | none | PQ-FTIR-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-FTIR-01 | **Dry air** | Check desiccant colour, purge gas or humidity indicator. | Dry |
-| IQ-FTIR-02 | **ATR accessory** | Record crystal type (diamond, zinc selenide, germanium). Look at the crystal with a magnifier. | No scratch, clamp moves freely |
-| IQ-FTIR-03 | **Spectral library** | Record name and version of the library and who may change it. | Locked for analysts |
+### FTIR: extra checks in the shared scripts
 
-### FTIR: operation (OQ)
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-2 | **ATR accessory:** Record crystal type (diamond, zinc selenide, germanium). Look at the crystal with a magnifier. | No scratch, clamp moves freely |
+| IQ-3 | **Dry air:** Check desiccant colour, purge gas or humidity indicator. | Dry |
+| IQ-6 | **Spectral library:** Record name and version of the library and who may change it. | Locked for analysts |
 
-#### OQ-FTIR-01: Wave number accuracy
+### FTIR: own scripts
 
-| | |
-|---|---|
-| **Why** | A shifted scale can cause a false match or mismatch. |
-| **You need** | Polystyrene film with certificate |
-| **Steps** | 1. Take a background.<br>2. Scan the film.<br>3. Read the bands at 906.6, 1028.3, 1154.5, 1583.0, 1601.2, 2849.5 and 3060.0 cm⁻¹. |
-| **Accept if** | Each within 1.0 cm⁻¹ [6]. Check the wider limits of your pharmacopoeia for ATR |
-| **Record** | Spectrum and table |
+#### OQ-FTIR-1: Wave number and resolution verification
 
-#### OQ-FTIR-02: Wave number repeatability
+**Objective:** To verify that bands appear at the right place and close bands stay separate.
 
-| | |
-|---|---|
-| **Why** | Same sample, same place. |
-| **You need** | Polystyrene film |
-| **Steps** | 1. Scan three to six times.<br>2. Compare band positions. |
-| **Accept if** | Within the limit in the protocol, often 1 cm⁻¹ (typical) |
-| **Record** | Table |
+**Prerequisites:** Certified polystyrene film. Instrument warm, fresh background.
 
-#### OQ-FTIR-03: Resolution
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | Close bands must stay separate. |
-| **You need** | Polystyrene film |
-| **Steps** | 1. Measure the difference in absorbance between 2870 and 2849.5 cm⁻¹, and between 1589 and 1583 cm⁻¹. |
-| **Accept if** | More than 0.33 and more than 0.08 [6] |
-| **Record** | Calculation |
+1. Scan the film three to six times.
+2. **Accuracy:** read the bands at 906.6, 1028.3, 1154.5, 1583.0, 1601.2, 2849.5 and 3060.0 cm⁻¹.
+3. **Repeatability:** compare the positions between the scans.
+4. **Resolution:** calculate the absorbance difference between 2870 and 2849.5 cm⁻¹, and between 1589 and 1583 cm⁻¹.
 
-#### OQ-FTIR-04: Signal to noise
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Shows energy and clean optics. |
-| **You need** | Clean, empty accessory |
-| **Steps** | 1. Take two backgrounds one after the other.<br>2. Divide them (100 % line).<br>3. Calculate noise in the range named by the maker. |
-| **Accept if** | Limit for the accessory, for example more than 8,500 to 1 for a diamond ATR [6] |
-| **Record** | 100 % line |
+- Accuracy: each within 1.0 cm⁻¹ [6]. Check the wider limits of your pharmacopoeia for ATR
+- Repeatability: often within 1 cm⁻¹ (typical)
+- Resolution: more than 0.33 and more than 0.08 [6]
 
-#### OQ-FTIR-05: Stability
+#### OQ-FTIR-2: Signal and ATR contact verification
 
-| | |
-|---|---|
-| **Why** | Warm-up and room changes move the baseline. |
-| **You need** | Empty accessory |
-| **Steps** | 1. Record 100 % lines over the time named in the protocol. |
-| **Accept if** | Change of less than 1 % [6] |
-| **Record** | Lines |
+**Objective:** To verify energy, stability and a repeatable sample contact.
 
-#### OQ-FTIR-06: ATR contact force
+**Prerequisites:** Clean, empty ATR accessory; powder standard.
 
-| | |
-|---|---|
-| **Why** | Too little force gives weak bands. |
-| **You need** | Powder standard |
-| **Steps** | 1. Press the powder with the normal knob setting and scan.<br>2. Clean and repeat three times. |
-| **Accept if** | Band height similar each time, for example within 10 % (typical) |
-| **Record** | Three spectra |
+**Procedure:**
 
-### FTIR: performance (PQ)
+1. **Signal to noise:** take two backgrounds one after the other and divide them (100 % line).
+2. **Stability:** record 100 % lines over the time in the protocol.
+3. **Contact force:** press the powder with the normal setting, scan, clean and repeat three times.
 
-#### PQ-FTIR-01: Correct match
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | The real use: identify a raw material. |
-| **You need** | Reference standards of three to five materials you use |
-| **Steps** | 1. Scan each material with the normal method.<br>2. Let the software search the library. |
-| **Accept if** | Correct name first in the list; match value above your limit, often 0.95 (typical) |
-| **Record** | Match reports |
+- Signal to noise: limit for the accessory, for example more than 8,500 to 1 for a diamond ATR [6]
+- Stability: change of less than 1 % [6]
+- Contact: band height similar each time, for example within 10 % (typical)
 
-#### PQ-FTIR-02: Correct rejection
+#### PQ-FTIR-1: Identification of known materials
 
-| | |
-|---|---|
-| **Why** | A test that never says no is not a test. |
-| **You need** | A similar but wrong material, for example another sugar |
-| **Steps** | 1. Scan the wrong material against the right reference. |
-| **Accept if** | Software and analyst reject it |
-| **Record** | Report |
+**Objective:** To show that the right material is accepted and a wrong one is rejected.
 
-### FTIR: execution record
+**Prerequisites:** OQ passed. Reference standards of three to five materials you use, and one similar but wrong material.
 
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
+**Procedure:**
 
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-FTIR-01 | Dry air | | | | |
-| IQ-FTIR-02 | ATR accessory | | | | |
-| IQ-FTIR-03 | Spectral library | | | | |
-| OQ-FTIR-01 | Wave number accuracy | | | | |
-| OQ-FTIR-02 | Wave number repeatability | | | | |
-| OQ-FTIR-03 | Resolution | | | | |
-| OQ-FTIR-04 | Signal to noise | | | | |
-| OQ-FTIR-05 | Stability | | | | |
-| OQ-FTIR-06 | ATR contact force | | | | |
-| PQ-FTIR-01 | Correct match | | | | |
-| PQ-FTIR-02 | Correct rejection | | | | |
+1. Scan each material with the routine method and search the library.
+2. Scan the wrong material against the right reference.
+
+**Acceptance criteria:**
+
+- Correct name is first in the list; match value above your limit, often 0.95 (typical)
+- The wrong material is rejected
 
 **When to repeat.** Once a year. A polystyrene check is often done daily or weekly.
 
@@ -769,148 +494,78 @@ Copy this table into the protocol and fill it in by hand or on the screen while 
 
 It measures parts per billion, so the room, the acid and the tubes must be as clean as the instrument.
 
-### ICPMS: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-6 | none |
+| OQ | OQ-1 to OQ-4 | OQ-ICPMS-1 and OQ-ICPMS-2 |
+| PQ | none | PQ-ICPMS-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-ICPMS-01 | **Argon and exhaust** | Check argon purity and pressure, helium for the cell, exhaust flow above the torch. | As in the site guide |
-| IQ-ICPMS-02 | **Cooling water** | Check chiller temperature, flow and pressure. | Within the maker's limits |
-| IQ-ICPMS-03 | **Clean area** | Check air quality, acid grade and plastic ware. No glass for low levels. | As in the protocol |
+### ICPMS: extra checks in the shared scripts
 
-### ICPMS: operation (OQ)
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-3 | **Argon and exhaust:** Check argon purity and pressure, helium for the cell, exhaust flow above the torch. | As in the site guide |
+| IQ-3 | **Cooling water:** Check chiller temperature, flow and pressure. | Within the maker's limits |
+| IQ-3 | **Clean area:** Check air quality, acid grade and plastic ware. No glass for low levels. | As in the protocol |
+| OQ-2 | **Plasma interlocks:** open the torch cover, stop the water or lower the argon, one at a time, as the manual allows | Plasma does not start, or goes off (typical) |
+| OQ-2 | **Autosampler position:** move the needle to the corner positions and the rinse station | Needle enters the centre of each position [7] |
 
-#### OQ-ICPMS-01: Safety interlocks
+### ICPMS: own scripts
 
-| | |
-|---|---|
-| **Why** | The plasma is extremely hot and uses radio frequency. |
-| **You need** | None |
-| **Steps** | 1. Open the torch cover, stop the water or lower the argon, one at a time, as the manual allows. |
-| **Accept if** | Plasma does not start or goes off (typical) |
-| **Record** | Observation |
+#### OQ-ICPMS-1: Tune and mass calibration verification
 
-#### OQ-ICPMS-02: Autosampler position
+**Objective:** To verify that each metal is read at its own mass and that false signals are low.
 
-| | |
-|---|---|
-| **Why** | A bent needle misses the vial. |
-| **You need** | Empty rack, water vials |
-| **Steps** | 1. Move the needle to the corner positions and the rinse station. |
-| **Accept if** | Needle enters the centre of each position [7] |
-| **Record** | Check list |
+**Prerequisites:** Tuning solution with lithium, yttrium, cerium and thallium. Plasma on for 30 minutes.
 
-#### OQ-ICPMS-03: Autotune: peak width and mass axis
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | Each metal must be read at its own mass. |
-| **You need** | Tuning solution with lithium, yttrium, cerium and thallium |
-| **Steps** | 1. Light the plasma and warm up for 30 minutes.<br>2. Run autotune.<br>3. Read peak width and mass position. |
-| **Accept if** | Peak width 0.65 to 0.80 amu; mass axis within 0.1 amu [7] |
-| **Record** | Tune report |
+1. Run the autotune.
+2. Read peak width and mass position.
+3. Read the CeO/Ce (oxide) and Ce²⁺/Ce (doubly charged) ratios.
 
-#### OQ-ICPMS-04: Oxides and doubly charged ions
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | They pretend to be other metals. |
-| **You need** | Same tuning solution |
-| **Steps** | 1. Read the CeO/Ce ratio and the Ce²⁺/Ce ratio. |
-| **Accept if** | Within the maker's limits, often below 2 % and 3 % (typical) |
-| **Record** | Ratios |
+- Peak width 0.65 to 0.80 amu, mass axis within 0.1 amu [7]
+- Ratios within the maker's limits, often below 2 % and 3 % (typical)
 
-#### OQ-ICPMS-05: Sensitivity
+#### OQ-ICPMS-2: Sensitivity, background and stability verification
 
-| | |
-|---|---|
-| **Why** | Shows that low levels can be measured. |
-| **You need** | Tuning solution, for example 1 µg/L |
-| **Steps** | 1. Count lithium, yttrium and thallium. |
-| **Accept if** | Above the maker's limit for the model [7] |
-| **Record** | Counts |
+**Objective:** To verify a strong signal, a clean blank and steady readings.
 
-#### OQ-ICPMS-06: Background
+**Prerequisites:** Tuning solution, for example 1 µg/L; clean dilute nitric acid.
 
-| | |
-|---|---|
-| **Why** | The empty signal must be low. |
-| **You need** | Clean dilute nitric acid |
-| **Steps** | 1. Count at the same masses in the blank. |
-| **Accept if** | For example 10 counts per second or less for lithium and yttrium, 30 or less for thallium [7] |
-| **Record** | Counts |
+**Procedure:**
 
-#### OQ-ICPMS-07: Short-term stability
+1. **Sensitivity:** count lithium, yttrium and thallium.
+2. **Background:** count the same masses in the acid blank.
+3. **Stability:** measure the solution for 20 minutes and calculate the RSD.
+4. **Precision:** measure the standard repeatedly from the autosampler.
 
-| | |
-|---|---|
-| **Why** | Signal must not wander. |
-| **You need** | Tuning solution |
-| **Steps** | 1. Measure for 20 minutes.<br>2. Calculate RSD. |
-| **Accept if** | 2.3 % or less, or 3.45 % or less, depending on the model [7] |
-| **Record** | Trend |
+**Acceptance criteria:**
 
-#### OQ-ICPMS-08: Injection precision
+- Sensitivity: above the maker's limit for the model [7]
+- Background: for example 10 counts per second or less for lithium and yttrium, 30 or less for thallium [7]
+- Stability: RSD 2.3 % or less, or 3.45 % or less, depending on the model [7]
+- Precision: RSD 10 % or less [7]
 
-| | |
-|---|---|
-| **Why** | Repeat samples must agree. |
-| **You need** | Standard solution |
-| **Steps** | 1. Measure repeatedly from the autosampler. |
-| **Accept if** | RSD 10 % or less [7] |
-| **Record** | Readings |
+#### PQ-ICPMS-1: Elemental impurity test with your product
 
-### ICPMS: performance (PQ)
+**Objective:** To show that the method finds the right amount of metal in the real product.
 
-#### PQ-ICPMS-01: Calibration and check standard
+**Prerequisites:** OQ passed. Mixed standards at 0.5 and 1.5 times the limit, a second-source standard, product with known added metals.
 
-| | |
-|---|---|
-| **Why** | Tests the method for your metals. |
-| **You need** | Mixed standard at 0.5 and 1.5 times the limit, second-source standard |
-| **Steps** | 1. Calibrate with blank and standards.<br>2. Measure the second-source standard. |
-| **Accept if** | Within 20 % of the true value (typical) |
-| **Record** | Results |
+**Procedure:**
 
-#### PQ-ICPMS-02: Spiked product
+1. Calibrate with the blank and standards, then measure the second-source standard.
+2. Prepare three spiked product samples and calculate the recovery.
+3. Measure the 1.5 times standard at the start and the end of the run.
 
-| | |
-|---|---|
-| **Why** | The product itself can lower the signal. |
-| **You need** | Product with known added metals at the limit |
-| **Steps** | 1. Prepare three spiked samples.<br>2. Calculate recovery. |
-| **Accept if** | 70 to 150 %, the range used in USP <233> (typical) |
-| **Record** | Calculation |
+**Acceptance criteria:**
 
-#### PQ-ICPMS-03: Drift over a sequence
-
-| | |
-|---|---|
-| **Why** | Cones get dirty during a run. |
-| **You need** | Standard at 1.5 times the limit |
-| **Steps** | 1. Measure the standard at the start and end. |
-| **Accept if** | Difference 20 % or less (typical) |
-| **Record** | Trend |
-
-### ICPMS: execution record
-
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
-
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-ICPMS-01 | Argon and exhaust | | | | |
-| IQ-ICPMS-02 | Cooling water | | | | |
-| IQ-ICPMS-03 | Clean area | | | | |
-| OQ-ICPMS-01 | Safety interlocks | | | | |
-| OQ-ICPMS-02 | Autosampler position | | | | |
-| OQ-ICPMS-03 | Autotune: peak width and mass axis | | | | |
-| OQ-ICPMS-04 | Oxides and doubly charged ions | | | | |
-| OQ-ICPMS-05 | Sensitivity | | | | |
-| OQ-ICPMS-06 | Background | | | | |
-| OQ-ICPMS-07 | Short-term stability | | | | |
-| OQ-ICPMS-08 | Injection precision | | | | |
-| PQ-ICPMS-01 | Calibration and check standard | | | | |
-| PQ-ICPMS-02 | Spiked product | | | | |
-| PQ-ICPMS-03 | Drift over a sequence | | | | |
+- Second-source standard: within 20 % of the true value (typical)
+- Recovery: 70 to 150 %, the range used in USP <233> (typical)
+- Drift: 20 % or less (typical)
 
 **When to repeat.** Once a year with the service. Tuning is checked every day of use.
 
@@ -922,115 +577,73 @@ Copy this table into the protocol and fill it in by hand or on the screen while 
 
 The analyser must find every kind of organic carbon. So it is tested with one compound that is easy and one that is hard to oxidise.
 
-### TOC: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-6 | none |
+| OQ | OQ-1 to OQ-4 | OQ-TOC-1 and OQ-TOC-2 |
+| PQ | none | PQ-TOC-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-TOC-01 | **Water and waste lines** | Check sample line material, waste line, and vial or online connection. | As in the manual |
-| IQ-TOC-02 | **Reagents** | Check acid and oxidiser cartridges, lamp hours and membrane or resin. | In date, recorded |
-| IQ-TOC-03 | **Data output** | Check date, time, units (ppb or mg/L) and printer or network link. | Correct |
+### TOC: extra checks in the shared scripts
 
-### TOC: operation (OQ)
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-2 | **Reagents:** Check acid and oxidiser cartridges, lamp hours and membrane or resin. | In date, recorded |
+| IQ-3 | **Water and waste lines:** Check sample line material, waste line, and vial or online connection. | As in the manual |
+| IQ-6 | **Data output:** Check date, time, units (ppb or mg/L) and printer or network link. | Correct |
 
-#### OQ-TOC-01: Zero and blank
+### TOC: own scripts
 
-| | |
-|---|---|
-| **Why** | Carbon in the water or vial adds to every result. |
-| **You need** | Low-carbon reagent water, 0.10 mg/L or less |
-| **Steps** | 1. Measure the reagent water several times until values are steady. |
-| **Accept if** | Steady and low, within the limit in the protocol (typical) |
-| **Record** | Readings |
+#### OQ-TOC-1: Accuracy, precision and linearity verification
 
-#### OQ-TOC-02: Accuracy
+**Objective:** To verify that known amounts of carbon are found over the working range.
 
-| | |
-|---|---|
-| **Why** | Shows that a known amount is found. |
-| **You need** | Certified standard, for example potassium hydrogen phthalate or sucrose at 500 ppb |
-| **Steps** | 1. Measure in at least three replicates.<br>2. Subtract the blank. |
-| **Accept if** | Within the maker's limit, often 5 to 10 % (typical) |
-| **Record** | Readings, certificate |
+**Prerequisites:** Reagent water with 0.10 mg/L carbon or less; certified standards, for example 250, 500, 750 and 1000 ppb.
 
-#### OQ-TOC-03: Precision
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | Repeat values must agree. |
-| **You need** | Same standard |
-| **Steps** | 1. Calculate RSD of the replicates. |
-| **Accept if** | 3 % or less [8] |
-| **Record** | RSD |
+1. **Blank:** measure the reagent water until the values are steady.
+2. **Accuracy and precision:** measure the 500 ppb standard at least three times and subtract the blank.
+3. **Linearity:** measure each level and draw the line.
 
-#### OQ-TOC-04: Linearity
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | The result must be right at low and high values. |
-| **You need** | Standards, for example 250, 500, 750 and 1000 ppb |
-| **Steps** | 1. Measure each one and draw the line. |
-| **Accept if** | r² 0.99 or more (typical) |
-| **Record** | Graph |
+- Blank: steady and within the protocol limit (typical)
+- Accuracy: within the maker's limit, often 5 to 10 % (typical)
+- Precision: RSD 3 % or less [8]
+- Linearity: r² 0.99 or more (typical)
 
-#### OQ-TOC-05: Inorganic carbon removal
+#### OQ-TOC-2: Inorganic carbon and conductivity verification
 
-| | |
-|---|---|
-| **Why** | Carbonate must not be counted as organic. |
-| **You need** | Sodium bicarbonate solution with a known amount |
-| **Steps** | 1. Measure the solution. |
-| **Accept if** | Organic carbon result stays close to the blank (typical) |
-| **Record** | Reading |
+**Objective:** To verify that carbonate is not counted as organic carbon, and that the built-in conductivity sensor is right.
 
-#### OQ-TOC-06: Conductivity and temperature sensors
+**Prerequisites:** Sodium bicarbonate solution with a known amount, certified conductivity standard.
 
-| | |
-|---|---|
-| **Why** | Some models also release water by conductivity. |
-| **You need** | Certified conductivity standard |
-| **Steps** | 1. Measure the standard at 25 °C. |
-| **Accept if** | Within the maker's limit; water chapters often use 2 % (typical) |
-| **Record** | Reading |
+**Procedure:**
 
-### TOC: performance (PQ)
+1. Measure the bicarbonate solution and read the organic carbon result.
+2. If the conductivity value is used, measure the standard at 25 °C.
 
-#### PQ-TOC-01: System suitability
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | The official test of the pharmacopoeia. |
-| **You need** | Reagent water, sucrose and 1,4-benzoquinone, both at 0.50 mg/L carbon [9] |
-| **Steps** | 1. Measure water (rw), sucrose (rs) and benzoquinone (rss).<br>2. Calculate response efficiency = 100 × (rss − rw) / (rs − rw). |
-| **Accept if** | 85 to 115 % [10] |
-| **Record** | Calculation |
+- Organic carbon result stays close to the blank (typical)
+- Conductivity: within the maker's limit, often 2 % (typical)
 
-#### PQ-TOC-02: Real water points
+#### PQ-TOC-1: System suitability and real water points
 
-| | |
-|---|---|
-| **Why** | Shows normal use. |
-| **You need** | Samples from the water loop on several days |
-| **Steps** | 1. Collect with the normal procedure.<br>2. Measure and compare with the old analyser or an outside lab. |
-| **Accept if** | Below 0.50 mg/L [9]; both methods agree within the protocol limit |
-| **Record** | Table |
+**Objective:** To show that the analyser passes the pharmacopoeia test and works for your water system.
 
-### TOC: execution record
+**Prerequisites:** OQ passed. Reagent water (rw), sucrose (rs) and 1,4-benzoquinone (rss), both at 0.50 mg/L carbon [9].
 
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
+**Procedure:**
 
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-TOC-01 | Water and waste lines | | | | |
-| IQ-TOC-02 | Reagents | | | | |
-| IQ-TOC-03 | Data output | | | | |
-| OQ-TOC-01 | Zero and blank | | | | |
-| OQ-TOC-02 | Accuracy | | | | |
-| OQ-TOC-03 | Precision | | | | |
-| OQ-TOC-04 | Linearity | | | | |
-| OQ-TOC-05 | Inorganic carbon removal | | | | |
-| OQ-TOC-06 | Conductivity and temperature sensors | | | | |
-| PQ-TOC-01 | System suitability | | | | |
-| PQ-TOC-02 | Real water points | | | | |
+1. Measure the three solutions and calculate the response efficiency = 100 × (rss − rw) / (rs − rw).
+2. Collect samples from the water loop on several days with the normal procedure.
+3. Compare with a second qualified analyser or an outside laboratory.
+
+**Acceptance criteria:**
+
+- Response efficiency 85 to 115 % [10]
+- Water below 0.50 mg/L [9]; both analysers agree within the protocol limit
 
 **When to repeat.** Once a year. System suitability is repeated at the interval in your procedure, often monthly or before use.
 

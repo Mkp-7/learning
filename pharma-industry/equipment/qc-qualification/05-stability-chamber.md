@@ -1,10 +1,10 @@
 # Stability Chamber: IQ, OQ and PQ Test Scripts
 
-*Qualification file · 1 instrument · 13 test scripts · Written 31 Dec 2026*
+*Qualification file · 1 instrument · 4 instrument scripts · Written 31 Dec 2026, shortened 1 Jan 2027*
 
 **IQ** (Installation Qualification) asks: is it installed correctly? **OQ** (Operational Qualification) asks: does each function work? **PQ** (Performance Qualification) asks: does it work for our own samples, with our own people?
 
-**How to use this page.** Every instrument needs the 12 common IQ scripts first, and the 12 common software scripts if it has a computer. They are in the [master guide](00-iq-oq-pq-master-guide.md). This page adds the scripts that are special for each instrument.
+**How to use this page.** Scripts that are the same for every instrument (IQ-1 to IQ-6 and OQ-1 to OQ-4) are written once, in the [master guide](00-iq-oq-pq-master-guide.md#6-shared-iq-scripts). This page has only what is special: a few extra checks for the shared scripts, and the instrument's own scripts. Every script ends with the same [closing steps](00-iq-oq-pq-master-guide.md#closing-steps-for-every-script).
 
 **About the limits.** A number in square brackets points to the source at the end of the page. The word "(typical)" means general knowledge, not a checked source. The approved protocol, the maker's specification and the pharmacopoeia in force always decide.
 
@@ -16,128 +16,92 @@
 
 Samples stay inside for years. So the PQ must prove temperature and humidity on every shelf with a full load, and the alarm must work day and night.
 
-### STAB: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-6 | none |
+| OQ | OQ-1 to OQ-4 | OQ-STAB-1 to OQ-STAB-3 |
+| PQ | none | PQ-STAB-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-STAB-01 | **Building and services** | Check floor load, drain, power with emergency supply, and free space. | As in the site guide |
-| IQ-STAB-02 | **Water** | Check the quality of the water for the humidifier and its filter. | As in the manual |
-| IQ-STAB-03 | **Sensors and monitoring** | Record control probes and independent monitoring probes with certificates. | In date; two separate systems |
-| IQ-STAB-04 | **Door and seals** | Check seals, inner door and lock. | Tight, access limited |
+### STAB: extra checks in the shared scripts
 
-### STAB: operation (OQ)
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-2 | **Door and seals:** Check seals, inner door and lock. | Tight, access limited |
+| IQ-3 | **Building and services:** Check floor load, drain, power with emergency supply, and free space. | As in the site guide |
+| IQ-3 | **Water:** Check the quality of the water for the humidifier and its filter. | As in the manual |
+| IQ-5 | **Sensors and monitoring:** Record control probes and independent monitoring probes with certificates. | In date; two separate systems |
+| OQ-3 | **Holding time:** leave the mapping probes in, switch off and record until the limits are passed | Holding time known; same setpoint after restart [1] |
 
-#### OQ-STAB-01: Controller and sensor accuracy
+### STAB: own scripts
 
-| | |
-|---|---|
-| **Why** | The display is the daily proof. |
-| **You need** | Calibrated temperature and humidity logger |
-| **Steps** | 1. Compare next to the control probe at each setpoint. |
-| **Accept if** | Within 0.5 °C and 3 % RH (typical) |
-| **Record** | Table |
+#### OQ-STAB-1: Setpoint and alarm verification
 
-#### OQ-STAB-02: Empty mapping at each setpoint
+**Objective:** To verify the settings and that a fault reaches a person, day and night.
 
-| | |
-|---|---|
-| **Why** | Finds the worst places. |
-| **You need** | At least 9 probes for a cabinet, 15 or more for a larger room [1] |
-| **Steps** | 1. Place probes on three levels, in the corners and the centre.<br>2. Wait until steady.<br>3. Record every 1 to 5 minutes for 24 to 72 hours [1].<br>4. Repeat for 25 °C / 60 % RH, 30 °C / 65 % RH and 40 °C / 75 % RH if used. |
-| **Accept if** | All probes within 2 °C and 5 % RH of the setpoint [2] |
-| **Record** | Drawing, curves, minimum, maximum |
+**Prerequisites:** Approved list of setpoints and alarm limits, calibrated temperature and humidity logger next to the control probe.
 
-#### OQ-STAB-03: Door opening and recovery
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | Staff open the door on every pull date. |
-| **You need** | Same probes |
-| **Steps** | 1. Open the door for one minute or the longest normal time.<br>2. Close and measure the time to return. |
-| **Accept if** | In range again within 30 minutes [3], or as set in the protocol |
-| **Record** | Curve |
+1. Compare setpoints, alarm limits and delays with the approved list.
+2. Compare the display with the logger at each setpoint.
+3. Challenge the high and low alarms for temperature and humidity, and the door, water and power alarm. Check the message at night too. Restore the settings.
 
-#### OQ-STAB-04: Power failure and restart
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Power cuts happen. |
-| **You need** | Same probes |
-| **Steps** | 1. Switch off and record until the limits are passed.<br>2. Switch on again. |
-| **Accept if** | Holding time known; same setpoint after restart [1] |
-| **Record** | Curve |
+- All settings agree with the list
+- Display: within 0.5 °C and 3 % RH (typical)
+- Alarm at the set limit; the person on duty is reached [2]
 
-#### OQ-STAB-05: Alarms
+#### OQ-STAB-2: Empty chamber temperature and humidity distribution study
 
-| | |
-|---|---|
-| **Why** | The samples cannot be replaced. |
-| **You need** | None |
-| **Steps** | 1. Test high and low for temperature and humidity, door, water and power alarm.<br>2. Check the message at night too. |
-| **Accept if** | Alarm at the set limit; person on duty is reached [3] |
-| **Record** | Print, message |
+**Objective:** To verify that every place in the empty chamber stays in the range.
 
-#### OQ-STAB-06: Ramp and overshoot
+**Prerequisites:** Setpoint script passed, shelves in place. Calibrated probes, checked before and after the study (typical); approved probe layout.
 
-| | |
-|---|---|
-| **Why** | Shows good control after a change. |
-| **You need** | Same probes |
-| **Steps** | 1. Change from 25 °C to 40 °C and watch the curve. |
-| **Accept if** | No long overshoot above the limit (typical) |
-| **Record** | Curve |
+**Procedure:**
 
-### STAB: performance (PQ)
+1. Put at least 9 probes in a cabinet, 15 or more in a larger room [1], on three levels, in the corners and the centre.
+2. Wait until steady and watch for overshoot.
+3. Record every 1 to 5 minutes for 24 to 72 hours [1]. Report lowest and highest value and their places.
+4. Repeat for each setpoint used: 25 °C / 60 % RH, 30 °C / 65 % RH, 40 °C / 75 % RH.
 
-#### PQ-STAB-01: Loaded mapping
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Cartons block the air. |
-| **You need** | Same probes, dummy packs up to the largest load |
-| **Steps** | 1. Load as in the procedure.<br>2. Record 24 to 72 hours or longer [1].<br>3. Do normal door openings. |
-| **Accept if** | All probes within 2 °C and 5 % RH [2] |
-| **Record** | Curves, load picture |
+- All probes within 2 °C and 5 % RH of the setpoint [3]
+- No long overshoot above the limit (typical)
 
-#### PQ-STAB-02: Hottest and coldest season
+#### OQ-STAB-3: Open door and recovery study
 
-| | |
-|---|---|
-| **Why** | The room around the chamber matters too. |
-| **You need** | Same probes |
-| **Steps** | 1. Repeat the loaded mapping in summer and in winter, or show that the room is controlled. |
-| **Accept if** | Same limits (typical) |
-| **Record** | Curves |
+**Objective:** To verify that the chamber returns to its range after a normal door opening.
 
-#### PQ-STAB-03: Procedure run
+**Prerequisites:** Empty chamber study passed, same probes.
 
-| | |
-|---|---|
-| **Why** | People and paper are part of the system. |
-| **You need** | Dummy samples |
-| **Steps** | 1. Do a complete pull: door, log book, label check, sample list. |
-| **Accept if** | No error in the records |
-| **Record** | Copies |
+**Procedure:**
 
-### STAB: execution record
+1. Open the door for one minute or the longest normal time, then close it.
+2. Measure temperature and humidity separately until the last probe is back in the range.
 
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
+**Acceptance criteria:**
 
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-STAB-01 | Building and services | | | | |
-| IQ-STAB-02 | Water | | | | |
-| IQ-STAB-03 | Sensors and monitoring | | | | |
-| IQ-STAB-04 | Door and seals | | | | |
-| OQ-STAB-01 | Controller and sensor accuracy | | | | |
-| OQ-STAB-02 | Empty mapping at each setpoint | | | | |
-| OQ-STAB-03 | Door opening and recovery | | | | |
-| OQ-STAB-04 | Power failure and restart | | | | |
-| OQ-STAB-05 | Alarms | | | | |
-| OQ-STAB-06 | Ramp and overshoot | | | | |
-| PQ-STAB-01 | Loaded mapping | | | | |
-| PQ-STAB-02 | Hottest and coldest season | | | | |
-| PQ-STAB-03 | Procedure run | | | | |
+- In range again within 30 minutes [2], or as set in the protocol
+
+#### PQ-STAB-1: Loaded chamber temperature and humidity distribution study
+
+**Objective:** To show that a full load stays in the range during normal use.
+
+**Prerequisites:** OQ passed. Calibrated probes, checked before and after the study (typical); approved probe layout. Dummy packs up to the largest load.
+
+**Procedure:**
+
+1. Load as the SOP says and take a picture.
+2. Record 24 to 72 hours or longer [1], with normal door openings.
+3. During the study, do one complete sample pull: door, log book, label check, sample list.
+4. Repeat in summer and winter, or show that the room is controlled.
+
+**Acceptance criteria:**
+
+- All probes within 2 °C and 5 % RH [3]
+- Sample pull without an error in the records
 
 **When to repeat.** Mapping every one to three years by risk, after repair and after moving (typical). Sensors are calibrated once a year.
 
@@ -151,11 +115,12 @@ Copy this table into the protocol and fill it in by hand or on the screen while 
 | OQ | Operational Qualification |
 | PQ | Performance Qualification |
 | RH | Relative Humidity |
+| SOP | Standard Operating Procedure |
 
 ## Resources
 
 Read on 30 and 31 Dec 2026.
 
 1. **Vaisala, Eight steps for validating and mapping a chamber.** https://www.vaisala.com/en/application-note/8-steps-validatingmapping-chamber
-2. **EMA, ICH Q1A(R2) Stability testing** (storage conditions and tolerances). https://www.ema.europa.eu/system/files/documents/scientific-guideline/wc500002651_en.pdf
-3. **WHO, Technical supplement 7, Qualification of temperature-controlled storage areas, May 2015** (mapping, alarms, power failure, door recovery). https://log.logcluster.org/sites/default/files/2024-08/WHO%20-%20Supplement%2007%20-%20Qualification%20of%20Temperature-controlled%20Storage%20Areas%20-%20May%202015.pdf
+2. **WHO, Technical supplement 7, Qualification of temperature-controlled storage areas, May 2015** (mapping, alarms, power failure, door recovery). https://log.logcluster.org/sites/default/files/2024-08/WHO%20-%20Supplement%2007%20-%20Qualification%20of%20Temperature-controlled%20Storage%20Areas%20-%20May%202015.pdf
+3. **EMA, ICH Q1A(R2) Stability testing** (storage conditions and tolerances). https://www.ema.europa.eu/system/files/documents/scientific-guideline/wc500002651_en.pdf

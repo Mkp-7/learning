@@ -1,10 +1,10 @@
 # Tablet and Capsule Testers: IQ, OQ and PQ Test Scripts
 
-*Qualification file · 4 instruments · 36 test scripts · Written 31 Dec 2026*
+*Qualification file · 4 instruments · 10 instrument scripts · Written 31 Dec 2026, shortened 1 Jan 2027*
 
 **IQ** (Installation Qualification) asks: is it installed correctly? **OQ** (Operational Qualification) asks: does each function work? **PQ** (Performance Qualification) asks: does it work for our own samples, with our own people?
 
-**How to use this page.** Every instrument needs the 12 common IQ scripts first, and the 12 common software scripts if it has a computer. They are in the [master guide](00-iq-oq-pq-master-guide.md). This page adds the scripts that are special for each instrument.
+**How to use this page.** Scripts that are the same for every instrument (IQ-1 to IQ-6 and OQ-1 to OQ-4) are written once, in the [master guide](00-iq-oq-pq-master-guide.md#6-shared-iq-scripts). This page has only what is special: a few extra checks for the shared scripts, and the instrument's own scripts. Every script ends with the same [closing steps](00-iq-oq-pq-master-guide.md#closing-steps-for-every-script).
 
 **About the limits.** A number in square brackets points to the source at the end of the page. The word "(typical)" means general knowledge, not a checked source. The approved protocol, the maker's specification and the pharmacopoeia in force always decide.
 
@@ -23,137 +23,81 @@
 
 There are two ways to prove it works. Mechanical qualification measures every distance, angle and speed. The performance verification test (PVT) uses USP tablets with a known result. Many labs do both.
 
-### DIS: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-5 | none |
+| OQ | OQ-1 and OQ-2 | OQ-DIS-1 and OQ-DIS-2 |
+| PQ | none | PQ-DIS-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-DIS-01 | **Bench and vibration** | Check level bench and no vibration from pumps, shakers or a centrifuge nearby. | Level, quiet |
-| IQ-DIS-02 | **Vessels, paddles, baskets** | Record a number for each vessel, shaft, paddle and basket. Check for scratches, rust and bent mesh. Check size certificates. | All parts numbered, certificates filed |
-| IQ-DIS-03 | **Bath and heater** | Fill the bath, check for leaks, circulation and water cleaner. | No leak |
+IQ-6, OQ-3 and OQ-4 are added only if the instrument has a computer or stores electronic records.
 
-### DIS: operation (OQ)
+### DIS: extra checks in the shared scripts
 
-#### OQ-DIS-01: Shaft wobble
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-2 | **Vessels, paddles, baskets:** Record a number for each vessel, shaft, paddle and basket. Check for scratches, rust and bent mesh. Check size certificates. | All parts numbered, certificates filed |
+| IQ-2 | **Bath and heater:** Fill the bath, check for leaks, circulation and water cleaner. | No leak |
+| IQ-3 | **Bench and vibration:** Check level bench and no vibration from pumps, shakers or a centrifuge nearby. | Level, quiet |
 
-| | |
-|---|---|
-| **Why** | A wobbling shaft stirs harder. |
-| **You need** | Dial gauge |
-| **Steps** | 1. Hold the gauge against the shaft about 20 mm above the paddle or basket.<br>2. Turn slowly and read the total movement. |
-| **Accept if** | 1.0 mm or less [1] |
-| **Record** | Six values |
+### DIS: own scripts
 
-#### OQ-DIS-02: Shaft and vessel verticality
+#### OQ-DIS-1: Mechanical calibration verification
 
-| | |
-|---|---|
-| **Why** | Leaning parts change the flow. |
-| **You need** | Digital level |
-| **Steps** | 1. Measure each shaft and vessel in two directions at 90°. |
-| **Accept if** | Shaft 0.5° or less, vessel 1.0° or less [1] |
-| **Record** | Table |
+**Objective:** To verify that every vessel position has the right shape, height and speed.
 
-#### OQ-DIS-03: Vessel centring
+**Prerequisites:** Dial gauge, digital level, centring tool, 25 mm depth gauge, calibrated tachometer.
 
-| | |
-|---|---|
-| **Why** | The shaft must be in the middle. |
-| **You need** | Centring tool |
-| **Steps** | 1. Measure the distance between shaft and vessel axis at the top and lower down. |
-| **Accept if** | 1.0 mm or less [1] |
-| **Record** | Table |
+**Procedure:**
 
-#### OQ-DIS-04: Basket or paddle depth
+1. Measure all six positions:
+2. **Wobble:** hold the gauge about 20 mm above the paddle or basket and turn slowly.
+3. **Verticality:** measure each shaft and vessel in two directions at 90°.
+4. **Centring:** measure shaft against vessel axis at the top and lower down.
+5. **Depth:** lower the shaft on the gauge at the vessel bottom.
+6. **Speed:** measure at 50 and 100 rpm.
 
-| | |
-|---|---|
-| **Why** | The height changes the result strongly. |
-| **You need** | 25 mm depth gauge |
-| **Steps** | 1. Lower the shaft on the gauge at the vessel bottom. |
-| **Accept if** | 25 ± 2 mm [1] |
-| **Record** | Six values |
+**Acceptance criteria:**
 
-#### OQ-DIS-05: Rotation speed
+- Wobble: 1.0 mm or less [1]
+- Verticality: shaft 0.5° or less, vessel 1.0° or less [1]
+- Centring: 1.0 mm or less [1]
+- Depth: 25 ± 2 mm [1]
+- Speed: within 2 rpm [1] (4 % is the pharmacopoeia limit)
 
-| | |
-|---|---|
-| **Why** | Faster stirring dissolves faster. |
-| **You need** | Calibrated tachometer |
-| **Steps** | 1. Measure each shaft at 50 and 100 rpm. |
-| **Accept if** | Within 2 rpm [1] (4 % is the pharmacopoeia limit) |
-| **Record** | Table |
+#### OQ-DIS-2: Temperature, timer and sampler verification
 
-#### OQ-DIS-06: Vessel temperature
+**Objective:** To verify the conditions of the test run.
 
-| | |
-|---|---|
-| **Why** | The test imitates the body. |
-| **You need** | Calibrated thermometer |
-| **Steps** | 1. Fill all vessels with 900 mL.<br>2. Measure each at the start and at the end of the longest test. |
-| **Accept if** | 37 ± 0.5 °C, all vessels alike within 0.5 °C [1] |
-| **Record** | Table |
+**Prerequisites:** Calibrated thermometer, stopwatch, balance. Vessels filled with 900 mL.
 
-#### OQ-DIS-07: Timer and sampler
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | Late samples give high results. |
-| **You need** | Stopwatch, balance |
-| **Steps** | 1. Check three sampling times.<br>2. Weigh the drawn volume six times. |
-| **Accept if** | Time within 2 %; volume within the maker's limit (typical) |
-| **Record** | Table |
+1. Measure every vessel at the start and at the end of the longest test.
+2. Check three sampling times with the stopwatch.
+3. Weigh the drawn volume six times (automatic sampler only).
 
-### DIS: performance (PQ)
+**Acceptance criteria:**
 
-#### PQ-DIS-01: Performance verification test, Apparatus 2 (paddle)
+- 37 ± 0.5 °C, all vessels alike within 0.5 °C [1]
+- Time within 2 %; volume within the maker's limit (typical)
 
-| | |
-|---|---|
-| **Why** | Tests the complete system, the medium and the analyst. |
-| **You need** | USP Prednisone tablets and their certificate; degassed water; UV-Vis |
-| **Steps** | 1. Run six tablets as the certificate says.<br>2. Do a second run (or use the two-stage plan).<br>3. Calculate geometric mean and %CV with the USP tool. |
-| **Accept if** | Both within the limits printed on the lot certificate [2] |
-| **Record** | Raw data and tool report |
+#### PQ-DIS-1: Performance verification test (PVT)
 
-#### PQ-DIS-02: Performance verification test, Apparatus 1 (basket)
+**Objective:** To show that tester, medium and analyst together give the known result.
 
-| | |
-|---|---|
-| **Why** | Only if baskets are used. |
-| **You need** | Same tablets |
-| **Steps** | 1. Same steps with baskets. |
-| **Accept if** | As on the certificate [2] |
-| **Record** | Raw data |
+**Prerequisites:** OQ passed. USP Prednisone tablets with their certificate, degassed water, UV-Vis, and a product batch with a known profile.
 
-#### PQ-DIS-03: Your product
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | Shows normal use. |
-| **You need** | Batch with known profile |
-| **Steps** | 1. Two analysts test the batch. |
-| **Accept if** | Mean within 5 to 10 % at each time (typical) |
-| **Record** | Profiles |
+1. Run six tablets with the paddle (Apparatus 2) as the certificate says. Do a second run, or use the two-stage plan.
+2. Calculate geometric mean and %CV with the USP tool.
+3. Repeat with the basket (Apparatus 1) only if you use it.
+4. Two analysts test the product batch.
 
-### DIS: execution record
+**Acceptance criteria:**
 
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
-
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-DIS-01 | Bench and vibration | | | | |
-| IQ-DIS-02 | Vessels, paddles, baskets | | | | |
-| IQ-DIS-03 | Bath and heater | | | | |
-| OQ-DIS-01 | Shaft wobble | | | | |
-| OQ-DIS-02 | Shaft and vessel verticality | | | | |
-| OQ-DIS-03 | Vessel centring | | | | |
-| OQ-DIS-04 | Basket or paddle depth | | | | |
-| OQ-DIS-05 | Rotation speed | | | | |
-| OQ-DIS-06 | Vessel temperature | | | | |
-| OQ-DIS-07 | Timer and sampler | | | | |
-| PQ-DIS-01 | Performance verification test, Apparatus 2 (paddle) | | | | |
-| PQ-DIS-02 | Performance verification test, Apparatus 1 (basket) | | | | |
-| PQ-DIS-03 | Your product | | | | |
+- PVT: both values within the limits on the lot certificate [2]
+- Product: mean within 5 to 10 % at each time (typical)
 
 **When to repeat.** USP recommends the PVT every six months [2]. Repeat mechanical checks after moving or repair.
 
@@ -163,93 +107,58 @@ Copy this table into the protocol and fill it in by hand or on the screen while 
 
 [Picture, video and explanation](../qc-equipment-visual-guide.md#62-disintegration-tester) · Instrument group B ([what is this?](00-iq-oq-pq-master-guide.md#3-how-much-testing-does-an-instrument-need))
 
-The pharmacopoeia fixes stroke rate, stroke length, temperature and the size of tubes and mesh. The OQ simply measures all of them.
+The pharmacopoeia fixes stroke, temperature and the size of tubes and mesh. So one OQ script measures them all.
 
-### DT: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-5 | none |
+| OQ | OQ-1 and OQ-2 | OQ-DT-1 |
+| PQ | none | PQ-DT-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-DT-01 | **Basket parts** | Measure tubes, discs and mesh opening with a calliper or gauge. | Mesh 1.8 to 2.2 mm [3] [4] |
-| IQ-DT-02 | **Bath** | Fill, check for leaks, check circulation. | No leak |
+### DT: extra checks in the shared scripts
 
-### DT: operation (OQ)
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-2 | **Basket parts:** Measure tubes, discs and mesh opening with a calliper or gauge. | Mesh 1.8 to 2.2 mm [3] [4] |
+| IQ-2 | **Bath:** Fill, check for leaks, check circulation. | No leak |
 
-#### OQ-DT-01: Strokes per minute
+### DT: own scripts
 
-| | |
-|---|---|
-| **Why** | Faster movement breaks tablets earlier. |
-| **You need** | Stopwatch |
-| **Steps** | 1. Count the strokes for three minutes at each station.<br>2. Divide by three. |
-| **Accept if** | 29 to 32 per minute [4] |
-| **Record** | Counts |
+#### OQ-DT-1: Movement, temperature and timer verification
 
-#### OQ-DT-02: Stroke length
+**Objective:** To verify that the basket moves and the bath heats as the pharmacopoeia asks.
 
-| | |
-|---|---|
-| **Why** | A short stroke is too gentle. |
-| **You need** | Ruler or height gauge |
-| **Steps** | 1. Measure the highest and lowest point of the basket. |
-| **Accept if** | 53 to 57 mm [4] |
-| **Record** | Values |
+**Prerequisites:** Stopwatch, ruler or height gauge, calibrated thermometer.
 
-#### OQ-DT-03: Lowest and highest position
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | Tablets must stay under the liquid. |
-| **You need** | Ruler |
-| **Steps** | 1. Check that the mesh stays at least 15 mm below the surface at the top and at least 25 mm above the bottom. |
-| **Accept if** | At least 15 mm and 25 mm [4] |
-| **Record** | Values |
+1. **Strokes:** count for three minutes at each station and divide by three.
+2. **Stroke length:** measure the highest and lowest point of the basket.
+3. **Position:** measure the mesh below the surface at the top, and above the bottom at the lowest point.
+4. **Temperature:** measure each beaker at the start and after 60 minutes.
+5. **Timer:** run 5 and 30 minutes.
 
-#### OQ-DT-04: Temperature
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | The test imitates the body. |
-| **You need** | Calibrated thermometer |
-| **Steps** | 1. Measure each beaker at the start and after 60 minutes. |
-| **Accept if** | 37 ± 2 °C [4] |
-| **Record** | Table |
+- Strokes: 29 to 32 per minute [4]
+- Stroke length: 53 to 57 mm [4]
+- Position: at least 15 mm below the surface and 25 mm above the bottom [4]
+- Temperature: 37 ± 2 °C [4]
+- Timer: within 1 to 2 seconds per 5 minutes, basket lifts at the end (typical)
 
-#### OQ-DT-05: Timer and automatic stop
+#### PQ-DT-1: Test of known tablets
 
-| | |
-|---|---|
-| **Why** | The end time is the result. |
-| **You need** | Stopwatch |
-| **Steps** | 1. Run 5 and 30 minutes. |
-| **Accept if** | Within 1 to 2 seconds per 5 minutes; basket lifts at the end (typical) |
-| **Record** | Times |
+**Objective:** To show that the tester gives the right decision.
 
-### DT: performance (PQ)
+**Prerequisites:** OQ passed. A batch that passes, and slow tablets if you have them.
 
-#### PQ-DT-01: Known tablets
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | Shows normal use. |
-| **You need** | Batch that passes, and slow tablets if you have them |
-| **Steps** | 1. Test six tablets of each on every station. |
-| **Accept if** | Same decision as the reference result |
-| **Record** | Times |
+1. Test six tablets of each kind on every station.
 
-### DT: execution record
+**Acceptance criteria:**
 
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
-
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-DT-01 | Basket parts | | | | |
-| IQ-DT-02 | Bath | | | | |
-| OQ-DT-01 | Strokes per minute | | | | |
-| OQ-DT-02 | Stroke length | | | | |
-| OQ-DT-03 | Lowest and highest position | | | | |
-| OQ-DT-04 | Temperature | | | | |
-| OQ-DT-05 | Timer and automatic stop | | | | |
-| PQ-DT-01 | Known tablets | | | | |
+- Same decision as the reference result
 
 **When to repeat.** Once a year; temperature is recorded in every test.
 
@@ -261,91 +170,69 @@ Copy this table into the protocol and fill it in by hand or on the screen while 
 
 The load cell is checked with weights or a reference load cell. Weights are in kilograms, but the result is in newtons: 1 kg pulls with about 9.81 N.
 
-### HARD: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-5 | none |
+| OQ | OQ-1 and OQ-2 | OQ-HARD-1 and OQ-HARD-2 |
+| PQ | none | PQ-HARD-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-HARD-01 | **Jaws** | Check that jaws are clean, flat and parallel, with a feeler gauge or light gap. | Parallel [5] |
-| IQ-HARD-02 | **Settings** | Record unit (N), test mode (constant speed or constant force) and its value. | 20 N per second or less, or 3.5 mm per second or less [5] |
+IQ-6, OQ-3 and OQ-4 are added only if the instrument has a computer or stores electronic records.
 
-### HARD: operation (OQ)
+### HARD: extra checks in the shared scripts
 
-#### OQ-HARD-01: Force accuracy (static)
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-2 | **Jaws:** Check that jaws are clean, flat and parallel, with a feeler gauge or light gap. | Parallel [5] |
+| IQ-2 | **Settings:** Record unit (N), test mode (constant speed or constant force) and its value. | 20 N per second or less, or 3.5 mm per second or less [5] |
 
-| | |
-|---|---|
-| **Why** | The force is the result. |
-| **You need** | Certified weights from 1 to 30 kg, or a reference load cell |
-| **Steps** | 1. Set zero.<br>2. Put on at least three weights that cover your range.<br>3. Read each, going up and down. |
-| **Accept if** | Within 0.25 kg over 1 to 30 kg [3]; at least three points [5] |
-| **Record** | Table |
+### HARD: own scripts
 
-#### OQ-HARD-02: Force resolution
+#### OQ-HARD-1: Force verification
 
-| | |
-|---|---|
-| **Why** | Small differences must be visible. |
-| **You need** | None |
-| **Steps** | 1. Check the display step. |
-| **Accept if** | 1 N or finer [5] |
-| **Record** | Display |
+**Objective:** To verify that the load cell shows the true force.
 
-#### OQ-HARD-03: Jaw speed
+**Prerequisites:** Certified weights from 1 to 30 kg, or a reference load cell.
 
-| | |
-|---|---|
-| **Why** | A faster jaw gives a higher force. |
-| **You need** | Stopwatch and calliper |
-| **Steps** | 1. Measure the time for a known way. |
-| **Accept if** | Within the maker's limit (typical) |
-| **Record** | Calculation |
+**Procedure:**
 
-#### OQ-HARD-04: Diameter and thickness
+1. Set zero and check that the display step is 1 N or finer.
+2. Put on at least three weights that cover your range and read each, going up and down.
+3. Measure one weight ten times.
 
-| | |
-|---|---|
-| **Why** | Many testers measure the size too. |
-| **You need** | Gauge blocks, for example 5, 10 and 20 mm |
-| **Steps** | 1. Measure each block five times. |
-| **Accept if** | Within 0.05 to 0.1 mm (typical) |
-| **Record** | Table |
+**Acceptance criteria:**
 
-#### OQ-HARD-05: Repeatability
+- Within 0.25 kg over 1 to 30 kg [3]; at least three points and 1 N resolution [5]
+- RSD of ten readings 1 % or less (typical)
 
-| | |
-|---|---|
-| **Why** | The same force must give the same number. |
-| **You need** | One weight or spring standard |
-| **Steps** | 1. Measure ten times. |
-| **Accept if** | RSD 1 % or less (typical) |
-| **Record** | Readings |
+#### OQ-HARD-2: Jaw speed and size measurement verification
 
-### HARD: performance (PQ)
+**Objective:** To verify the jaw speed and, if fitted, the thickness and diameter gauge.
 
-#### PQ-HARD-01: Comparison on real tablets
+**Prerequisites:** Stopwatch, calliper, gauge blocks, for example 5, 10 and 20 mm.
 
-| | |
-|---|---|
-| **Why** | Tablets break, so no tablet can be tested twice. |
-| **You need** | One batch, a second qualified tester |
-| **Steps** | 1. Break ten tablets on each tester.<br>2. Compare the means. |
-| **Accept if** | Difference 10 % or less (typical) |
-| **Record** | Results |
+**Procedure:**
 
-### HARD: execution record
+1. Time the jaw over a known distance.
+2. Measure each gauge block five times.
 
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
+**Acceptance criteria:**
 
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-HARD-01 | Jaws | | | | |
-| IQ-HARD-02 | Settings | | | | |
-| OQ-HARD-01 | Force accuracy (static) | | | | |
-| OQ-HARD-02 | Force resolution | | | | |
-| OQ-HARD-03 | Jaw speed | | | | |
-| OQ-HARD-04 | Diameter and thickness | | | | |
-| OQ-HARD-05 | Repeatability | | | | |
-| PQ-HARD-01 | Comparison on real tablets | | | | |
+- Speed: within the maker's limit (typical)
+- Size: within 0.05 to 0.1 mm (typical)
+
+#### PQ-HARD-1: Comparison on real tablets
+
+**Objective:** To show that the tester agrees with another qualified tester. A tablet breaks, so the means are compared.
+
+**Prerequisites:** OQ passed. One batch, a second qualified tester.
+
+**Procedure:**
+
+1. Break ten tablets on each tester and compare the means.
+
+**Acceptance criteria:**
+
+- Difference 10 % or less (typical)
 
 **When to repeat.** Once or twice a year; weight check monthly.
 
@@ -355,82 +242,57 @@ Copy this table into the protocol and fill it in by hand or on the screen while 
 
 [Picture, video and explanation](../qc-equipment-visual-guide.md#64-friability-tester) · Instrument group B ([what is this?](00-iq-oq-pq-master-guide.md#3-how-much-testing-does-an-instrument-need))
 
-Drum size, speed and number of turns are fixed by the pharmacopoeia. A calibrated balance is needed as well.
+The pharmacopoeia fixes drum size, speed and number of turns. So one OQ script is enough.
 
-### FRI: installation (IQ)
+| Phase | Shared scripts | Own scripts |
+|---|---|---|
+| IQ | IQ-1 to IQ-5 | none |
+| OQ | OQ-1 and OQ-2 | OQ-FRI-1 |
+| PQ | none | PQ-FRI-1 |
 
-| Script | Test | What to do | Accept if |
-|---|---|---|---|
-| IQ-FRI-01 | **Drum dimensions** | Measure inner diameter (283 to 291 mm), depth (36 to 40 mm) and arm radius. | As in the pharmacopoeia [6] |
-| IQ-FRI-02 | **Surface** | Check that the drum is clear, smooth and free of static dust. | No scratch, no crack |
+### FRI: extra checks in the shared scripts
 
-### FRI: operation (OQ)
+| Add to | Check | Accept if |
+|---|---|---|
+| IQ-2 | **Drum dimensions:** Measure inner diameter (283 to 291 mm), depth (36 to 40 mm) and arm radius. | As in the pharmacopoeia [6] |
+| IQ-2 | **Surface:** Check that the drum is clear, smooth and free of static dust. | No scratch, no crack |
 
-#### OQ-FRI-01: Rotation speed
+### FRI: own scripts
 
-| | |
-|---|---|
-| **Why** | Speed controls how the tablets fall. |
-| **You need** | Stopwatch or tachometer |
-| **Steps** | 1. Count the turns for four minutes. |
-| **Accept if** | 25 ± 1 rpm [6] [3] |
-| **Record** | Count |
+#### OQ-FRI-1: Rotation and drop verification
 
-#### OQ-FRI-02: Turn counter
+**Objective:** To verify speed, number of turns and the free fall of the tablets.
 
-| | |
-|---|---|
-| **Why** | 100 turns is the test. |
-| **You need** | None |
-| **Steps** | 1. Set 100 turns and count. |
-| **Accept if** | Exactly 100, stops by itself (4 minutes) [3] |
-| **Record** | Count |
+**Prerequisites:** Stopwatch or tachometer, level. Drum size already checked in IQ.
 
-#### OQ-FRI-03: Drop height and level
+**Procedure:**
 
-| | |
-|---|---|
-| **Why** | A tilted tester changes the fall. |
-| **You need** | Level, ruler |
-| **Steps** | 1. Check the level.<br>2. Check that tablets fall from the arm on every turn. |
-| **Accept if** | Level; free fall on each turn (typical) |
-| **Record** | Observation |
+1. Count the turns for four minutes.
+2. Set 100 turns and count them.
+3. Check the level, and watch that tablets fall from the arm on every turn.
+4. If there are two drums, run half of one sample in each.
 
-#### OQ-FRI-04: Two drums alike
+**Acceptance criteria:**
 
-| | |
-|---|---|
-| **Why** | Many testers have two drums. |
-| **You need** | Same batch |
-| **Steps** | 1. Run half of the sample in each drum. |
-| **Accept if** | Difference 0.1 to 0.2 % or less (typical) |
-| **Record** | Results |
+- 25 ± 1 rpm [6] [3]
+- Exactly 100 turns, stops by itself [3]
+- Level; free fall on each turn (typical)
+- Two drums differ by 0.1 to 0.2 % or less (typical)
 
-### FRI: performance (PQ)
+#### PQ-FRI-1: Test of known tablets
 
-#### PQ-FRI-01: Known tablets
+**Objective:** To show that the full test gives the right result.
 
-| | |
-|---|---|
-| **Why** | Shows normal use. |
-| **You need** | Batch with low friability; about 6.5 g, or ten tablets if one weighs more than 650 mg [6] |
-| **Steps** | 1. Dust, weigh, 100 turns, dust, weigh.<br>2. Repeat with a second analyst. |
-| **Accept if** | 1.0 % or less, no broken tablet; both analysts agree [6] |
-| **Record** | Weights |
+**Prerequisites:** OQ passed. Calibrated balance; about 6.5 g of tablets, or ten tablets if one weighs more than 650 mg [6].
 
-### FRI: execution record
+**Procedure:**
 
-Copy this table into the protocol and fill it in by hand or on the screen while testing.
+1. Dust, weigh, run 100 turns, dust and weigh again.
+2. Repeat with a second analyst.
 
-| Script | Test | Actual result | Pass or fail | Tester, date | Reviewer, date |
-|---|---|---|---|---|---|
-| IQ-FRI-01 | Drum dimensions | | | | |
-| IQ-FRI-02 | Surface | | | | |
-| OQ-FRI-01 | Rotation speed | | | | |
-| OQ-FRI-02 | Turn counter | | | | |
-| OQ-FRI-03 | Drop height and level | | | | |
-| OQ-FRI-04 | Two drums alike | | | | |
-| PQ-FRI-01 | Known tablets | | | | |
+**Acceptance criteria:**
+
+- Loss 1.0 % or less, no broken tablet, both analysts agree [6]
 
 **When to repeat.** Once a year.
 
